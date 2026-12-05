@@ -1,0 +1,41 @@
+---
+layout: page
+title: Teaching
+permalink: /teaching.html
+---
+
+Welcome to my teaching and learning resources.
+
+This page provides educational materials for
+undergraduate and postgraduate students.
+
+## Courses
+
+### Soil Science
+
+- Introduction to Soil Science
+- Soil Physics
+- Soil Chemistry
+- Soil Fertility
+- Soil and Water Management
+
+### Agricultural Data Analytics
+
+- Applied Statistics
+- Experimental Design
+- Data Visualization
+- Machine Learning in Agriculture
+
+### Agricultural Technology
+
+- Spectroscopy and Sensor Technology
+- Precision Agriculture
+- Scientific Computing
+
+## Learning Resources
+
+Lecture notes, practical modules, presentations,
+and interactive learning materials will be
+available on this page.
+
+**Education, Research, and Innovation**
