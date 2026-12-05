@@ -38,3 +38,13 @@ and interactive learning materials will be
 available on this page.
 
 **Education, Research, and Innovation**
+
+## **Additional Learning Resources**
+
+Additional teaching materials, scientific articles, and practical resources are available for students and researchers.
+
+![](/assets/images/profile.webp)
+
+[**Download Lecture Materials**](https://drive.google.com/file/d/1TBbPI1_zcAOTh7EcJ1ztW_AUS23vQkrn/view?usp=drive_link)
+
+**/**
