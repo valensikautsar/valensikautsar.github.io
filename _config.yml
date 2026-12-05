@@ -10,6 +10,20 @@ lang: en
 # Markdown settings
 markdown: kramdown
 
+# Collections
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name/
+
+# Default layout for articles
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+
 # Excluded files
 exclude:
   - README.md
