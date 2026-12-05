@@ -1,0 +1,15 @@
+# Website configuration
+title: Valensi Kautsar
+description: Personal Academic Website
+url: "https://valensikautsar.github.io"
+baseurl: ""
+
+# Language
+lang: en
+
+# Markdown settings
+markdown: kramdown
+
+# Excluded files
+exclude:
+  - README.md
