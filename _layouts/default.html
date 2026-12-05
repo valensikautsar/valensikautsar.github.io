@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page.title }} | {{ site.title }}</title>
+
+    <link rel="stylesheet"
+          href="{{ '/assets/css/style.css' | relative_url }}">
+
+    <link rel="icon"
+          type="image/webp"
+          href="{{ '/assets/images/profile.webp' | relative_url }}">
+
+</head>
+
+<body>
+
+    <nav>
+        <a href="{{ '/' | relative_url }}">Home</a>
+
+        <a href="{{ '/about.html' | relative_url }}">
+            About Me
+        </a>
+    </nav>
+
+    {{ content }}
+
+</body>
+
+</html>
