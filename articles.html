@@ -1,0 +1,52 @@
+---
+layout: default
+title: Articles
+---
+
+<main class="content">
+
+    <h1>Articles</h1>
+
+    <hr>
+
+    <p>
+        Scientific articles, academic insights,
+        and practical knowledge in agriculture.
+    </p>
+
+    {% assign articles = site.articles | sort: "published_on" | reverse %}
+
+    {% for article in articles %}
+
+        <section style="margin: 30px 0; padding-bottom: 25px; border-bottom: 1px solid #D5DACE;">
+
+            <h2>
+                <a href="{{ article.url | relative_url }}"
+                   style="color: #214B35; text-decoration: none;">
+                    {{ article.title | escape }}
+                </a>
+            </h2>
+
+            <p>
+                {{ article.category | escape }}
+
+                {% if article.published_on %}
+                    | {{ article.published_on | date: "%d %B %Y" }}
+                {% endif %}
+            </p>
+
+            <p>{{ article.description | escape }}</p>
+
+            <a href="{{ article.url | relative_url }}">
+                Read more &rarr;
+            </a>
+
+        </section>
+
+    {% else %}
+
+        <p>No articles available yet.</p>
+
+    {% endfor %}
+
+</main>
