@@ -34,6 +34,29 @@
 
     {{ content }}
 
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <div>
+                <h3>{{ site.title }}</h3>
+                <p>Science · Education · Sustainability</p>
+            </div>
+
+            <div>
+                <p>INSTIPER Yogyakarta</p>
+                <p>Indonesia</p>
+            </div>
+
+        </div>
+
+        <div class="footer-copyright">
+            &copy; {{ site.time | date: "%Y" }}
+            {{ site.title }}. All rights reserved.
+        </div>
+
+    </footer>
+
 </body>
 
 </html>
