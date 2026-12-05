@@ -1,0 +1,25 @@
+# Pages CMS Configuration
+# Valensi Kautsar Academic Website
+
+media:
+  input: assets/images
+  output: /assets/images
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: teaching
+    label: Teaching
+    type: file
+    path: teaching.md
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+
+      - name: body
+        label: Page Content
+        type: rich-text
