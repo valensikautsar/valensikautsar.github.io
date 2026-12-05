@@ -1,0 +1,35 @@
+---
+layout: default
+---
+
+<main class="content">
+
+    <p>
+        <a href="{{ '/articles.html' | relative_url }}">
+            &larr; Back to Articles
+        </a>
+    </p>
+
+    <h1>{{ page.title | escape }}</h1>
+
+    <hr>
+
+    <p>
+        {% if page.category %}
+            {{ page.category | escape }}
+        {% endif %}
+
+        {% if page.published_on %}
+            | {{ page.published_on | date: "%d %B %Y" }}
+        {% endif %}
+    </p>
+
+    {% if page.cover %}
+        <img src="{{ page.cover | relative_url }}"
+             alt="{{ page.title | escape }}"
+             style="max-width: 100%; height: auto; border-radius: 8px;">
+    {% endif %}
+
+    {{ content }}
+
+</main>
