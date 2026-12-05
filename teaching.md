@@ -42,9 +42,3 @@ available on this page.
 ## **Additional Learning Resources**
 
 Additional teaching materials, scientific articles, and practical resources are available for students and researchers.
-
-![](/assets/images/profile.webp)
-
-[**Download Lecture Materials**](https://drive.google.com/file/d/1TBbPI1_zcAOTh7EcJ1ztW_AUS23vQkrn/view?usp=drive_link)
-
-**/**
