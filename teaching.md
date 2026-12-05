@@ -1,10 +1,9 @@
 ---
 layout: page
-title: Teaching
 permalink: /teaching.html
+title: Teaching
 ---
-
-Welcome to my teaching and learning resources.
+Welcome to my academic teaching and learning resources in agricultural science.
 
 This page provides educational materials for
 undergraduate and postgraduate students.
