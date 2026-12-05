@@ -10,11 +10,14 @@ settings:
     merge: true
 
 content:
+
+  # Teaching page
   - name: teaching
     label: Teaching
     type: file
     path: teaching.md
     fields:
+
       - name: title
         label: Page Title
         type: string
@@ -23,3 +26,50 @@ content:
       - name: body
         label: Page Content
         type: rich-text
+
+  # Articles collection
+  - name: articles
+    label: Articles
+    type: collection
+    path: _articles
+    filename: "{primary}.md"
+    format: yaml-frontmatter
+    subfolders: false
+
+    view:
+      fields: [title, category, published_on]
+      primary: title
+      default:
+        sort: published_on
+        order: desc
+
+    fields:
+
+      - name: title
+        label: Article Title
+        type: string
+        required: true
+
+      - name: published_on
+        label: Publication Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+
+      - name: category
+        label: Category
+        type: string
+
+      - name: description
+        label: Short Description
+        type: text
+
+      - name: cover
+        label: Cover Image
+        type: image
+
+      - name: body
+        label: Article Content
+        type: rich-text
+        required: true
