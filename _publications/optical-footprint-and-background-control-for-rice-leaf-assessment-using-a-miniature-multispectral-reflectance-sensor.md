@@ -1,7 +1,7 @@
 ---
 title: >-
-  Optical footprint and background control for rice leaf assessment using a
-  miniature multispectral reflectance sensor
+  Optical Footprint and Background Control for Rice Leaf Assessment Using a
+  Miniature Multispectral Reflectance Sensor
 authors: >-
   Kuni Faizah; Wahyono Wahyono; Jaka Widada; Valensi Kautsar; Iman Rahman;
   Yuliyan Dwi Prabowo; Arief Ika Uktoro; Kuwat Triyana
@@ -15,8 +15,8 @@ doi: 10.12912/27197050/241532
 external_url: https://doi.org/10.12912/27197050/241532
 full_text_url: https://www.ecoeet.com/Optical-footprint-and-background-control-for-rice-leaf-assessment-using-a-miniature,241532,0,2.html
 keywords: >-
-  chlorophyll; proximal sensing; leaf nitrogen; background interference;
-  miniature multispectral sensor; optical footprint; rice leaf
+  chlorophyll, proximal sensing, leaf nitrogen, background interference,
+  miniature multispectral sensor, optical footprint, rice leaf
 abstract: >-
   Reliable estimation of rice leaf nitrogen, chlorophyll, and SPAD supports
   precision nutrient management and crop phenotyping. However, measurements of
@@ -49,4 +49,5 @@ abstract: >-
   in prediction performance under the wide geometry, while the numerical SPAD
   performance of the independent narrow-geometry dataset cannot establish a
   geometry effect.
+sections: []
 ---
