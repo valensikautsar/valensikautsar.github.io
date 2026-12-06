@@ -23,5 +23,51 @@
 {% for item in site.extra_pages %}{% if item.show_in_nav %}<a href="{{ item.url | relative_url | escape }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% endif %}{% endfor %}
 </nav></div></header>
 {{ content }}
-<footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="{{ '/' | relative_url }}">{{ si.footer_name | default: site.title | escape }}</a><p>{{ site.data.site_info.footer_tagline | escape }}</p></div><div><p>{{ site.data.site_info.affiliation | escape }}</p><p>{{ site.data.site_info.location | escape }}</p>{% if site.data.site_info.email and site.data.site_info.email != '' %}<a href="mailto:{{ site.data.site_info.email | escape }}">{{ site.data.site_info.email | escape }}</a>{% endif %}{% if si.academic_links %}<div class="academic-links">{% for link in si.academic_links %}{% assign scheme = link.url | slice: 0, 8 %}{% if scheme == "https://" %}<a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }}</a>{% endif %}{% endfor %}</div>{% endif %}</div></div><div class="wrap copyright">© {{ site.time | date: '%Y' }} {{ si.footer_name | default: site.title | escape }}. All rights reserved.</div></footer>
-</body></html>
+<footer class="site-footer">
+
+    <div class="wrap footer-inner">
+
+        <div>
+            <a class="footer-brand"
+               href="{{ '/' | relative_url }}">
+                {{ si.footer_name | default: site.title | escape }}
+            </a>
+
+            <p>{{ si.footer_tagline | escape }}</p>
+
+            {% if si.academic_links %}
+            <div class="academic-links">
+                {% for link in si.academic_links %}
+                    {% assign scheme = link.url | slice: 0, 8 %}
+                    {% if scheme == "https://" %}
+                        <a href="{{ link.url | escape }}"
+                           rel="noopener noreferrer">
+                            {{ link.label | escape }}
+                        </a>
+                    {% endif %}
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+
+        <div>
+            <p>{{ si.affiliation | escape }}</p>
+            <p>{{ si.location | escape }}</p>
+
+            {% if si.email and si.email != '' %}
+                <a href="mailto:{{ si.email | escape }}">
+                    {{ si.email | escape }}
+                </a>
+            {% endif %}
+        </div>
+
+    </div>
+
+    <div class="wrap copyright">
+        © {{ site.time | date: '%Y' }}
+        {{ si.footer_name | default: site.title | escape }}.
+        All rights reserved.
+    </div>
+</footer>
+</body>
+</html>
