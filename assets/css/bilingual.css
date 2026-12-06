@@ -1,0 +1,8 @@
+/* Selective bilingual controls — preserve Soft Blue Pill navigation. */
+.translation-note{color:var(--ct-muted,#696A6C);font-size:.85rem;font-style:italic;}
+body .site-header nav .language-switch { display:inline-flex; align-items:center; gap:2px; border:1px solid var(--ct-border,#D6D9DD); border-radius:6px; padding:2px; margin-left:4px; align-self:center; flex:none; }
+body .site-header nav .language-switch a { padding:4px 7px; font-size:.82rem; line-height:1.2; text-decoration:none; border-radius:4px; box-shadow:none; }
+body .site-header nav .language-switch a[aria-current=true] { background:#DFEAF7; color:#00377B; font-weight:600; }
+body .site-header nav .language-switch a:hover { background:#E7EBF0; color:#00377B; text-decoration:none; }
+body .site-header nav .language-switch a:focus-visible { outline:2px solid #0B70A6; outline-offset:2px; }
+@media(max-width:760px){body .site-header nav .language-switch{align-self:flex-start;margin:6px 0;}}

@@ -24,7 +24,10 @@ content:
     label: Tagline
     type: string
   - name: intro
-    label: Intro
+    label: Intro - English
+    type: text
+  - name: intro_id
+    label: Intro - Bahasa Indonesia
     type: text
   - name: photo
     label: Photo
@@ -40,7 +43,10 @@ content:
       type: string
       required: true
     - name: description
-      label: Description
+      label: Description - English
+      type: text
+    - name: description_id
+      label: Description - Bahasa Indonesia
       type: text
 - name: about
   label: About Me
@@ -52,10 +58,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html
@@ -147,10 +159,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html
@@ -354,10 +372,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html
@@ -598,10 +622,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -803,10 +833,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html
@@ -1020,10 +1056,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html
@@ -1227,10 +1269,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html
@@ -1434,10 +1482,16 @@ content:
     type: string
     required: true
   - name: description
-    label: Short description
+    label: Short description - English
     type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia
+    type: text
+  - name: body_id
+    label: Page content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: body
-    label: Page content
+    label: Page content - English
     type: rich-text
     options:
       format: html

@@ -4,17 +4,24 @@ affiliation: INSTIPER Yogyakarta · Indonesia
 tagline: Soil Science · Plant Nutrition · Agricultural Data Analytics
 intro: My academic work connects soil, plants, technology and data to support sustainable agricultural
   systems. Explore research, teaching resources and scientific tools.
+intro_id: "Kegiatan akademik saya mengintegrasikan ilmu tanah, tanaman, teknologi, dan data untuk mendukung sistem pertanian berkelanjutan. Jelajahi penelitian, materi pengajaran, dan perangkat ilmiah."
 photo: /assets/images/profile.webp
 focus:
 - title: Soil Science & Plant Nutrition
   description: Soil fertility, nutrient dynamics and soil–plant interactions.
+  description_id: "Kesuburan tanah, dinamika hara, dan interaksi tanah–tanaman."
 - title: Sustainable Agriculture
   description: Water, carbon and environmental sustainability.
+  description_id: "Air, karbon, dan keberlanjutan lingkungan."
 - title: Sensors & IoT
   description: Sensor systems, IoT and real-time monitoring of soil, crops and the environment.
+  description_id: "Sistem sensor, IoT, serta pemantauan tanah, tanaman, dan lingkungan secara real-time."
 - title: Agricultural Data Analytics
   description: Statistics, modelling and machine learning.
+  description_id: "Statistika, pemodelan, dan machine learning."
 - title: Oil Palm Research
   description: Crop productivity, management and long-term sustainability.
+  description_id: "Produktivitas tanaman, pengelolaan perkebunan, dan keberlanjutan jangka panjang."
 - title: Agricultural Technology
   description: Practical scientific tools and data-driven approaches.
+  description_id: "Perangkat ilmiah praktis dan pendekatan berbasis data."

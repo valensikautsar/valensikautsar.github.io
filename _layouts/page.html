@@ -1,4 +1,6 @@
 ---
 layout: default
 ---
-<main id="main" class="wrap page-main"><header class="page-heading"><div class="eyebrow">ACADEMIC WEBSITE</div><h1>{{ page.title | escape }}</h1><span class="rule"></span>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}</header><div class="prose">{{ content }}</div>{% include sections.html %}</main>
+{% assign bp = page %}{% if page.source_url %}{% if page.source_url == '/' %}{% assign bp = site.pages | where: 'path', 'index.html' | first %}{% else %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}{% endif %}
+{% assign bdesc = bp.description | default: bp.description_id %}{% if page.bilingual_main and page.lang != 'en' and bp.description_id and bp.description_id != empty %}{% assign bdesc = bp.description_id %}{% endif %}
+<main id="main" class="wrap page-main"><header class="page-heading"><div class="eyebrow">ACADEMIC WEBSITE</div><h1>{{ bp.title | escape }}</h1><span class="rule"></span>{% if bdesc %}<p>{{ bdesc | escape }}</p>{% endif %}</header><div class="prose">{% include bilingual-body.html %}</div>{% include sections.html source=bp %}</main>

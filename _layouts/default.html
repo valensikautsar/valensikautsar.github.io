@@ -1,27 +1,34 @@
 {% assign si = site.data.site_info %}
 {% assign ap = site.data.appearance %}
+{% assign bp = page %}{% if page.source_url %}{% if page.source_url == '/' %}{% assign bp = site.pages | where: 'path', 'index.html' | first %}{% else %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}{% endif %}
+{% assign bdesc = bp.description | default: bp.description_id %}{% if page.bilingual_main and page.lang != 'en' and bp.description_id and bp.description_id != empty %}{% assign bdesc = bp.description_id %}{% endif %}
+{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html' | split: ',' %}{% assign bsource = page.source_url | default: page.url %}{% if bsource == '/index.html' %}{% assign bsource = '/' %}{% endif %}{% assign bhome = '/' %}{% if page.lang == 'en' %}{% assign bhome = '/en/' %}{% endif %}
+{% if bsource == '/' %}{% assign bdesc = site.data.home.intro | default: site.data.home.intro_id %}{% if page.lang != 'en' %}{% assign bdesc = site.data.home.intro_id | default: bdesc %}{% endif %}{% endif %}
 <!doctype html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ page.lang | default: 'en' | escape }}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ si.site_title | default: site.title | escape }}</title>
-<meta name="description" content="{{ page.description | default: si.site_description | default: site.description | escape }}">
+<title>{% if page.title %}{{ bp.title | default: page.title | escape }} · {% endif %}{{ si.site_title | default: site.title | escape }}</title>
+<meta name="description" content="{{ bdesc | default: si.site_description | default: site.description | escape }}">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/contemporary.css' | relative_url }}">
 <link rel="icon" href="{{ si.favicon | default: '/assets/images/favicon.png' | relative_url | escape }}">
 <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
-<meta property="og:title" content="{{ page.title | default: si.site_title | escape }}">
-<meta property="og:description" content="{{ page.description | default: si.site_description | escape }}">
+<meta property="og:title" content="{{ bp.title | default: page.title | default: si.site_title | escape }}">
+<meta property="og:description" content="{{ bdesc | default: si.site_description | escape }}">
+{% include bilingual-seo.html %}
+<link rel="stylesheet" href="{{ '/assets/css/bilingual.css' | relative_url }}">
 </head><body class="palette-{{ ap.palette | escape }} header-{{ ap.header_color | escape }} footer-{{ ap.footer_color | escape }} accent-{{ ap.accent | escape }} heading-{{ ap.heading_font | escape }} body-{{ ap.body_font | escape }} titles-{{ ap.heading_size | escape }} density-{{ ap.density | escape }} nav-{{ ap.header_layout | escape }} footer-layout-{{ ap.footer_layout | escape }}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="nav-inner">
-<a class="brand" href="{{ '/' | relative_url }}">{% if si.header_logo and si.header_logo != '' %}<img src="{{ si.header_logo | relative_url | escape }}" alt="" width="40" height="40">{% endif %}<span>{{ si.header_name | default: site.title | escape }}</span></a>
+<a class="brand" href="{{ bhome | relative_url }}">{% if si.header_logo and si.header_logo != '' %}<img src="{{ si.header_logo | relative_url | escape }}" alt="" width="40" height="40">{% endif %}<span>{{ si.header_name | default: site.title | escape }}</span></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
 <nav id="site-nav" aria-label="Main navigation">
 {% for item in site.data.navigation['items'] %}
-<a href="{{ item.url | relative_url | escape }}"{% if page.url == item.url or item.url == '/' and page.url == '/index.html' %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
+{% assign nav_url = item.url %}{% if page.lang == 'en' and bpaths contains item.url %}{% assign nav_url = '/en' | append: item.url %}{% endif %}<a href="{{ nav_url | relative_url | escape }}"{% if bsource == item.url or page.url == item.url or item.url == '/' and page.url == '/index.html' %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
 {% endfor %}
 {% for item in site.extra_pages %}{% if item.show_in_nav %}<a href="{{ item.url | relative_url | escape }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% endif %}{% endfor %}
+{% include bilingual-switch.html %}
 </nav></div></header>
 {{ content }}
 <footer class="site-footer">
@@ -30,7 +37,7 @@
 
         <div>
             <a class="footer-brand"
-               href="{{ '/' | relative_url }}">
+               href="{{ bhome | relative_url }}">
                 {{ si.footer_name | default: site.title | escape }}
             </a>
 

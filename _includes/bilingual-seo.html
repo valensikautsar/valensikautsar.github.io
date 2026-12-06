@@ -1,0 +1,1 @@
+{% if page.bilingual_main and bpaths contains bsource %}<link rel="alternate" hreflang="id" href="{{ bsource | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ '/en' | append: bsource | absolute_url }}"><link rel="alternate" hreflang="x-default" href="{{ bsource | absolute_url }}">{% endif %}
