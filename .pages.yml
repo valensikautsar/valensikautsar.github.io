@@ -1795,3 +1795,126 @@ content:
       values:
       - split
       - centered
+- name: contemporary_theme
+  label: Contemporary theme
+  type: file
+  path: _data/contemporary.yml
+  fields:
+  - name: bg
+    label: 'Page background (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: surface
+    label: 'Card background (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: header
+    label: 'Header background (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: header_text
+    label: 'Header text (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: hero
+    label: 'Hero background (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: hero_text
+    label: 'Hero text (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: button_text
+    label: 'Primary button text (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: text
+    label: 'Main text and headings (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: muted
+    label: 'Secondary text (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: accent
+    label: 'Links and buttons (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: secondary
+    label: 'Card accent (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: footer
+    label: 'Footer background (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: footer_text
+    label: 'Footer text (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: border
+    label: 'Borders and dividers (HEX, e.g. #FFFFFF)'
+    type: string
+    required: true
+  - name: heading_font
+    label: Heading font
+    type: select
+    required: true
+    options:
+      values:
+      - source-sans-3
+      - system
+      - arial
+      - georgia
+  - name: body_font
+    label: Body font
+    type: select
+    required: true
+    options:
+      values:
+      - source-sans-3
+      - system
+      - arial
+      - georgia
+  - name: card_radius
+    label: Card corner radius
+    type: select
+    required: true
+    options:
+      values:
+      - 0px
+      - 4px
+      - 6px
+      - 10px
+      - 14px
+  - name: content_width
+    label: Maximum content width
+    type: select
+    required: true
+    options:
+      values:
+      - 1000px
+      - 1100px
+      - 1200px
+      - 1320px
+      - 1440px
+  - name: portrait_shape
+    label: Profile photo shape
+    type: select
+    required: true
+    options:
+      values:
+      - rounded
+      - circle
+      - square
+  - name: portrait_size
+    label: Profile photo width
+    type: select
+    required: true
+    options:
+      values:
+      - 180px
+      - 200px
+      - 220px
+      - 260px
+      - 300px
