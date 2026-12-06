@@ -1,0 +1,3 @@
+{% assign pub = include.pub %}
+{% if pub.authors and pub.authors != empty %}<p class="pub-authors">{{ pub.authors | escape | replace: ';', ',' | replace: 'Valensi Kautsar', '<strong>Valensi Kautsar</strong>' | replace: 'V. Kautsar', '<strong>V. Kautsar</strong>' }}</p>{% endif %}
+<p class="pub-venue">{% if pub.venue %}<em>{{ pub.venue | escape }}</em>{% endif %}{% if pub.year %}{% if pub.venue %}, {% endif %}{{ pub.year | escape }}{% endif %}{% if pub.volume and pub.volume != empty %}, {{ pub.volume | escape }}{% endif %}{% if pub.issue and pub.issue != empty %}({{ pub.issue | escape }}){% endif %}{% if pub.pages and pub.pages != empty %}, {{ pub.pages | escape }}{% endif %}{% if pub.category and pub.category != empty %} · {{ pub.category | escape }}{% endif %}</p>

@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<main id="main" class="wrap page-main"><article class="article">
+<a class="back" href="{{ '/publications.html' | relative_url }}">← Back to Publications</a>
+<header class="page-heading"><div class="eyebrow">{{ page.category | default: 'PUBLICATION' | escape }}</div><h1>{{ page.title | escape }}</h1><span class="rule"></span></header>
+{% include publication-meta.html pub=page %}
+<p style="display:flex;flex-wrap:wrap;gap:1rem">{% include publication-links.html pub=page %}</p>
+{% if page.description and page.description != empty %}<p>{{ page.description | escape }}</p>{% endif %}
+{% if page.abstract and page.abstract != empty %}<section class="prose"><h2>Abstract</h2><p>{{ page.abstract | escape | newline_to_br }}</p></section>{% endif %}
+{% assign notes = content | strip %}{% if notes != empty %}<section class="prose"><h2>Additional information</h2>{{ content }}</section>{% endif %}
+{% if page.keywords and page.keywords != empty %}<p><strong>Keywords:</strong> {{ page.keywords | escape }}</p>{% endif %}
+{% include sections.html %}
+</article></main>

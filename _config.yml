@@ -41,7 +41,7 @@ defaults:
     path: ''
     type: publications
   values:
-    layout: entry
+    layout: publication
 - scope:
     path: ''
     type: resources

@@ -1,0 +1,15 @@
+{% assign pub = include.pub %}
+{% assign doi = pub.doi | default: '' | strip | remove_first: 'https://doi.org/' | remove_first: 'http://doi.org/' | remove_first: 'doi:' | strip %}
+{% assign doi_start = doi | slice: 0, 3 %}
+{% assign external_scheme = pub.external_url | slice: 0, 8 %}
+{% assign full_scheme = pub.full_text_url | slice: 0, 8 %}
+{% if doi_start == '10.' %}
+<a href="https://doi.org/{{ doi | escape }}" target="_blank" rel="noopener noreferrer">DOI ↗</a>
+{% endif %}
+{% if external_scheme == 'https://' %}
+{% assign ext_doi = pub.external_url | slice: 0, 16 %}
+{% if ext_doi != 'https://doi.org/' or doi_start != '10.' %}
+<a href="{{ pub.external_url | escape }}" target="_blank" rel="noopener noreferrer">{% if ext_doi == 'https://doi.org/' %}DOI{% else %}Publication{% endif %} ↗</a>
+{% endif %}
+{% endif %}
+{% if full_scheme == 'https://' %}<a href="{{ pub.full_text_url | escape }}" target="_blank" rel="noopener noreferrer">Full text ↗</a>{% endif %}

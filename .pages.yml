@@ -454,6 +454,8 @@ content:
     - venue
     search:
     - title
+    - authors
+    - venue
     sort:
     - year
     - title
@@ -465,27 +467,49 @@ content:
     label: Title
     type: string
     required: true
-  - name: description
-    label: Short description
-    type: text
-  - name: category
-    label: Category
-    type: string
   - name: authors
-    label: Authors
-    type: string
-  - name: venue
-    label: Journal / publisher
+    label: Authors (separate each author with a semicolon)
     type: string
   - name: year
     label: Year
     type: number
-  - name: external_url
-    label: External URL (https://...)
+  - name: category
+    label: Publication type (e.g. Journal article, Conference paper, Book, Book chapter)
     type: string
-    pattern: ^https?://.+$
+  - name: venue
+    label: Journal / publisher / conference
+    type: string
+  - name: volume
+    label: Volume
+    type: string
+  - name: issue
+    label: Issue
+    type: string
+  - name: pages
+    label: Pages or article number
+    type: string
+  - name: doi
+    label: DOI (e.g. 10.1234/example)
+    type: string
+  - name: external_url
+    label: Publication URL or DOI link (https://...)
+    type: string
+    pattern: ^https://.+$
+  - name: full_text_url
+    label: Full-text URL (https://...)
+    type: string
+    pattern: ^https://.+$
+  - name: keywords
+    label: Keywords
+    type: string
+  - name: description
+    label: Short description
+    type: text
+  - name: abstract
+    label: Abstract (optional)
+    type: text
   - name: body
-    label: Content
+    label: Additional information (optional; detail page only)
     type: rich-text
   - name: sections
     label: Optional layout sections
