@@ -1,29 +1,69 @@
-# Website configuration
 title: Valensi Kautsar
 description: Personal Academic Website
-url: "https://valensikautsar.github.io"
-baseurl: ""
-
-# Language
+url: https://valensikautsar.github.io
+baseurl: ''
 lang: en
-
-# Markdown settings
 markdown: kramdown
-
-# Collections
 collections:
   articles:
     output: true
     permalink: /articles/:name/
-
-# Default layout for articles
+  projects:
+    output: true
+    permalink: /research/:name/
+  publications:
+    output: true
+    permalink: /publications/:name/
+  resources:
+    output: true
+    permalink: /teaching/:name/
+  tools:
+    output: true
+    permalink: /tools/:name/
+  scholarships:
+    output: true
+    permalink: /scholarships/:name/
+  extra_pages:
+    output: true
+    permalink: /pages/:name/
 defaults:
-  - scope:
-      path: ""
-      type: articles
-    values:
-      layout: article
-
-# Excluded files
+- scope:
+    path: ''
+    type: articles
+  values:
+    layout: article
+- scope:
+    path: ''
+    type: projects
+  values:
+    layout: entry
+- scope:
+    path: ''
+    type: publications
+  values:
+    layout: entry
+- scope:
+    path: ''
+    type: resources
+  values:
+    layout: entry
+- scope:
+    path: ''
+    type: tools
+  values:
+    layout: entry
+- scope:
+    path: ''
+    type: scholarships
+  values:
+    layout: entry
+- scope:
+    path: ''
+    type: extra_pages
+  values:
+    layout: page
 exclude:
-  - README.md
+- README.md
+- PANDUAN.md
+- CHANGELOG.md
+- DEVELOPMENT.md

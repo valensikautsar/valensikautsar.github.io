@@ -1,7 +1,9 @@
 ---
-layout: page
+layout: directory
 permalink: /teaching.html
 title: Teaching
+collection_key: resources
+list_title: Teaching resources
 ---
 Welcome to my academic teaching and learning resources in agricultural science.
 
