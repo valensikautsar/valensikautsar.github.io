@@ -1,0 +1,10 @@
+palette: earth-forest
+header_color: forest
+footer_color: forest
+accent: khaki
+heading_font: serif
+body_font: sans
+heading_size: medium
+density: compact
+header_layout: inline
+footer_layout: split

@@ -1,75 +1,1773 @@
-# Pages CMS Configuration
-# Valensi Kautsar Academic Website
-
 media:
   input: assets/images
   output: /assets/images
-
 settings:
   content:
     merge: true
-
 content:
-
-  # Teaching page
-  - name: teaching
-    label: Teaching
-    type: file
-    path: teaching.md
+- name: home
+  label: Home
+  type: file
+  path: _data/home.yml
+  fields:
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: eyebrow
+    label: Eyebrow
+    type: string
+  - name: affiliation
+    label: Affiliation
+    type: string
+  - name: tagline
+    label: Tagline
+    type: string
+  - name: intro
+    label: Intro
+    type: text
+  - name: photo
+    label: Photo
+    type: image
+    required: true
+  - name: focus
+    label: Research areas
+    type: object
+    list: true
     fields:
-
-      - name: title
-        label: Page Title
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: description
+      label: Description
+      type: text
+- name: about
+  label: About Me
+  type: file
+  path: about.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
         type: string
-        required: true
-
-      - name: body
-        label: Page Content
+      - name: text
+        label: Text
         type: rich-text
-
-  # Articles collection
-  - name: articles
-    label: Articles
-    type: collection
-    path: _articles
-    filename: "{primary}.md"
-    format: yaml-frontmatter
-    subfolders: false
-
-    view:
-      fields: [title, category, published_on]
-      primary: title
-      default:
-        sort: published_on
-        order: desc
-
-    fields:
-
-      - name: title
-        label: Article Title
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
         type: string
-        required: true
-
-      - name: published_on
-        label: Publication Date
-        type: date
-        required: true
-        options:
-          format: yyyy-MM-dd
-
-      - name: category
-        label: Category
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
         type: string
-
-      - name: description
-        label: Short Description
-        type: text
-
-      - name: cover
-        label: Cover Image
+      - name: image
+        label: Image
         type: image
-
-      - name: body
-        label: Article Content
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
         type: rich-text
-        required: true
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: research
+  label: Research page
+  type: file
+  path: research.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: projects
+  label: Research projects
+  type: collection
+  path: _projects
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - category
+    search:
+    - title
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: category
+    label: Category
+    type: string
+  - name: cover
+    label: Cover image
+    type: image
+  - name: external_url
+    label: External URL (https://...)
+    type: string
+    pattern: ^https?://.+$
+  - name: body
+    label: Content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: publications_page
+  label: Publications page
+  type: file
+  path: publications.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: publications
+  label: Publications
+  type: collection
+  path: _publications
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - year
+    - venue
+    search:
+    - title
+    sort:
+    - year
+    - title
+    default:
+      sort: year
+      order: desc
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: category
+    label: Category
+    type: string
+  - name: authors
+    label: Authors
+    type: string
+  - name: venue
+    label: Journal / publisher
+    type: string
+  - name: year
+    label: Year
+    type: number
+  - name: external_url
+    label: External URL (https://...)
+    type: string
+    pattern: ^https?://.+$
+  - name: body
+    label: Content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: teaching
+  label: Teaching page
+  type: file
+  path: teaching.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: resources
+  label: Teaching resources
+  type: collection
+  path: _resources
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - category
+    search:
+    - title
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: category
+    label: Category
+    type: string
+  - name: cover
+    label: Cover image
+    type: image
+  - name: external_url
+    label: External URL (https://...)
+    type: string
+    pattern: ^https?://.+$
+  - name: body
+    label: Content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: articles_page
+  label: Articles page
+  type: file
+  path: articles.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: articles
+  label: Articles
+  type: collection
+  path: _articles
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - category
+    - published_on
+    search:
+    - title
+    sort:
+    - published_on
+    - title
+    default:
+      sort: published_on
+      order: desc
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: published_on
+    label: Publication date
+    type: date
+    required: true
+    options:
+      format: yyyy-MM-dd
+  - name: category
+    label: Category
+    type: string
+  - name: cover
+    label: Cover image
+    type: image
+  - name: body
+    label: Content
+    type: rich-text
+    required: true
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: tools_page
+  label: Scientific Tools & Data page
+  type: file
+  path: tools.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: tools
+  label: Tools, datasets & code
+  type: collection
+  path: _tools
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - category
+    search:
+    - title
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: category
+    label: Category
+    type: string
+  - name: cover
+    label: Cover image
+    type: image
+  - name: external_url
+    label: External URL (https://...)
+    type: string
+    pattern: ^https?://.+$
+  - name: body
+    label: Content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: scholarships_page
+  label: Scholarships page
+  type: file
+  path: scholarships.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: scholarships
+  label: Scholarship resources
+  type: collection
+  path: _scholarships
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - category
+    search:
+    - title
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: category
+    label: Category
+    type: string
+  - name: cover
+    label: Cover image
+    type: image
+  - name: external_url
+    label: External URL (https://...)
+    type: string
+    pattern: ^https?://.+$
+  - name: body
+    label: Content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: contact
+  label: Contact
+  type: file
+  path: contact.html
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      format: html
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+  format: yaml-frontmatter
+- name: extra_pages
+  label: Additional pages
+  type: collection
+  path: _extra_pages
+  filename: '{primary}.md'
+  format: yaml-frontmatter
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - show_in_nav
+    search:
+    - title
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Short description
+    type: text
+  - name: show_in_nav
+    label: Show in navigation
+    type: boolean
+    default: false
+  - name: body
+    label: Content
+    type: rich-text
+  - name: sections
+    label: Optional layout sections
+    type: block
+    list: true
+    blocks:
+    - name: text
+      label: Text section
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: columns
+      label: Two columns
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: left
+        label: Left column
+        type: rich-text
+      - name: right
+        label: Right column
+        type: rich-text
+    - name: image_left
+      label: Image left
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: image_right
+      label: Image right
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+      - name: text
+        label: Text
+        type: rich-text
+    - name: cards
+      label: Card gallery
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: cards
+        label: Cards
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Title
+          type: string
+          required: true
+        - name: text
+          label: Text
+          type: rich-text
+        - name: url
+          label: Link URL
+          type: string
+- name: site_info
+  label: Header, footer & site identity
+  type: file
+  path: _data/site_info.yml
+  fields:
+  - name: header_name
+    label: Header name
+    type: string
+    required: true
+  - name: header_logo
+    label: Header logo
+    type: image
+  - name: favicon
+    label: Favicon (transparent PNG recommended)
+    type: image
+    required: true
+  - name: footer_name
+    label: Footer name
+    type: string
+    required: true
+  - name: footer_tagline
+    label: Footer Tagline
+    type: string
+  - name: affiliation
+    label: Affiliation
+    type: string
+  - name: location
+    label: Location
+    type: string
+  - name: email
+    label: Email
+    type: string
+  - name: site_title
+    label: Default website title (SEO)
+    type: string
+    required: true
+  - name: site_description
+    label: Default search description (SEO)
+    type: text
+  - name: academic_links
+    label: Academic and social profile links
+    type: object
+    list: true
+    fields:
+    - name: label
+      label: Link label
+      type: string
+      required: true
+    - name: url
+      label: HTTPS URL
+      type: string
+      required: true
+      pattern: ^https://[^\s]+$
+- name: navigation
+  label: Navigation manager
+  type: file
+  path: _data/navigation.yml
+  fields:
+  - name: items
+    label: Menu links (reorder items to change navigation)
+    type: object
+    list: true
+    fields:
+    - name: label
+      label: Menu label
+      type: string
+      required: true
+    - name: url
+      label: Internal path, e.g. /research.html
+      type: string
+      required: true
+      pattern: ^/(?!/)[A-Za-z0-9_./-]*$
+- name: appearance
+  label: Appearance settings
+  type: file
+  path: _data/appearance.yml
+  fields:
+  - name: palette
+    label: Color palette
+    type: select
+    required: true
+    options:
+      values:
+      - earth-forest
+      - soft-sage
+      - modern-green
+      - botanical
+  - name: header_color
+    label: Header color
+    type: select
+    required: true
+    options:
+      values:
+      - forest
+      - diamine
+      - olive
+      - slate
+      - dusky
+      - ivory
+  - name: footer_color
+    label: Footer color
+    type: select
+    required: true
+    options:
+      values:
+      - forest
+      - diamine
+      - olive
+      - slate
+      - dusky
+      - ivory
+  - name: accent
+    label: Accent color
+    type: select
+    required: true
+    options:
+      values:
+      - khaki
+      - green
+      - olive
+      - sage
+  - name: heading_font
+    label: Heading font
+    type: select
+    required: true
+    options:
+      values:
+      - serif
+      - sans
+  - name: body_font
+    label: Body font
+    type: select
+    required: true
+    options:
+      values:
+      - sans
+      - serif
+  - name: heading_size
+    label: Heading size
+    type: select
+    required: true
+    options:
+      values:
+      - small
+      - medium
+      - large
+  - name: density
+    label: Layout spacing
+    type: select
+    required: true
+    options:
+      values:
+      - compact
+      - comfortable
+  - name: header_layout
+    label: Header layout
+    type: select
+    required: true
+    options:
+      values:
+      - inline
+      - stacked
+  - name: footer_layout
+    label: Footer layout
+    type: select
+    required: true
+    options:
+      values:
+      - split
+      - centered

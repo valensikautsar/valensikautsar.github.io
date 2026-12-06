@@ -1,71 +1,27 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang }}">
-
+{% assign si = site.data.site_info %}
+{% assign ap = site.data.appearance %}
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>{{ page.title }} | {{ site.title }}</title>
-
-    <link rel="stylesheet"
-          href="{{ '/assets/css/style.css' | relative_url }}">
-
-    <link rel="icon"
-          type="image/webp"
-          href="{{ '/assets/images/profile.webp' | relative_url }}">
-
-</head>
-
-<body>
-
-<nav>
-    <a href="{{ '/' | relative_url }}">
-        Home
-    </a>
-
-    <a href="{{ '/about.html' | relative_url }}">
-        About Me
-    </a>
-
-    <a href="{{ '/research.html' | relative_url }}">
-        Research
-    </a>
-
-    <a href="{{ '/teaching.html' | relative_url }}">
-        Teaching
-    </a>
-    <a href="{{ '/articles.html' | relative_url }}">
-    Articles
-</a>
-</nav>
-
-    {{ content }}
-
-    <footer class="site-footer">
-
-        <div class="footer-inner">
-
-            <div>
-                <h3>{{ site.title }}</h3>
-                <p>Science · Education · Sustainability</p>
-            </div>
-
-            <div>
-                <p>INSTIPER Yogyakarta</p>
-                <p>Indonesia</p>
-            </div>
-
-        </div>
-
-        <div class="footer-copyright">
-            &copy; {{ site.time | date: "%Y" }}
-            {{ site.title }}. All rights reserved.
-        </div>
-
-    </footer>
-
-</body>
-
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ si.site_title | default: site.title | escape }}</title>
+<meta name="description" content="{{ page.description | default: si.site_description | default: site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="icon" href="{{ si.favicon | default: '/assets/images/favicon.png' | relative_url | escape }}">
+<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<meta property="og:title" content="{{ page.title | default: si.site_title | escape }}">
+<meta property="og:description" content="{{ page.description | default: si.site_description | escape }}">
+</head><body class="palette-{{ ap.palette | escape }} header-{{ ap.header_color | escape }} footer-{{ ap.footer_color | escape }} accent-{{ ap.accent | escape }} heading-{{ ap.heading_font | escape }} body-{{ ap.body_font | escape }} titles-{{ ap.heading_size | escape }} density-{{ ap.density | escape }} nav-{{ ap.header_layout | escape }} footer-layout-{{ ap.footer_layout | escape }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-inner">
+<a class="brand" href="{{ '/' | relative_url }}">{% if si.header_logo and si.header_logo != '' %}<img src="{{ si.header_logo | relative_url | escape }}" alt="" width="40" height="40">{% endif %}<span>{{ si.header_name | default: site.title | escape }}</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
+<nav id="site-nav" aria-label="Main navigation">
+{% for item in site.data.navigation['items'] %}
+<a href="{{ item.url | relative_url | escape }}"{% if page.url == item.url or item.url == '/' and page.url == '/index.html' %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
+{% endfor %}
+{% for item in site.extra_pages %}{% if item.show_in_nav %}<a href="{{ item.url | relative_url | escape }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% endif %}{% endfor %}
+</nav></div></header>
+{{ content }}
+<footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="{{ '/' | relative_url }}">{{ si.footer_name | default: site.title | escape }}</a><p>{{ site.data.site_info.footer_tagline | escape }}</p></div><div><p>{{ site.data.site_info.affiliation | escape }}</p><p>{{ site.data.site_info.location | escape }}</p>{% if site.data.site_info.email and site.data.site_info.email != '' %}<a href="mailto:{{ site.data.site_info.email | escape }}">{{ site.data.site_info.email | escape }}</a>{% endif %}{% if si.academic_links %}<div class="academic-links">{% for link in si.academic_links %}{% assign scheme = link.url | slice: 0, 8 %}{% if scheme == "https://" %}<a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }}</a>{% endif %}{% endfor %}</div>{% endif %}</div></div><div class="wrap copyright">© {{ site.time | date: '%Y' }} {{ si.footer_name | default: site.title | escape }}. All rights reserved.</div></footer>
+</body></html>
