@@ -1,19 +1,19 @@
 items:
-- label: Home
-  url: /
-- label: About Me
-  url: /about.html
-- label: Research
-  url: /research.html
-- label: Publications
-  url: /publications.html
-- label: Teaching
-  url: /teaching.html
-- label: Articles
-  url: /articles.html
-- label: Scientific Tools & Data
-  url: /tools.html
-- label: Scholarships
-  url: /scholarships.html
-- label: Contact
-  url: /contact.html
+  - label: Home
+    url: /
+  - label: About
+    url: /about.html
+  - label: Research
+    url: /research.html
+  - label: Publications
+    url: /publications.html
+  - label: Teaching
+    url: /teaching.html
+  - label: Articles
+    url: /articles.html
+  - label: Scientific Tools & Data
+    url: /tools.html
+  - label: Scholarships
+    url: /scholarships.html
+  - label: Contact
+    url: /contact.html
