@@ -1,12 +1,24 @@
-footer_tagline: Driven scientist · Soil Science · Sustainability
-affiliation: INSTIPER Yogyakarta
-location: Indonesia
-email: ''
 header_name: Valensi Kautsar
 header_logo: /assets/images/profile.webp
 favicon: /assets/images/favicon.png
 footer_name: Valensi Kautsar
-site_title: Valensi Kautsar
-site_description: Academic website on soil science, plant nutrition, sustainability and agricultural data
+footer_tagline: Driven scientist · Soil Science · Sustainability
+affiliation: INSTIPER Yogyakarta
+location: Indonesia
+email: ""
+site_title: Valensi Kautsar, Ph.D. | Soil Science and Plant Nutrition
+site_description: >-
+  Academic website of Valensi Kautsar, Ph.D., focusing on soil science, plant
+  nutrition, sustainable agriculture, Sensors & IoT, and agricultural data
   analytics.
-academic_links: []
+academic_links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=gX4DPAsAAAAJ&hl=en&oi=ao
+  - label: Scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=57201777891
+  - label: ORCID
+    url: https://orcid.org/0000-0003-4748-7146
+  - label: SINTA
+    url: https://sinta.kemdiktisaintek.go.id/authors/profile/6067737
+  - label: WhatsApp
+    url: https://wa.me/6281227605905
