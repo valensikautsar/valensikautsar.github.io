@@ -1,42 +1,119 @@
 ---
-title: Pseudoreplikasi (Bagian 1) (Pseudoreplication (Part 1))
+source_language: id
+source_url_original: https://www.valensikautsar.com/artikel/statistika/pseudoreplikasi-bagian-1
+cover_in_body: false
+revised_on: 2026-12-07
+title: Pseudoreplication (Part 1)
 title_id: Pseudoreplikasi (Bagian 1)
 description: Independent replication and pseudoreplication in experimental design.
 description_id: Konsep ulangan independen dan pseudoreplikasi dalam rancangan percobaan.
-published_on: '2022-03-16'
+published_on: 2022-03-16
 category: Statistics
 cover: /assets/images/articles/statistika/pseudoreplikasi-bagian-2/pseudoreplikasi-bagian-2-01.webp
 cover_fit: contain
 cover_ratio: original
 cover_width: large
-source_language: id
-source_url_original: https://www.valensikautsar.com/artikel/statistika/pseudoreplikasi-bagian-1
-sections: []
-body_id: |-
+body_id: >-
   <p class="article-byline"><strong>Valensi Kautsar dan Kuni Faizah</strong></p>
-  <h3>Apa itu Pseudoreplikasi</h3>
-  <p> Istilah <em>pseudoreplication</em> atau pseudoreplikasi atau ulangan semu diciptakan oleh Hurlbert (1984) untuk merujuk pada "<em>the use of inferential statistics to test for treatment effects with data from experiments where either treatments are not replicated (though samples may be) or replicates are not statistically independent</em>" atau secara singkatnya perlakuan yang kita gunakan tidak diulang secara independen. Oleh karenanya ulangan yang kita gunakan dalam perlakuan tidak benar-benar merupakan sebuah ulangan. Dalam makalah tersebut, Hurlbert menjelaskan mengenai <em>ecological field experiments</em>, akan tetapi <em>pseudoreplication</em> sangat dapat terjadi dalam bidang yang lain.</p>
-  <p>Untuk dapat memahami mengenai pseudoreplikasi, mari kita lihat contoh kasus berikut dan gambar berikut:</p>
-  <figure class="article-figure"><a href="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-01.webp" rel="noopener noreferrer" target="_blank"><img alt="Contoh perlakuan dosis urea." loading="lazy" src="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-01.webp"/></a><figcaption>Contoh perlakuan dosis urea.</figcaption></figure>
-  <p>Misalkan Anda ingin mengetahui pengaruh dosis pupuk urea terhadap tinggi tanaman. Dosis urea yang Anda gunakan adalah 50, 100, dan 150 kg ha<sup>–1</sup>. Selanjutnya Anda membagi lahan menjadi 3 petak besar untuk masing-masing perlakuan seperti pada gambar.</p>
-  <p>Tiap petak, Anda mengambil 5 tanaman untuk dijadikan ulangan. Pengambilan sampel tanaman semacam ini tidak dapat dianggap ulangan, melainkan sebuah pseudoreplikasi. Rancangan semacam ini merupakan kesalahan yang fatal karena seharusnya Anda dapat membuat atau membagi beberapa petak lain sebagai ulangan. Alasan bahwa petak tersebut luas, tidak bisa dijadikan pembenaran dalam rancangan tersebut, karena dalam statistik memerlukan ulangan yang independen.</p>
-  <h3><strong>P</strong><strong>seudoreplikasi dimungkinkan</strong></h3>
-  <p>Pada beberapa kasus, ulangan independen sulit diperoleh. Misalnya, Anda ingin mengetahui perbedaan C-organik tanah pada hutan primer dan sekunder, tetapi hanya mengambil sampel dari satu lokasi untuk masing-masing tipe hutan. Sebanyak apa pun sampel diambil, sampel itu bukan ulangan independen tipe hutan. Untuk menggeneralisasi pengaruh tipe hutan, diperlukan beberapa lokasi independen yang relevan. Jika tidak memungkinkan, penelitian masih dapat menghasilkan perbandingan deskriptif kedua lokasi, dengan batas inferensi yang dinyatakan secara jelas. Pseudoreplikasi tidak menjadi valid untuk uji pengaruh umum hanya karena ulangan sulit diperoleh.</p>
-  <p>Contoh yang lebih ekstrem: kita ingin membandingkan tanah di Bumi dan Mars. Karena masing-masing hanya ada satu planet, berapa pun sampel yang diambil tidak akan menghasilkan ulangan independen pada tingkat planet. Perbandingan deskriptif tetap menarik secara ilmiah, asalkan pertanyaan dan kesimpulannya sesuai dengan unit pengamatan yang tersedia.</p>
-  <p>Mari kita melihat berbagai contoh layout rancangan percobaan berikut agar memudahkan kita memahami pseudoreplikasi. </p>
-  <figure class="article-figure"><a href="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-02.webp" rel="noopener noreferrer" target="_blank"><img alt="Ilustrasi berbagai tata letak percobaan." loading="lazy" src="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-02.webp"/></a><figcaption>Ilustrasi berbagai tata letak percobaan.</figcaption></figure>
-  <h3>Replikasi</h3>
-  <p>Dalam ANOVA, ulangan independen diperlukan untuk memperkirakan keragaman antarunit percobaan dan membedakan pengaruh perlakuan dari variasi acak. Perbedaan irigasi, kualitas tanah, dan kondisi lain dapat memengaruhi hasil. Pengacakan membantu menghindari bias sistematis, sedangkan pengelompokan membantu mengendalikan sumber keragaman yang diketahui.</p>
-  <p>Periksa rancangan percobaan secara kritis sebelum penelitian. Gunakan unit percobaan independen, pengacakan yang tepat, dan pengelompokan jika diperlukan, baik di lahan, rumah kaca, laboratorium, maupun growth chamber. Subsampel dan pengukuran berulang membantu memperkirakan nilai tiap unit, tetapi tidak menggantikan ulangan perlakuan.</p>
-  <p><a href="/articles/pseudoreplikasi-bagian-2/"><em>Selanjutnya Pseudoreplikasi bagian 2</em></a></p>
-  <h3>Pustaka:</h3>
-  <ul><li><p>Hurlbert, Stuart H. 1984. "Pseudoreplication and the design of ecological field experiments." Ecological Monographs 54 (2): 187-211. </p></li><li><p>Kautsar, V. dan Faizah, K. 2021. Agrostatistika: Pengolahan Data dengan SPSS. INSTIPER Press, Yogyakarta</p></li></ul>
-  <p class="article-archive-note">Pada ilustrasi rancangan, completely randomized design berarti Rancangan Acak Lengkap (RAL), sedangkan randomized block design berarti Rancangan Acak Kelompok (RAK).</p>
-  <p><strong>Additional reference / Referensi tambahan:</strong> <a href="https://academic.oup.com/jxb/article/72/15/5270/6329731" rel="noopener noreferrer" target="_blank">The importance of independent replication of treatments in plant science</a>.</p>
-cover_in_body: false
-revised_on: '2026-12-07'
----
 
+  <h3>Apa itu Pseudoreplikasi</h3>
+
+  <p> Istilah <em>pseudoreplication</em> atau pseudoreplikasi atau ulangan semu
+  diciptakan oleh Hurlbert (1984) untuk merujuk pada "<em>the use of inferential
+  statistics to test for treatment effects with data from experiments where
+  either treatments are not replicated (though samples may be) or replicates are
+  not statistically independent</em>" atau secara singkatnya perlakuan yang kita
+  gunakan tidak diulang secara independen. Oleh karenanya ulangan yang kita
+  gunakan dalam perlakuan tidak benar-benar merupakan sebuah ulangan. Dalam
+  makalah tersebut, Hurlbert menjelaskan mengenai <em>ecological field
+  experiments</em>, akan tetapi <em>pseudoreplication</em> sangat dapat terjadi
+  dalam bidang yang lain.</p>
+
+  <p>Untuk dapat memahami mengenai pseudoreplikasi, mari kita lihat contoh kasus
+  berikut dan gambar berikut:</p>
+
+  <figure class="article-figure"><a
+  href="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-01.webp"
+  rel="noopener noreferrer" target="_blank"><img alt="Contoh perlakuan dosis
+  urea." loading="lazy"
+  src="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-01.webp"/></a><figcaption>Contoh
+  perlakuan dosis urea.</figcaption></figure>
+
+  <p>Misalkan Anda ingin mengetahui pengaruh dosis pupuk urea terhadap tinggi
+  tanaman. Dosis urea yang Anda gunakan adalah 50, 100, dan 150 kg
+  ha<sup>–1</sup>. Selanjutnya Anda membagi lahan menjadi 3 petak besar untuk
+  masing-masing perlakuan seperti pada gambar.</p>
+
+  <p>Tiap petak, Anda mengambil 5 tanaman untuk dijadikan ulangan. Pengambilan
+  sampel tanaman semacam ini tidak dapat dianggap ulangan, melainkan sebuah
+  pseudoreplikasi. Rancangan semacam ini merupakan kesalahan yang fatal karena
+  seharusnya Anda dapat membuat atau membagi beberapa petak lain sebagai
+  ulangan. Alasan bahwa petak tersebut luas, tidak bisa dijadikan pembenaran
+  dalam rancangan tersebut, karena dalam statistik memerlukan ulangan yang
+  independen.</p>
+
+  <h3><strong>P</strong><strong>seudoreplikasi dimungkinkan</strong></h3>
+
+  <p>Pada beberapa kasus, ulangan independen sulit diperoleh. Misalnya, Anda
+  ingin mengetahui perbedaan C-organik tanah pada hutan primer dan sekunder,
+  tetapi hanya mengambil sampel dari satu lokasi untuk masing-masing tipe hutan.
+  Sebanyak apa pun sampel diambil, sampel itu bukan ulangan independen tipe
+  hutan. Untuk menggeneralisasi pengaruh tipe hutan, diperlukan beberapa lokasi
+  independen yang relevan. Jika tidak memungkinkan, penelitian masih dapat
+  menghasilkan perbandingan deskriptif kedua lokasi, dengan batas inferensi yang
+  dinyatakan secara jelas. Pseudoreplikasi tidak menjadi valid untuk uji
+  pengaruh umum hanya karena ulangan sulit diperoleh.</p>
+
+  <p>Contoh yang lebih ekstrem: kita ingin membandingkan tanah di Bumi dan Mars.
+  Karena masing-masing hanya ada satu planet, berapa pun sampel yang diambil
+  tidak akan menghasilkan ulangan independen pada tingkat planet. Perbandingan
+  deskriptif tetap menarik secara ilmiah, asalkan pertanyaan dan kesimpulannya
+  sesuai dengan unit pengamatan yang tersedia.</p>
+
+  <p>Mari kita melihat berbagai contoh layout rancangan percobaan berikut agar
+  memudahkan kita memahami pseudoreplikasi. </p>
+
+  <figure class="article-figure"><a
+  href="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-02.webp"
+  rel="noopener noreferrer" target="_blank"><img alt="Ilustrasi berbagai tata
+  letak percobaan." loading="lazy"
+  src="/assets/images/articles/statistika/pseudoreplikasi-bagian-1/pseudoreplikasi-bagian-1-02.webp"/></a><figcaption>Ilustrasi
+  berbagai tata letak percobaan.</figcaption></figure>
+
+  <h3>Replikasi</h3>
+
+  <p>Dalam ANOVA, ulangan independen diperlukan untuk memperkirakan keragaman
+  antarunit percobaan dan membedakan pengaruh perlakuan dari variasi acak.
+  Perbedaan irigasi, kualitas tanah, dan kondisi lain dapat memengaruhi hasil.
+  Pengacakan membantu menghindari bias sistematis, sedangkan pengelompokan
+  membantu mengendalikan sumber keragaman yang diketahui.</p>
+
+  <p>Periksa rancangan percobaan secara kritis sebelum penelitian. Gunakan unit
+  percobaan independen, pengacakan yang tepat, dan pengelompokan jika
+  diperlukan, baik di lahan, rumah kaca, laboratorium, maupun growth chamber.
+  Subsampel dan pengukuran berulang membantu memperkirakan nilai tiap unit,
+  tetapi tidak menggantikan ulangan perlakuan.</p>
+
+  <p><a href="/articles/pseudoreplikasi-bagian-2/"><em>Selanjutnya
+  Pseudoreplikasi bagian 2</em></a></p>
+
+  <h3>Pustaka:</h3>
+
+  <ul><li><p>Hurlbert, Stuart H. 1984. "Pseudoreplication and the design of
+  ecological field experiments." Ecological Monographs 54 (2): 187-211.
+  </p></li><li><p>Kautsar, V. dan Faizah, K. 2021. Agrostatistika: Pengolahan
+  Data dengan SPSS. INSTIPER Press, Yogyakarta</p></li></ul>
+
+  <p class="article-archive-note">Pada ilustrasi rancangan, completely
+  randomized design berarti Rancangan Acak Lengkap (RAL), sedangkan randomized
+  block design berarti Rancangan Acak Kelompok (RAK).</p>
+
+  <p><strong>Additional reference / Referensi tambahan:</strong> <a
+  href="https://academic.oup.com/jxb/article/72/15/5270/6329731" rel="noopener
+  noreferrer" target="_blank">The importance of independent replication of
+  treatments in plant science</a>.</p>
+sections: []
+---
 <p class="article-byline"><strong>Valensi Kautsar and Kuni Faizah</strong></p>
 <h2>What is pseudoreplication?</h2>
 <p>Hurlbert (1984) introduced the term pseudoreplication to describe inferential tests of treatment effects when treatments are not independently replicated or when the apparent replicates are not statistically independent. Although his paper focused on ecological field experiments, the problem extends to many areas of research.</p>
