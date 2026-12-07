@@ -1,35 +1,107 @@
 ---
-title: 'Gaya Hidup Boros Hara dan Air (Resource-Intensive Lifestyles: Nutrients and Water)'
+source_language: id
+source_url_original: https://www.valensikautsar.com/artikel/artikel-lain/gaya-hidup-boros-hara-dan-air
+cover_in_body: true
+revised_on: 2026-12-07
+title: "Resource-Intensive Lifestyles: Nutrients and Water"
 title_id: Gaya Hidup Boros Hara dan Air
 description: The relationship between consumption patterns, nitrogen use and water use.
 description_id: Hubungan pola konsumsi dengan penggunaan nitrogen dan air.
-published_on: '2022-09-27'
+published_on: 2022-09-27
 category: Academic & Other Topics
 cover: /assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-01.webp
 cover_fit: contain
 cover_ratio: original
 cover_width: large
-source_language: id
-source_url_original: https://www.valensikautsar.com/artikel/artikel-lain/gaya-hidup-boros-hara-dan-air
-sections: []
-body_id: |
+body_id: >
   <p class="article-byline"><strong>Valensi Kautsar</strong></p>
-  <p>Indonesia menghadapi peluang sekaligus tantangan demografi. Bonus demografi bukan sekadar peningkatan jumlah penduduk, melainkan potensi manfaat ekonomi ketika proporsi penduduk usia kerja relatif besar, dengan dukungan pendidikan, lapangan kerja, dan kondisi lainnya. Pertambahan penduduk dapat menjadi peluang atau beban, bergantung pada kesiapan kita.</p>
-  <p> Bagi bidang pertanian, pertambahan jumlah penduduk berarti tantangan besar, bagaimana kita mampu menghasilkan produk pangan yang berkualitas, serta berusaha meningkatkan pemerataan pangan. Pada banyak kondisi, pangan kita sebenarnya cukup, hanya saja tidak merata. Di satu sisi, kita melihat bagaimana makanan terbuang dengan sia-sia, sementara di sisi lain kita juga melihat bagaimana sebagian rakyat kesulitan dalam mencukupi pangan hari itu juga.</p>
-  <p>Seiring perkembangan masyarakat, pola konsumsi turut berubah. Beras telah lama menjadi pangan pokok di Indonesia, dan peningkatan kesejahteraan dapat mendorong diversifikasi konsumsi, termasuk sayur dan produk hewani. Perubahan gaya hidup ini memengaruhi kebutuhan unsur hara dan air dalam rantai produksi pangan.</p>
-  <figure class="article-figure"><a href="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-01.webp" rel="noopener noreferrer" target="_blank"><img alt="Ilustrasi aliran nitrogen pada rantai pangan." loading="lazy" src="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-01.webp"/></a><figcaption>Ilustrasi aliran nitrogen pada rantai pangan.</figcaption></figure>
-  <p>Pada ilustrasi di atas, untuk menghasilkan 1 g N dalam tepung diperlukan sekitar 1,3 g N dalam biji-bijian, dan tanaman mengambil sekitar 3 g N dari tanah. Jika seluruh 3 g N tersebut diasumsikan berasal dari urea berkadar N 46%, ekuivalennya sekitar 6,5 g urea. Namun, kebutuhan pupuk aktual berbeda karena N juga dapat berasal dari cadangan tanah dan sumber lain, serta tidak semua N pupuk diserap tanaman. Dalam ilustrasi, 1 g N keju memerlukan 1,2 g N susu, 6 g N pakan, dan 14 g N yang diambil dari tanah. Untuk daging sapi, ilustrasi menggunakan 21 g N dari tanah per 1 g N produk. Misalkan 200 g daging mengandung 35,7 g protein, setara sekitar 5,7 g N dengan faktor konversi 6,25. Aliran N dari tanah dalam contoh tersebut mencapai sekitar 120 g N, atau ekuivalen 260 g urea jika seluruh N berasal dari urea. Angka-angka ini adalah ilustrasi rantai pangan, bukan rekomendasi pemupukan ataupun nilai universal.</p>
-  <p>Dengan ilustrasi tersebut, maka kita bisa memahami seberapa besar kita menghabiskan sumber daya alam. Oleh karenanya sangat disayangkan apabila kita menghabiskan sumber daya alam, tanpa berbuat hal baik demi alam. Setiap kehadiran kita di muka bumi pasti ada tujuannya, bukan hanya sekadar menghabiskan sumber daya alam. Mari kita berbuat baik, agar kehadiran di alam ini menjadi berkah bagi alam semesta, bukan hanya menjadi beban.</p>
-  <p>Ilustrasi di atas baru sebatas nitrogen, padahal dalam satu menu makan kita, tentu bukan hanya nitrogen yang diambil oleh tanaman, melainkan juga unsur hara lain, baik itu fosfor, kalium, kalsium, magnesium, sulfur, dan sebagainya.</p>
-  <figure class="article-figure"><a href="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-02.webp" rel="noopener noreferrer" target="_blank"><img alt="Ilustrasi jejak air pada produk pangan." loading="lazy" src="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-02.webp"/></a><figcaption>Ilustrasi jejak air pada produk pangan.</figcaption></figure>
-  <p>Dalam setiap produk yang kita konsumsi terdapat jejak air (water footprint). Sebagai ilustrasi rata-rata global, jejak air daging sapi sekitar 15.415 L/kg, sedangkan daging ayam sekitar 4.325 L/kg. Angka tersebut dapat mencakup komponen air hijau, biru, dan abu-abu, sehingga bukan semata-mata volume air minum ternak atau air irigasi. Nilai aktual berbeda menurut lokasi, sistem produksi, serta metode perhitungan. Beberapa pangan nabati, seperti kentang, brokoli, dan tomat, sering memiliki jejak air per satuan massa yang lebih rendah.</p>
-  <p>Belum lagi kalau kalian adalah anak senja yang suka menghabiskan waktu magrib dengan menyeruput kopi. Pada ilustrasi lama, secangkir kopi memiliki jejak air sekitar 140 liter, sementara teh sekitar 35 liter. Nilainya bergantung pada ukuran sajian dan kondisi produksi.</p>
-  <p>Informasi bahwa daging sapi pada ilustrasi memiliki jejak nitrogen dan air lebih tinggi daripada beberapa sayuran bukan berarti saya mengajak rekan-rekan untuk menghindari daging. Marilah kita menghargai apa yang kita makan. Dalam piring kita ada jerih payah petani atau peternak, serta nitrogen, fosfor, kalium, air, dan berbagai sumber daya yang digunakan untuk menghasilkan makanan tersebut.</p>
-  <p>Sehingga alangkah zalimnya apabila kita makan dengan begitu santai, bahkan tanpa berdoa, tanpa menyadari ada peran penting alam melalui aturan Tuhan dalam setiap butir nasi di piring kita.</p>
-cover_in_body: true
-revised_on: '2026-12-07'
----
 
+  <p>Indonesia menghadapi peluang sekaligus tantangan demografi. Bonus demografi
+  bukan sekadar peningkatan jumlah penduduk, melainkan potensi manfaat ekonomi
+  ketika proporsi penduduk usia kerja relatif besar, dengan dukungan pendidikan,
+  lapangan kerja, dan kondisi lainnya. Pertambahan penduduk dapat menjadi
+  peluang atau beban, bergantung pada kesiapan kita.</p>
+
+  <p> Bagi bidang pertanian, pertambahan jumlah penduduk berarti tantangan
+  besar, bagaimana kita mampu menghasilkan produk pangan yang berkualitas, serta
+  berusaha meningkatkan pemerataan pangan. Pada banyak kondisi, pangan kita
+  sebenarnya cukup, hanya saja tidak merata. Di satu sisi, kita melihat
+  bagaimana makanan terbuang dengan sia-sia, sementara di sisi lain kita juga
+  melihat bagaimana sebagian rakyat kesulitan dalam mencukupi pangan hari itu
+  juga.</p>
+
+  <p>Seiring perkembangan masyarakat, pola konsumsi turut berubah. Beras telah
+  lama menjadi pangan pokok di Indonesia, dan peningkatan kesejahteraan dapat
+  mendorong diversifikasi konsumsi, termasuk sayur dan produk hewani. Perubahan
+  gaya hidup ini memengaruhi kebutuhan unsur hara dan air dalam rantai produksi
+  pangan.</p>
+
+  <figure class="article-figure"><a
+  href="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-01.webp"
+  rel="noopener noreferrer" target="_blank"><img alt="Ilustrasi aliran nitrogen
+  pada rantai pangan." loading="lazy"
+  src="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-01.webp"/></a><figcaption>Ilustrasi
+  aliran nitrogen pada rantai pangan.</figcaption></figure>
+
+  <p>Pada ilustrasi di atas, untuk menghasilkan 1 g N dalam tepung diperlukan
+  sekitar 1,3 g N dalam biji-bijian, dan tanaman mengambil sekitar 3 g N dari
+  tanah. Jika seluruh 3 g N tersebut diasumsikan berasal dari urea berkadar N
+  46%, ekuivalennya sekitar 6,5 g urea. Namun, kebutuhan pupuk aktual berbeda
+  karena N juga dapat berasal dari cadangan tanah dan sumber lain, serta tidak
+  semua N pupuk diserap tanaman. Dalam ilustrasi, 1 g N keju memerlukan 1,2 g N
+  susu, 6 g N pakan, dan 14 g N yang diambil dari tanah. Untuk daging sapi,
+  ilustrasi menggunakan 21 g N dari tanah per 1 g N produk. Misalkan 200 g
+  daging mengandung 35,7 g protein, setara sekitar 5,7 g N dengan faktor
+  konversi 6,25. Aliran N dari tanah dalam contoh tersebut mencapai sekitar 120
+  g N, atau ekuivalen 260 g urea jika seluruh N berasal dari urea. Angka-angka
+  ini adalah ilustrasi rantai pangan, bukan rekomendasi pemupukan ataupun nilai
+  universal.</p>
+
+  <p>Dengan ilustrasi tersebut, maka kita bisa memahami seberapa besar kita
+  menghabiskan sumber daya alam. Oleh karenanya sangat disayangkan apabila kita
+  menghabiskan sumber daya alam, tanpa berbuat hal baik demi alam. Setiap
+  kehadiran kita di muka bumi pasti ada tujuannya, bukan hanya sekadar
+  menghabiskan sumber daya alam. Mari kita berbuat baik, agar kehadiran di alam
+  ini menjadi berkah bagi alam semesta, bukan hanya menjadi beban.</p>
+
+  <p>Ilustrasi di atas baru sebatas nitrogen, padahal dalam satu menu makan
+  kita, tentu bukan hanya nitrogen yang diambil oleh tanaman, melainkan juga
+  unsur hara lain, baik itu fosfor, kalium, kalsium, magnesium, sulfur, dan
+  sebagainya.</p>
+
+  <figure class="article-figure"><a
+  href="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-02.webp"
+  rel="noopener noreferrer" target="_blank"><img alt="Ilustrasi jejak air pada
+  produk pangan." loading="lazy"
+  src="/assets/images/articles/artikel-lain/gaya-hidup-boros-hara-dan-air/gaya-hidup-boros-hara-dan-air-02.webp"/></a><figcaption>Ilustrasi
+  jejak air pada produk pangan.</figcaption></figure>
+
+  <p>Dalam setiap produk yang kita konsumsi terdapat jejak air (water
+  footprint). Sebagai ilustrasi rata-rata global, jejak air daging sapi sekitar
+  15.415 L/kg, sedangkan daging ayam sekitar 4.325 L/kg. Angka tersebut dapat
+  mencakup komponen air hijau, biru, dan abu-abu, sehingga bukan semata-mata
+  volume air minum ternak atau air irigasi. Nilai aktual berbeda menurut lokasi,
+  sistem produksi, serta metode perhitungan. Beberapa pangan nabati, seperti
+  kentang, brokoli, dan tomat, sering memiliki jejak air per satuan massa yang
+  lebih rendah.</p>
+
+  <p>Belum lagi kalau kalian adalah anak senja yang suka menghabiskan waktu
+  magrib dengan menyeruput kopi. Pada ilustrasi lama, secangkir kopi memiliki
+  jejak air sekitar 140 liter, sementara teh sekitar 35 liter. Nilainya
+  bergantung pada ukuran sajian dan kondisi produksi.</p>
+
+  <p>Informasi bahwa daging sapi pada ilustrasi memiliki jejak nitrogen dan air
+  lebih tinggi daripada beberapa sayuran bukan berarti saya mengajak rekan-rekan
+  untuk menghindari daging. Marilah kita menghargai apa yang kita makan. Dalam
+  piring kita ada jerih payah petani atau peternak, serta nitrogen, fosfor,
+  kalium, air, dan berbagai sumber daya yang digunakan untuk menghasilkan
+  makanan tersebut.</p>
+
+  <p>Sehingga alangkah zalimnya apabila kita makan dengan begitu santai, bahkan
+  tanpa berdoa, tanpa menyadari ada peran penting alam melalui aturan Tuhan
+  dalam setiap butir nasi di piring kita.</p>
+sections: []
+---
 <p class="article-byline"><strong>Valensi Kautsar</strong></p>
 <p>Indonesia's demographic dividend presents both an opportunity and a challenge. A demographic dividend is not simply population growth: it refers to potential economic benefits when the proportion of working-age people is relatively large, provided education, employment and other supporting conditions are in place. Population growth itself can become an advantage or a burden, depending on how well we prepare.</p>
 <p>Agriculture faces a major challenge: producing nutritious food and improving access to it. Food waste and food insecurity can exist side by side. While some meals are discarded, others struggle to find enough food for that very day.</p>
