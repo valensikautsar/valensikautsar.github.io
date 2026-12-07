@@ -13,6 +13,11 @@ description_id: >-
   meningkatkan produktivitas pertanian dan kesehatan tanah.
 category: Book
 cover: /assets/images/nitrogen.webp
+cover_fit: cover
+cover_ratio: landscape
+cover_x: 50
+cover_y: 38
+cover_width: medium
 external_url: https://ipress.instiperjogja.ac.id/buku/15
 body_id: >-
   ## Book Overview
@@ -68,6 +73,7 @@ body_id: >-
   WhatsApp](https://wa.me/628563537292?text=Halo%20INSTIPER%20Press%2C%20saya%20ingin%20membeli%20buku%20%22Nitrogen%20%7C%20Kunci%20Produktivitas%20dan%20Kesehatan%20Tanah%22.)
 
   - [INSTIPER Press](https://ipress.instiperjogja.ac.id/)
+sections: []
 ---
 ## Book Overview
 
