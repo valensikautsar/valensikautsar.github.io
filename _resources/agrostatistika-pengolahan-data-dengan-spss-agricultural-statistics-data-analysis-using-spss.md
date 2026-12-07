@@ -13,11 +13,6 @@ description_id: >-
   dan interpretasi data penelitian.
 category: Book
 cover: /assets/images/agrostatistika.webp
-cover_fit: cover
-cover_ratio: landscape
-cover_x: 50
-cover_y: 38
-cover_width: medium
 external_url: https://ipress.instiperjogja.ac.id/buku/16
 body_id: >-
   ## Book Overview
