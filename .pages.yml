@@ -2401,6 +2401,18 @@ content:
   - name: category
     label: Category
     type: string
+  - name: country
+    label: Country (English; e.g. Japan, Indonesia, International)
+    type: string
+  - name: levels
+    label: Study levels (comma-separated; S1, S2, S3, Exchange, Research, Other)
+    type: string
+  - name: author
+    label: Author (for scholarship guides, optional)
+    type: string
+  - name: published_on
+    label: Original publication date (optional; YYYY-MM-DD)
+    type: string
   - name: cover
     label: Cover image
     type: image

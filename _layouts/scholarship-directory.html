@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign bp = page %}{% if page.source_url %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}
+{% assign all_items = site.scholarships | sort: 'title' %}
+{% assign guides = all_items | where: 'category', 'Scholarship Guide' %}
+<link rel="stylesheet" href="{{ '/assets/css/scholarships.css' | relative_url }}">
+<main id="main" class="wrap page-main scholarship-page">
+<header class="page-heading"><h1>{{ bp.title | escape }}</h1><p>{% if page.lang == 'en' %}{{ bp.description | default: bp.description_id | escape }}{% else %}{{ bp.description_id | default: bp.description | escape }}{% endif %}</p></header>
+<div class="prose">{% include bilingual-body.html %}</div>{% include sections.html source=bp %}
+{% for guide in guides %}
+<section class="sch-guide"><div class="sch-kicker">Scholarship Guide</div><h2>{% include localized-value.html original=guide.title indonesian=guide.title_id %}</h2><p>{% include localized-value.html original=guide.description indonesian=guide.description_id %}</p><p class="sch-byline">{{ guide.author | default: 'Valensi Kautsar' | escape }}{% if guide.published_on %} · {{ guide.published_on | date: '%d %B %Y' }}{% endif %}</p><a class="sch-guide-link" href="{% include collection-url.html item=guide %}">Read article →</a></section>
+{% endfor %}
+<section class="sch-directory" data-sch-directory aria-labelledby="sch-heading">
+<h2 id="sch-heading">Scholarship Opportunities</h2>
+<div class="sch-filters"><label>Search<input type="search" data-sch-search placeholder="Search scholarships…"></label><label>Country<select data-sch-country><option value="">All countries</option></select></label><label>Study level<select data-sch-level><option value="">All levels</option></select></label></div>
+<p class="sch-count" data-sch-count role="status" aria-live="polite"></p>
+<div class="sch-grid">
+{% for item in all_items %}{% unless item.category == 'Scholarship Guide' %}
+<article class="sch-card" data-sch-item data-country="{{ item.country | default: 'Other' | strip | escape }}" data-levels="{{ item.levels | default: 'Other' | escape }}" data-keywords="{{ item.title | escape }} {{ item.title_id | escape }} {{ item.description | escape }} {{ item.description_id | escape }}">
+<div class="sch-country">{{ item.country | default: 'Other' | escape }}</div><h3><a href="{% include collection-url.html item=item %}">{% include localized-value.html original=item.title indonesian=item.title_id %}</a></h3><div class="sch-levels">{{ item.levels | default: 'Other' | escape }}</div><p>{% include localized-value.html original=item.description indonesian=item.description_id %}</p>
+{% if item.external_url and item.external_url != empty %}<a class="sch-official" href="{{ item.external_url | escape }}" target="_blank" rel="noopener noreferrer">Official website ↗</a>{% else %}<a class="sch-official" href="{% include collection-url.html item=item %}">View details →</a>{% endif %}
+</article>{% endunless %}{% endfor %}
+</div><p data-sch-empty hidden>{% if page.lang == 'en' %}No matching scholarships.{% else %}Tidak ada beasiswa yang sesuai.{% endif %}</p>
+<p class="sch-note">{% if page.lang == 'en' %}This directory is not a list of currently open applications. Confirm eligibility, funding and deadlines on official websites.{% else %}Direktori ini bukan daftar beasiswa yang sedang membuka pendaftaran. Periksa persyaratan, pendanaan, dan tenggat pada situs resmi penyelenggara.{% endif %}</p>
+</section>
+<section class="sch-journey"><h2>My Scholarship Journey</h2><div class="sch-timeline">
+<div><span>2011–2013</span><h3>BPPS Scholarship</h3><p>{% if page.lang == 'en' %}Master's studies{% else %}Studi magister{% endif %} · Universitas Gadjah Mada, Indonesia</p></div>
+<div><span>2013–2014</span><h3>JASSO Scholarship</h3><p>Student Exchange Program · Yamagata University, Japan</p></div>
+<div><span>2017–2018</span><h3>MEXT Scholarship</h3><p>Research Student · Japan{% if page.lang == 'en' %}; subsequently continued to doctoral studies{% else %}; dilanjutkan dengan studi doktoral{% endif %}.</p></div>
+</div></section></main>
+<script defer src="{{ '/assets/js/scholarships.js' | relative_url }}"></script>
