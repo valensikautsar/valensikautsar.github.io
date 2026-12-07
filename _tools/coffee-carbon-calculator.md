@@ -11,7 +11,7 @@ description_id: >-
   pengolahan, transportasi, dan perubahan stok karbon.
 category: Scientific Calculators
 cover: /assets/images/coffee-carbon-calculator.webp
-external_url: https://www.valensikautsar.com/coffeecalc/
+external_url: https://valensikautsar.github.io/coffeecalc/
 body_id: >-
   ## Application Overview
 
@@ -108,6 +108,7 @@ body_id: >-
 
   - **Pemrosesan data:** Dilakukan pada browser pengguna tanpa memerlukan server
   aplikasi khusus.
+sections: []
 ---
 ## Application Overview
 
