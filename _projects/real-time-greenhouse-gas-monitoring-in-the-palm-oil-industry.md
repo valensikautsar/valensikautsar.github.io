@@ -129,7 +129,7 @@ body_id: >-
 sections:
   - heading: Research Documentation
     columns: "4"
-    fit: contain
+    fit: cover
     photos:
       - image: /assets/images/ghg-img-20250508-091259.webp
       - image: /assets/images/ghg-img-20250507-081259.webp
