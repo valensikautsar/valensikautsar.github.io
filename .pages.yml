@@ -389,6 +389,37 @@ content:
   - name: cover
     label: Cover image
     type: image
+  - name: cover_fit
+    label: Image fit (optional; cover or contain)
+    type: select
+    options:
+      values:
+      - cover
+      - contain
+  - name: cover_ratio
+    label: Image aspect ratio (optional)
+    type: select
+    options:
+      values:
+      - original
+      - landscape
+      - portrait
+      - square
+  - name: cover_x
+    label: Horizontal position (0 left, 50 center, 100 right)
+    type: number
+  - name: cover_y
+    label: Vertical position (0 top, 50 center, 100 bottom)
+    type: number
+  - name: cover_width
+    label: Image width on detail page (optional)
+    type: select
+    options:
+      values:
+      - small
+      - medium
+      - large
+      - full
   - name: external_url
     label: External URL (https://...)
     type: string
@@ -1164,6 +1195,37 @@ content:
   - name: cover
     label: Cover image
     type: image
+  - name: cover_fit
+    label: Image fit (optional; cover or contain)
+    type: select
+    options:
+      values:
+      - cover
+      - contain
+  - name: cover_ratio
+    label: Image aspect ratio (optional)
+    type: select
+    options:
+      values:
+      - original
+      - landscape
+      - portrait
+      - square
+  - name: cover_x
+    label: Horizontal position (0 left, 50 center, 100 right)
+    type: number
+  - name: cover_y
+    label: Vertical position (0 top, 50 center, 100 bottom)
+    type: number
+  - name: cover_width
+    label: Image width on detail page (optional)
+    type: select
+    options:
+      values:
+      - small
+      - medium
+      - large
+      - full
   - name: external_url
     label: External URL (https://...)
     type: string
@@ -1546,6 +1608,37 @@ content:
   - name: cover
     label: Cover image
     type: image
+  - name: cover_fit
+    label: Image fit (optional; cover or contain)
+    type: select
+    options:
+      values:
+      - cover
+      - contain
+  - name: cover_ratio
+    label: Image aspect ratio (optional)
+    type: select
+    options:
+      values:
+      - original
+      - landscape
+      - portrait
+      - square
+  - name: cover_x
+    label: Horizontal position (0 left, 50 center, 100 right)
+    type: number
+  - name: cover_y
+    label: Vertical position (0 top, 50 center, 100 bottom)
+    type: number
+  - name: cover_width
+    label: Image width on detail page (optional)
+    type: select
+    options:
+      values:
+      - small
+      - medium
+      - large
+      - full
   - name: body
     label: Content - English / original (optional)
     type: rich-text
@@ -1911,6 +2004,37 @@ content:
   - name: cover
     label: Cover image
     type: image
+  - name: cover_fit
+    label: Image fit (optional; cover or contain)
+    type: select
+    options:
+      values:
+      - cover
+      - contain
+  - name: cover_ratio
+    label: Image aspect ratio (optional)
+    type: select
+    options:
+      values:
+      - original
+      - landscape
+      - portrait
+      - square
+  - name: cover_x
+    label: Horizontal position (0 left, 50 center, 100 right)
+    type: number
+  - name: cover_y
+    label: Vertical position (0 top, 50 center, 100 bottom)
+    type: number
+  - name: cover_width
+    label: Image width on detail page (optional)
+    type: select
+    options:
+      values:
+      - small
+      - medium
+      - large
+      - full
   - name: external_url
     label: External URL (https://...)
     type: string
@@ -2280,6 +2404,37 @@ content:
   - name: cover
     label: Cover image
     type: image
+  - name: cover_fit
+    label: Image fit (optional; cover or contain)
+    type: select
+    options:
+      values:
+      - cover
+      - contain
+  - name: cover_ratio
+    label: Image aspect ratio (optional)
+    type: select
+    options:
+      values:
+      - original
+      - landscape
+      - portrait
+      - square
+  - name: cover_x
+    label: Horizontal position (0 left, 50 center, 100 right)
+    type: number
+  - name: cover_y
+    label: Vertical position (0 top, 50 center, 100 bottom)
+    type: number
+  - name: cover_width
+    label: Image width on detail page (optional)
+    type: select
+    options:
+      values:
+      - small
+      - medium
+      - large
+      - full
   - name: external_url
     label: External URL (https://...)
     type: string
@@ -2643,6 +2798,40 @@ content:
   - name: description_id
     label: Short description - Bahasa Indonesia (optional)
     type: text
+  - name: cover
+    label: Cover image
+    type: image
+  - name: cover_fit
+    label: Image fit (optional; cover or contain)
+    type: select
+    options:
+      values:
+      - cover
+      - contain
+  - name: cover_ratio
+    label: Image aspect ratio (optional)
+    type: select
+    options:
+      values:
+      - original
+      - landscape
+      - portrait
+      - square
+  - name: cover_x
+    label: Horizontal position (0 left, 50 center, 100 right)
+    type: number
+  - name: cover_y
+    label: Vertical position (0 top, 50 center, 100 bottom)
+    type: number
+  - name: cover_width
+    label: Image width on detail page (optional)
+    type: select
+    options:
+      values:
+      - small
+      - medium
+      - large
+      - full
   - name: show_in_nav
     label: Show in navigation
     type: boolean

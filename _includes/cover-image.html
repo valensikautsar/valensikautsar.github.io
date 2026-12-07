@@ -1,0 +1,36 @@
+{%- assign ci = include.item -%}
+{%- assign ci_cat = ci.category | default: '' | strip | downcase -%}
+{%- assign ci_book = false -%}
+{%- if ci.collection == 'resources' -%}
+  {%- if ci_cat == 'book' or ci_cat == 'book chapter' -%}{%- assign ci_book = true -%}{%- endif -%}
+{%- endif -%}
+{%- assign ci_fit = ci.cover_fit -%}
+{%- unless ci_fit == 'cover' or ci_fit == 'contain' -%}
+  {%- if ci_book -%}{%- assign ci_fit = 'contain' -%}{%- else -%}{%- assign ci_fit = 'cover' -%}{%- endif -%}
+{%- endunless -%}
+{%- assign ci_ratio = ci.cover_ratio -%}
+{%- if ci_ratio == nil or ci_ratio == '' -%}
+  {%- if ci_book -%}{%- assign ci_ratio = 'original' -%}{%- elsif ci_fit == 'contain' and include.context != 'card' -%}{%- assign ci_ratio = 'original' -%}{%- endif -%}
+{%- endif -%}
+{%- assign ci_x = ci.cover_x | default: 50 | plus: 0 | at_least: 0 | at_most: 100 -%}
+{%- assign ci_y = ci.cover_y | default: 50 | plus: 0 | at_least: 0 | at_most: 100 -%}
+{%- capture ci_style -%}
+object-fit:{{ ci_fit }};object-position:{{ ci_x }}% {{ ci_y }}%;
+{%- case ci_ratio -%}
+{%- when 'original' -%}height:auto;max-height:none;aspect-ratio:auto;
+{%- when 'landscape' -%}height:auto;max-height:none;aspect-ratio:16 / 9;
+{%- when 'portrait' -%}height:auto;max-height:none;aspect-ratio:3 / 4;
+{%- when 'square' -%}height:auto;max-height:none;aspect-ratio:1 / 1;
+{%- endcase -%}
+{%- unless include.context == 'card' -%}
+  {%- case ci.cover_width -%}
+  {%- when 'small' -%}max-width:240px;margin-left:auto;margin-right:auto;
+  {%- when 'medium' -%}max-width:480px;margin-left:auto;margin-right:auto;
+  {%- when 'large' -%}max-width:720px;margin-left:auto;margin-right:auto;
+  {%- when 'full' -%}max-width:100%;margin-left:auto;margin-right:auto;
+  {%- endcase -%}
+{%- endunless -%}
+{%- endcapture -%}
+{%- if ci.cover and ci.cover != '' -%}
+<img{% if include.class %} class="{{ include.class | escape }}"{% endif %} src="{{ ci.cover | relative_url | escape }}" alt="{{ ci.title | escape }}"{% if include.context == 'card' %} loading="lazy"{% endif %} style="{{ ci_style | strip | escape }}">
+{%- endif -%}
