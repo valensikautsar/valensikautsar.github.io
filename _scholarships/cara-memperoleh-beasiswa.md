@@ -1,5 +1,5 @@
 ---
-title: Cara Memperoleh Beasiswa (How to Obtain a Scholarship)
+title: How to Obtain a Scholarship
 title_id: Cara Memperoleh Beasiswa
 description: >-
   Personal experiences and practical guidance on preparing scholarship
