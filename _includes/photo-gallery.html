@@ -1,0 +1,20 @@
+{% assign gallery = include.gallery %}
+{% assign gallery_columns = gallery.columns | default: '3' | plus: 0 %}
+{% unless gallery_columns >= 1 and gallery_columns <= 4 %}{% assign gallery_columns = 3 %}{% endunless %}
+{% assign gallery_ratio = '4x3' %}
+{% case gallery.ratio %}{% when 'original' %}{% assign gallery_ratio = 'original' %}{% when '16:9' %}{% assign gallery_ratio = '16x9' %}{% when 'square' %}{% assign gallery_ratio = 'square' %}{% endcase %}
+<div class="photo-gallery pg-cols-{{ gallery_columns }} pg-ratio-{{ gallery_ratio }}{% if gallery.fit == 'cover' %} pg-cover{% endif %}" data-photo-gallery>
+  {% for photo in gallery.photos %}
+    {% if photo.image and photo.image != empty %}
+      <figure class="pg-figure">
+        {% assign photo_alt = photo.alt | default: photo.caption | default: photo.caption_id | default: 'Research photograph' %}
+        <a class="pg-image-link" href="{{ photo.image | relative_url | escape }}" target="_blank" rel="noopener" data-pg-open aria-label="View photograph {{ forloop.index }}">
+          <img src="{{ photo.image | relative_url | escape }}" alt="{{ photo_alt | strip_html | escape }}" loading="lazy" decoding="async">
+        </a>
+        {% if photo.caption or photo.caption_id %}
+          <figcaption>{% include localized-value.html original=photo.caption indonesian=photo.caption_id mode="multiline" %}</figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
+  {% endfor %}
+</div>

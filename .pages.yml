@@ -148,6 +148,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
   format: yaml-frontmatter
 - name: research
   label: Research page
@@ -248,6 +300,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: projects
@@ -414,6 +518,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
 - name: publications_page
   label: Publications page
   type: file
@@ -513,6 +669,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: publications
@@ -718,6 +926,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
 - name: teaching
   label: Teaching page
   type: file
@@ -815,6 +1075,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: resources
@@ -981,6 +1293,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
 - name: articles_page
   label: Articles page
   type: file
@@ -1080,6 +1444,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: articles
@@ -1255,6 +1671,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
 - name: tools_page
   label: Scientific Tools & Data page
   type: file
@@ -1354,6 +1822,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: tools
@@ -1520,6 +2040,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
 - name: scholarships_page
   label: Scholarships page
   type: file
@@ -1619,6 +2191,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: scholarships
@@ -1785,6 +2409,58 @@ content:
         - name: url
           label: Link URL
           type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
+          type: string
 - name: contact
   label: Contact
   type: file
@@ -1884,6 +2560,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
 - name: extra_pages
@@ -2043,6 +2771,58 @@ content:
           type: rich-text
         - name: url
           label: Link URL
+          type: string
+    - name: photo_gallery
+      label: Photo Gallery
+      fields:
+      - name: heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
+        type: string
+      - name: columns
+        label: 'Number of columns (default: 3)'
+        type: select
+        options:
+          values:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      - name: ratio
+        label: 'Image aspect ratio (default: 4:3)'
+        type: select
+        options:
+          values:
+          - original
+          - '4:3'
+          - '16:9'
+          - square
+      - name: fit
+        label: 'Image fitting (default: contain, no cropping)'
+        type: select
+        options:
+          values:
+          - contain
+          - cover
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: Image
+          type: image
+          required: true
+        - name: caption
+          label: Caption - English / original (optional)
+          type: text
+        - name: caption_id
+          label: Caption - Bahasa Indonesia (optional)
+          type: text
+        - name: alt
+          label: Image description / alt text (optional)
           type: string
 - name: site_info
   label: Header, footer & site identity
