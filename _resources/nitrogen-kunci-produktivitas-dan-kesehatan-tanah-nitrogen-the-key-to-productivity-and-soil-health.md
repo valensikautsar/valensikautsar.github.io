@@ -13,11 +13,6 @@ description_id: >-
   meningkatkan produktivitas pertanian dan kesehatan tanah.
 category: Book
 cover: /assets/images/nitrogen.webp
-cover_fit: cover
-cover_ratio: landscape
-cover_x: 50
-cover_y: 22
-cover_width: medium
 external_url: https://ipress.instiperjogja.ac.id/buku/15
 body_id: >-
   ## Book Overview
