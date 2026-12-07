@@ -1,4 +1,62 @@
 ---
 layout: default
 ---
+{% assign book_category = page.category | default: '' | strip | downcase %}
+{% assign book_layout = false %}
+{% if page.collection == 'resources' %}
+  {% if book_category == 'book' or book_category == 'book chapter' %}{% assign book_layout = true %}{% endif %}
+{% endif %}
+{% if book_layout %}
+<main id="main" class="wrap page-main">
+  <article class="article book-detail{% unless page.cover and page.cover != '' %} book-no-cover{% endunless %}">
+    <a class="back" href="{{ '/teaching.html' | relative_url }}" data-en-href="{{ '/en/teaching.html' | relative_url }}">← Back to listing</a>
+    <header class="page-heading book-heading">
+      <div class="book-category">{{ page.category | escape }}</div>
+      <h1>{% include localized-value.html original=page.title indonesian=page.title_id %}</h1>
+    </header>
+    <div class="book-columns">
+      {% if page.cover and page.cover != '' %}
+      <aside class="book-art" aria-label="Book cover">
+        <img src="{{ page.cover | relative_url | escape }}" alt="{{ page.title | escape }}">
+      </aside>
+      {% endif %}
+      <div class="book-copy">
+        {% if page.description or page.description_id %}<p class="book-intro">{% include localized-value.html original=page.description indonesian=page.description_id %}</p>{% endif %}
+        {% if page.authors %}<p>{{ page.authors | escape }}</p>{% endif %}
+        {% if page.venue %}<p><em>{{ page.venue | escape }}</em></p>{% endif %}
+        {% if page.external_url and page.external_url != '' %}
+        {% assign book_extension = page.external_url | split: '?' | first | split: '#' | first | downcase | slice: -4, 4 %}
+        <div class="book-actions"><a class="btn" href="{{ page.external_url | escape }}" target="_blank" rel="noopener noreferrer">{% if book_extension == '.pdf' %}Download PDF{% elsif book_category == 'book chapter' %}Official publication{% else %}Book details{% endif %} ↗</a></div>
+        {% endif %}
+        <div class="prose book-prose">{% include localized-value.html original=content indonesian=page.body_id mode="body" %}</div>
+      </div>
+    </div>
+    {% include sections.html %}
+  </article>
+</main>
+<style>
+body .book-detail {max-width:1040px;}
+body .book-detail .back {text-decoration:none;}
+body .book-detail .back:hover {text-decoration:underline;}
+body .book-heading {margin-bottom:24px;}
+body .book-heading h1 {color:var(--ct-hero,#00377B);font-weight:700;overflow-wrap:anywhere;}
+body .book-category {color:var(--ct-muted,#696A6C);font-size:.85rem;font-weight:600;margin-bottom:6px;}
+body .book-columns {display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:32px;align-items:start;}
+body .book-no-cover .book-columns {grid-template-columns:minmax(0,1fr);}
+body .book-art {min-width:0;}
+body .book-art img {display:block;width:100%;max-width:340px;height:auto;max-height:none;object-fit:contain;object-position:top center;border-radius:6px;margin:0 auto;border:1px solid var(--ct-border,#D6D9DD);}
+body .book-copy {min-width:0;overflow-wrap:anywhere;}
+body .book-intro {font-size:1.05rem;color:var(--ct-muted,#696A6C);margin:0 0 18px;}
+body .book-actions {display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;}
+body .book-detail .book-actions .btn {background:var(--ct-hero,#00377B);border-color:var(--ct-hero,#00377B);color:var(--ct-hero-text,#FFFFFF);text-decoration:none;}
+body .book-detail .book-prose h2 {font-size:1.35rem;color:var(--ct-hero,#00377B);border-bottom:1px solid var(--ct-border,#D6D9DD);padding-bottom:7px;margin:1.35em 0 .65em;}
+body .book-detail .book-prose > div > h2:first-child,body .book-detail .book-prose > h2:first-child {margin-top:0;}
+body .book-detail .book-prose a {text-decoration:none;}
+body .book-detail .book-prose a:hover {text-decoration:underline;}
+body .book-detail .book-prose a[href^="https://wa.me/"] {display:inline-block;border:1px solid var(--ct-hero,#00377B);color:var(--ct-hero,#00377B);border-radius:5px;padding:7px 12px;font-weight:600;margin:3px 0;}
+@media(max-width:720px) {body .book-columns {grid-template-columns:minmax(0,1fr);gap:24px;} body .book-art img {max-width:260px;} body .book-heading {margin-bottom:20px;}}
+</style>
+{% else %}
 <main id="main" class="wrap page-main"><article class="article">{% assign back_path = '/' %}{% case page.collection %}{% when 'projects' %}{% assign back_path = '/research.html' %}{% when 'resources' %}{% assign back_path = '/teaching.html' %}{% when 'tools' %}{% assign back_path = '/tools.html' %}{% when 'scholarships' %}{% assign back_path = '/scholarships.html' %}{% endcase %}<a class="back" href="{{ back_path | relative_url }}" data-en-href="{{ '/en' | append: back_path | relative_url }}">← Back to listing</a><header class="page-heading"><div class="eyebrow">{{ page.category | default: page.collection | escape }}{% if page.year %} · {{ page.year }}{% endif %}</div><h1>{% include localized-value.html original=page.title indonesian=page.title_id %}</h1><span class="rule"></span>{% if page.description or page.description_id %}<p>{% include localized-value.html original=page.description indonesian=page.description_id %}</p>{% endif %}</header>{% if page.cover and page.cover != '' %}<img class="article-cover" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">{% endif %}{% if page.authors %}<p>{{ page.authors | escape }}</p>{% endif %}{% if page.venue %}<p><em>{{ page.venue | escape }}</em></p>{% endif %}{% if page.external_url and page.external_url != '' %}<p><a class="btn" href="{{ page.external_url | escape }}" rel="noopener noreferrer">Open resource ↗</a></p>{% endif %}<div class="prose">{% include localized-value.html original=content indonesian=page.body_id mode="body" %}</div>{% include sections.html %}</article></main>
+
+{% endif %}
