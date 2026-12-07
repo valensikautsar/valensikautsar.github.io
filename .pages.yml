@@ -1560,6 +1560,24 @@ content:
           label: Image description / alt text (optional)
           type: string
   format: yaml-frontmatter
+- name: articles_appearance
+  label: Articles Appearance
+  type: file
+  path: _data/articles_appearance.yml
+  fields:
+  - name: desktop_columns
+    label: Desktop columns
+    description: Number of columns on the Articles page only. Tablet and mobile remain responsive.
+    type: select
+    required: true
+    default: '4'
+    options:
+      values:
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '8'
 - name: articles
   label: Articles
   type: collection
