@@ -1,0 +1,57 @@
+---
+layout: default
+---
+{% assign bp = page %}
+{% if page.source_url %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}
+{% assign photo = site.data.home.photo | default: '/assets/images/profile.webp' %}
+<main id="main" class="about-layout">
+  <aside class="about-profile" aria-label="Academic profile">
+    <img class="about-portrait" src="{{ photo | relative_url | escape }}" alt="Valensi Kautsar" width="238" height="238">
+    <h1 class="about-name">{{ site.data.home.name | default: 'Valensi Kautsar, Ph.D.' | escape }}</h1>
+    <p class="about-position">Dean, Faculty of Agriculture</p>
+    <p class="about-affiliation">Institut Pertanian Stiper (INSTIPER)<br>Yogyakarta, Indonesia</p>
+    <div class="about-cv">
+      <a href="{{ '/assets/documents/CV_Valensi_Kautsar_ID.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> CV — Bahasa Indonesia</a>
+      <a href="{{ '/assets/documents/CV_Valensi_Kautsar_EN.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> CV — English</a>
+    </div>
+    <div class="about-social">
+      {% assign profile_links = 'Google Scholar,Scopus,ORCID,SINTA' | split: ',' %}
+      {% for label in profile_links %}
+        {% assign profile_link = site.data.site_info.academic_links | where: 'label', label | first %}
+        {% if profile_link %}{% assign scheme = profile_link.url | slice: 0, 8 %}{% if scheme == 'https://' %}<a href="{{ profile_link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>{% endif %}{% endif %}
+      {% endfor %}
+    </div>
+  </aside>
+  <article class="about-content">
+    <div class="about-copy">{% include bilingual-body.html %}</div>
+    {% include sections.html source=bp %}
+  </article>
+</main>
+<style>
+/* Scoped to About only; shared header, footer and all other pages are untouched. */
+body .about-layout {--ab-blue:var(--ct-hero,#00377B);--ab-link:var(--ct-accent,#0B70A6);--ab-ink:var(--ct-text,#191C22);--ab-muted:var(--ct-muted,#696A6C);--ab-line:var(--ct-border,#D6D9DD);width:100%;max-width:var(--ct-max,1200px);margin:0 auto;padding:38px 24px 64px;display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:0;align-items:start;font-size:17px;line-height:1.65;color:var(--ab-ink)}
+body .about-profile {padding:0 35px 0 0;text-align:left;min-width:0}
+body .about-portrait {display:block;width:238px;max-width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:9px;margin:0 0 22px}
+body .about-layout .about-name {font-family:var(--ct-heading-font,'Source Sans 3',Arial,sans-serif);font-size:39px;line-height:1.12;letter-spacing:-.8px;margin:0 0 12px;font-weight:700;color:var(--ab-blue);overflow-wrap:break-word}
+body .about-position {margin:0;font-size:19px;font-weight:600;line-height:1.4}
+body .about-affiliation {margin:5px 0 23px;color:var(--ab-muted);font-size:16px;line-height:1.5}
+body .about-cv {display:grid;gap:9px;max-width:300px}
+body .about-cv a,body .about-cv a:visited {display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ab-blue);color:#fff;border:1px solid var(--ab-blue);border-radius:6px;min-height:46px;padding:10px 14px;font-size:16px;font-weight:600;text-decoration:none;line-height:1.5;transition:background .15s}
+body .about-cv a:hover {background:var(--ab-link);border-color:var(--ab-link);color:#fff;text-decoration:none}
+body .about-cv svg {width:17px;height:17px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body .about-social {display:flex;flex-wrap:wrap;gap:6px 17px;margin-top:21px;font-size:16px;font-weight:600}
+body .about-social a,body .about-social a:visited {color:var(--ab-link);text-decoration:none}
+body .about-social a:hover {color:var(--ab-blue);text-decoration:none}
+body .about-layout a:focus-visible {outline:2px solid var(--ab-link);outline-offset:3px}
+body .about-content {padding-left:37px;border-left:1px solid var(--ab-line);min-width:0;overflow-wrap:anywhere}
+body .about-copy h2 {font-size:27px;line-height:1.25;letter-spacing:-.3px;color:var(--ab-ink);font-weight:650;margin:0 0 13px}
+body .about-copy h2:not(:first-child) {border-top:1px solid var(--ab-line);margin-top:23px;padding-top:28px}
+body .about-copy p {margin:0 0 13px}
+body .about-copy p:last-child {margin-bottom:0}
+body .about-copy ul,body .about-copy ol {padding-left:19px;margin:0}
+body .about-copy li {padding-left:3px;margin-bottom:9px}
+body .about-copy li:last-child {margin-bottom:0}
+body .about-copy strong {font-weight:650}
+@media(max-width:1020px){body .about-layout{padding-top:25px}body .about-profile{padding-right:24px}body .about-content{padding-left:26px}body .about-layout .about-name{font-size:34px}}
+@media(max-width:700px){body .about-layout{grid-template-columns:1fr;gap:30px;padding:23px 20px 40px}body .about-profile{text-align:center;padding:0}body .about-portrait{margin:0 auto 16px;width:195px}body .about-layout .about-name{font-size:34px}body .about-cv{margin:auto}body .about-social{justify-content:center}body .about-content{border:0;border-top:1px solid var(--ab-line);padding:23px 0 0}body .about-copy h2{font-size:25px}}
+</style>
