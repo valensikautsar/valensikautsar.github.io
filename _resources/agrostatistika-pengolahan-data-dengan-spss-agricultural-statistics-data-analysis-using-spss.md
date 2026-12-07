@@ -13,6 +13,11 @@ description_id: >-
   dan interpretasi data penelitian.
 category: Book
 cover: /assets/images/agrostatistika.webp
+cover_fit: cover
+cover_ratio: landscape
+cover_x: 50
+cover_y: 38
+cover_width: medium
 external_url: https://ipress.instiperjogja.ac.id/buku/16
 body_id: >-
   ## Book Overview
@@ -67,6 +72,7 @@ body_id: >-
   WhatsApp](https://wa.me/628563537292?text=Halo%20INSTIPER%20Press%2C%20saya%20ingin%20membeli%20buku%20%22Agrostatistika%20%7C%20Pengolahan%20Data%20dengan%20SPSS%22.)
 
   - [INSTIPER Press](https://ipress.instiperjogja.ac.id/)
+sections: []
 ---
 ## Book Overview
 
