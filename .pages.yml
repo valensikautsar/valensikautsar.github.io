@@ -264,13 +264,20 @@ content:
     - category
     search:
     - title
+    - title_id
   fields:
   - name: title
-    label: Title
+    label: Title - English / original (required; used for filename)
     type: string
     required: true
+  - name: title_id
+    label: Title - Bahasa Indonesia (optional)
+    type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: category
     label: Category
@@ -283,7 +290,10 @@ content:
     type: string
     pattern: ^https?://.+$
   - name: body
-    label: Content
+    label: Content - English / original (optional)
+    type: rich-text
+  - name: body_id
+    label: Content - Bahasa Indonesia (optional)
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -294,58 +304,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -353,11 +399,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL
@@ -527,13 +579,25 @@ content:
     label: Keywords
     type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: abstract
-    label: Abstract (optional)
+    label: Abstract - original (optional)
+    type: text
+  - name: abstract_id
+    label: Abstract - Bahasa Indonesia translation (optional)
+    type: text
+  - name: abstract_en
+    label: Abstract - English translation (optional)
     type: text
   - name: body
-    label: Additional information (optional; detail page only)
+    label: Additional information - English / original (optional)
+    type: rich-text
+  - name: body_id
+    label: Additional information - Bahasa Indonesia (optional)
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -544,58 +608,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -603,11 +703,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL
@@ -725,13 +831,20 @@ content:
     - category
     search:
     - title
+    - title_id
   fields:
   - name: title
-    label: Title
+    label: Title - English / original (required; used for filename)
     type: string
     required: true
+  - name: title_id
+    label: Title - Bahasa Indonesia (optional)
+    type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: category
     label: Category
@@ -744,7 +857,10 @@ content:
     type: string
     pattern: ^https?://.+$
   - name: body
-    label: Content
+    label: Content - English / original (optional)
+    type: rich-text
+  - name: body_id
+    label: Content - Bahasa Indonesia (optional)
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -755,58 +871,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -814,11 +966,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL
@@ -939,6 +1097,7 @@ content:
     - published_on
     search:
     - title
+    - title_id
     sort:
     - published_on
     - title
@@ -947,11 +1106,17 @@ content:
       order: desc
   fields:
   - name: title
-    label: Title
+    label: Title - English / original (required; used for filename)
     type: string
     required: true
+  - name: title_id
+    label: Title - Bahasa Indonesia (optional)
+    type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: published_on
     label: Publication date
@@ -966,9 +1131,11 @@ content:
     label: Cover image
     type: image
   - name: body
-    label: Content
+    label: Content - English / original (optional)
     type: rich-text
-    required: true
+  - name: body_id
+    label: Content - Bahasa Indonesia (optional)
+    type: rich-text
   - name: sections
     label: Optional layout sections
     type: block
@@ -978,58 +1145,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -1037,11 +1240,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL
@@ -1161,13 +1370,20 @@ content:
     - category
     search:
     - title
+    - title_id
   fields:
   - name: title
-    label: Title
+    label: Title - English / original (required; used for filename)
     type: string
     required: true
+  - name: title_id
+    label: Title - Bahasa Indonesia (optional)
+    type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: category
     label: Category
@@ -1180,7 +1396,10 @@ content:
     type: string
     pattern: ^https?://.+$
   - name: body
-    label: Content
+    label: Content - English / original (optional)
+    type: rich-text
+  - name: body_id
+    label: Content - Bahasa Indonesia (optional)
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -1191,58 +1410,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -1250,11 +1505,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL
@@ -1374,13 +1635,20 @@ content:
     - category
     search:
     - title
+    - title_id
   fields:
   - name: title
-    label: Title
+    label: Title - English / original (required; used for filename)
     type: string
     required: true
+  - name: title_id
+    label: Title - Bahasa Indonesia (optional)
+    type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: category
     label: Category
@@ -1393,7 +1661,10 @@ content:
     type: string
     pattern: ^https?://.+$
   - name: body
-    label: Content
+    label: Content - English / original (optional)
+    type: rich-text
+  - name: body_id
+    label: Content - Bahasa Indonesia (optional)
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -1404,58 +1675,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -1463,11 +1770,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL
@@ -1587,20 +1900,30 @@ content:
     - show_in_nav
     search:
     - title
+    - title_id
   fields:
   - name: title
-    label: Title
+    label: Title - English / original (required; used for filename)
     type: string
     required: true
+  - name: title_id
+    label: Title - Bahasa Indonesia (optional)
+    type: string
   - name: description
-    label: Short description
+    label: Short description - English / original
+    type: text
+  - name: description_id
+    label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: show_in_nav
     label: Show in navigation
     type: boolean
     default: false
   - name: body
-    label: Content
+    label: Content - English / original (optional)
+    type: rich-text
+  - name: body_id
+    label: Content - Bahasa Indonesia (optional)
     type: rich-text
   - name: sections
     label: Optional layout sections
@@ -1611,58 +1934,94 @@ content:
       label: Text section
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: columns
       label: Two columns
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: left
-        label: Left column
+        label: Left column - English / original
+        type: rich-text
+      - name: left_id
+        label: Left column - Bahasa Indonesia (optional)
         type: rich-text
       - name: right
-        label: Right column
+        label: Right column - English / original
+        type: rich-text
+      - name: right_id
+        label: Right column - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_left
       label: Image left
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: image_right
       label: Image right
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: image
         label: Image
         type: image
       - name: alt
-        label: Image description
+        label: Image description - English / original
+        type: string
+      - name: alt_id
+        label: Image description - Bahasa Indonesia (optional)
         type: string
       - name: text
-        label: Text
+        label: Text - English / original
+        type: rich-text
+      - name: text_id
+        label: Text - Bahasa Indonesia (optional)
         type: rich-text
     - name: cards
       label: Card gallery
       fields:
       - name: heading
-        label: Heading
+        label: Heading - English / original
+        type: string
+      - name: heading_id
+        label: Heading - Bahasa Indonesia (optional)
         type: string
       - name: cards
         label: Cards
@@ -1670,11 +2029,17 @@ content:
         list: true
         fields:
         - name: title
-          label: Title
+          label: Title - English / original
           type: string
           required: true
+        - name: title_id
+          label: Title - Bahasa Indonesia (optional)
+          type: string
         - name: text
-          label: Text
+          label: Text - English / original
+          type: rich-text
+        - name: text_id
+          label: Text - Bahasa Indonesia (optional)
           type: rich-text
         - name: url
           label: Link URL

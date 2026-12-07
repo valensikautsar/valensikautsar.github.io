@@ -1,0 +1,25 @@
+{%- assign lv_id = include.indonesian | default: '' -%}
+{%- assign lv_en = include.english | default: '' -%}
+{%- assign lv_orig = include.original | default: '' -%}
+{%- assign lv_id_check = lv_id | strip -%}
+{%- assign lv_en_check = lv_en | strip -%}
+{%- assign lv_orig_check = lv_orig | strip -%}
+{%- if lv_en_check == empty -%}{%- assign lv_en = lv_orig -%}{%- assign lv_en_check = lv_orig_check -%}{%- endif -%}
+{%- if lv_id_check == empty -%}{%- if lv_orig_check != empty -%}{%- assign lv_id = lv_orig -%}{%- assign lv_id_check = lv_orig_check -%}{%- else -%}{%- assign lv_id = lv_en -%}{%- assign lv_id_check = lv_en_check -%}{%- endif -%}{%- endif -%}
+{%- if lv_en_check == empty -%}{%- assign lv_en = lv_id -%}{%- assign lv_en_check = lv_id_check -%}{%- endif -%}
+{%- if include.mode == 'body' -%}
+  {%- comment -%}The original document body is already rendered HTML in a Jekyll layout. The Indonesian field is Markdown.{%- endcomment -%}
+  {%- assign lv_id_html = lv_id -%}{%- assign lv_en_html = lv_en -%}
+  {%- if include.indonesian and include.indonesian != empty -%}{%- assign lv_ind_check = include.indonesian | strip -%}{%- if lv_ind_check != empty -%}{%- assign lv_id_html = include.indonesian | markdownify -%}{%- if lv_orig_check == empty -%}{%- assign lv_en_html = lv_id_html -%}{%- endif -%}{%- endif -%}{%- endif -%}
+{%- elsif include.mode == 'markdown' -%}
+  {%- assign lv_id_html = lv_id | markdownify -%}{%- assign lv_en_html = lv_en | markdownify -%}
+{%- elsif include.mode == 'multiline' -%}
+  {%- assign lv_id_html = lv_id | escape | newline_to_br -%}{%- assign lv_en_html = lv_en | escape | newline_to_br -%}
+{%- else -%}
+  {%- assign lv_id_html = lv_id | escape -%}{%- assign lv_en_html = lv_en | escape -%}
+{%- endif -%}
+{%- if page.collection and lv_id_html != lv_en_html -%}
+  {%- if include.mode == 'body' or include.mode == 'markdown' -%}<div data-content-lang="id" lang="id">{{ lv_id_html }}</div><div data-content-lang="en" lang="en">{{ lv_en_html }}</div>
+  {%- else -%}<span data-content-lang="id" lang="id">{{ lv_id_html }}</span><span data-content-lang="en" lang="en">{{ lv_en_html }}</span>{%- endif -%}
+{%- elsif page.lang == 'en' -%}{{ lv_en_html }}
+{%- else -%}{{ lv_id_html }}{%- endif -%}

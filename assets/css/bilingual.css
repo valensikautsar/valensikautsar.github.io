@@ -6,3 +6,7 @@ body .site-header nav .language-switch a[aria-current=true] { background:#DFEAF7
 body .site-header nav .language-switch a:hover { background:#E7EBF0; color:#00377B; text-decoration:none; }
 body .site-header nav .language-switch a:focus-visible { outline:2px solid #0B70A6; outline-offset:2px; }
 @media(max-width:760px){body .site-header nav .language-switch{align-self:flex-start;margin:6px 0;}}
+
+/* Entry-level bilingual content; Indonesian is the no-script default. */
+html[data-bilingual-detail][data-reading-language="id"] [data-content-lang="en"],
+html[data-bilingual-detail][data-reading-language="en"] [data-content-lang="id"] {display:none !important;}

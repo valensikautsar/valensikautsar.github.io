@@ -33,10 +33,10 @@ layout: default
 {% assign group_entries = group.items | sort: 'title' %}
 {% for item in group_entries %}
 <article class="pub-item" data-year="{{ item.year | escape }}" data-type="{{ item.category | escape }}" data-title="{{ item.title | escape }}" data-authors="{{ item.authors | escape }}" data-venue="{{ item.venue | escape }}" data-volume="{{ item.volume | escape }}" data-issue="{{ item.issue | escape }}" data-pages="{{ item.pages | escape }}" data-doi="{{ item.doi | escape }}" data-url="{{ item.external_url | escape }}" data-keywords="{{ item.keywords | escape }}">
-<h3 class="pub-title"><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3>
+<h3 class="pub-title"><a href="{% include collection-url.html item=item %}">{{ item.title | escape }}</a></h3>
 {% include publication-meta.html pub=item %}
-<div class="pub-actions">{% include publication-links.html pub=item %}<a href="{{ item.url | relative_url }}">Details ↗</a><button type="button" data-copy-citation>Copy citation</button><button type="button" data-bibtex>BibTeX ↓</button></div>
-{% if item.abstract and item.abstract != empty %}<details class="pub-expand"><summary>Abstract</summary><div class="prose"><p>{{ item.abstract | escape | newline_to_br }}</p></div></details>{% endif %}
+<div class="pub-actions">{% include publication-links.html pub=item %}<a href="{% include collection-url.html item=item %}">Details ↗</a><button type="button" data-copy-citation>Copy citation</button><button type="button" data-bibtex>BibTeX ↓</button></div>
+{% assign abstract_available = item.abstract | append: item.abstract_id | append: item.abstract_en | strip %}{% if abstract_available != empty %}<details class="pub-expand"><summary>Abstract</summary><div class="prose"><p>{% include localized-value.html original=item.abstract indonesian=item.abstract_id english=item.abstract_en mode="multiline" %}</p></div></details>{% endif %}
 </article>
 {% endfor %}
 </details>
