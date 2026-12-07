@@ -126,7 +126,28 @@ body_id: >-
   lingkungan digital, pengelolaan perkebunan berbasis data, strategi mitigasi
   gas rumah kaca, serta evaluasi keberlanjutan industri kelapa sawit yang lebih
   transparan.
-sections: []
+sections:
+  - heading: Research Documentation
+    columns: "4"
+    fit: contain
+    photos:
+      - image: /assets/images/ghg-img-20250508-091259.webp
+      - image: /assets/images/ghg-img-20250507-081259.webp
+      - image: /assets/images/ghg-img-20250712-wa0133.webp
+      - image: /assets/images/ghg-img-20250712-wa0134.webp
+      - image: /assets/images/ghg-img-20250712-wa0136.webp
+      - image: /assets/images/ghg-img-20250712-wa0141.webp
+      - image: /assets/images/ghg-img-20250712-wa0083.webp
+      - image: /assets/images/ghg-img-20250712-wa0059.webp
+      - image: /assets/images/ghg-img-20250712-wa0074.webp
+      - image: /assets/images/ghg-img-20250530-wa0119.webp
+      - image: /assets/images/ghg-img-20250510-090057.webp
+      - image: /assets/images/ghg-img-20250510-080825.webp
+      - image: /assets/images/ghg-20260117-114535.webp
+      - image: /assets/images/ghg-20260115-081044.webp
+      - image: /assets/images/ghg-20260115-091025.webp
+      - image: /assets/images/ghg-20260115-083328.webp
+    _block: photo_gallery
 ---
 ## Research Overview
 
