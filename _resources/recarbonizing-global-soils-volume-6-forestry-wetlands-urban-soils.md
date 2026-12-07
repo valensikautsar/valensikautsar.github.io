@@ -13,6 +13,11 @@ description_id: >-
   pada tanah Andosol di Jepang.
 category: Book Chapter
 cover: /assets/images/FAO.webp
+cover_fit: cover
+cover_ratio: landscape
+cover_x: 50
+cover_y: 0
+cover_width: medium
 external_url: https://doi.org/10.4060/cb6605en
 body_id: >-
   ## Book Overview
@@ -97,6 +102,7 @@ body_id: >-
   recommended management practices. Volume 6: Forestry, wetlands, urban soils –
   Case studies.* Rome, FAO.
   [https://doi.org/10.4060/cb6605en](https://doi.org/10.4060/cb6605en)
+sections: []
 ---
 ## Book Overview
 
