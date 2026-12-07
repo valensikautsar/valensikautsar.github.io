@@ -1,0 +1,24 @@
+/* Article library: scoped to article details. */
+.migrated-article .article-body{line-height:1.8;font-size:1.04rem;overflow-wrap:anywhere}
+.migrated-article .article-body h2,.migrated-article .article-body h3{color:#00377B;line-height:1.35;margin-top:1.8em}
+.migrated-article .article-body h2{padding-left:.75rem;border-left:4px solid #0B70A6}
+.migrated-article .article-body h3{font-size:1.18em}
+.migrated-article .article-body p{margin:0 0 1rem}
+.migrated-article .article-byline{color:#696A6C;border-bottom:1px solid #D6D9DD;padding-bottom:.75rem}
+.migrated-article .article-figure{margin:1.6rem auto;text-align:center;max-width:100%}
+.migrated-article .article-figure img{display:block;max-width:100%;width:auto;height:auto;max-height:760px;object-fit:contain;margin:auto;border-radius:5px}
+.migrated-article .article-figure a{display:inline-block;max-width:100%;cursor:zoom-in}
+.migrated-article .article-figure figcaption{font-size:.88em;color:#696A6C;margin:.55rem auto 0;max-width:85%}
+.migrated-article .article-toc,.migrated-article .related-articles{margin:1.5rem 0;padding:1rem 1.25rem;background:#fff;border:1px solid #D6D9DD;border-radius:6px}
+.migrated-article .article-toc[hidden]{display:none!important}
+.migrated-article .article-toc a,.migrated-article .related-articles a{color:#0B70A6;text-decoration:none}
+.migrated-article .article-toc a:hover,.migrated-article .related-articles a:hover{text-decoration:underline}
+.migrated-article .article-toc h2,.migrated-article .related-articles h2{font-size:1.15rem;color:#00377B;margin:.15rem 0 .75rem}
+.migrated-article .article-toc ul,.migrated-article .related-articles ul{padding-left:1.25rem;margin:.5rem 0}
+.migrated-article .article-toc li{margin:.3rem 0}
+.migrated-article .article-toc .sub{margin-left:1rem;font-size:.92em}
+.migrated-article .article-archive-note{background:#EEF3F8;border-left:4px solid #0B70A6;padding:.8rem 1rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92em;color:#34465A}
+.migrated-article .article-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+.migrated-article .article-body th,.migrated-article .article-body td{padding:.5rem;border:1px solid #D6D9DD}
+.migrated-article .article-body h2,.migrated-article .article-body h3{scroll-margin-top:100px}
+@media(max-width:600px){.migrated-article .article-body{font-size:1rem}.migrated-article .article-figure figcaption{max-width:100%}}
