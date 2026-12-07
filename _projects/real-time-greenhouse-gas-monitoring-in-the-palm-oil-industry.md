@@ -10,6 +10,7 @@ description_id: >-
   terintegrasi untuk pengukuran gas rumah kaca secara real-time dan evaluasi
   jejak karbon pada industri kelapa sawit hulu–hilir.
 category: Sensors & IoT
+cover: /assets/images/ghg-whatsapp-image-2025-07-14-at-16-34-15-17e0f8b3.webp
 body_id: >-
   ## Research Overview
 
@@ -125,6 +126,7 @@ body_id: >-
   lingkungan digital, pengelolaan perkebunan berbasis data, strategi mitigasi
   gas rumah kaca, serta evaluasi keberlanjutan industri kelapa sawit yang lebih
   transparan.
+sections: []
 ---
 ## Research Overview
 
