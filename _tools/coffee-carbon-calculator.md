@@ -11,7 +11,33 @@ description_id: >-
   pengolahan, transportasi, dan perubahan stok karbon.
 category: Scientific Calculators
 cover: /assets/images/coffee-carbon-calculator.webp
+cover_y: 0
 external_url: https://valensikautsar.github.io/coffeecalc/
+application_info:
+  - label: Developer
+    label_id: Pengembang
+    value: Coffee Carbon Team, INSTIPER Yogyakarta
+    value_id: Tim Coffee Carbon INSTIPER Yogyakarta
+  - label: Version
+    label_id: Versi
+    value: "2.0"
+    value_id: "2.0"
+  - label: Year
+    label_id: Tahun
+    value: "2026"
+    value_id: "2026"
+  - label: Platform
+    label_id: Platform
+    value: Web-based application
+    value_id: Aplikasi berbasis web
+  - label: Access
+    label_id: Akses
+    value: Free online access
+    value_id: Gratis secara online
+  - label: Data processing
+    label_id: Pemrosesan data
+    value: Client-side; no dedicated application server required
+    value_id: Pada browser pengguna, tanpa server aplikasi khusus
 body_id: >-
   ## Application Overview
 
@@ -91,35 +117,7 @@ body_id: >-
   mendukung penelitian, pendidikan, dan analisis skenario. Hasil perhitungan
   bergantung pada kualitas dan kelengkapan data pengguna serta bukan merupakan
   sertifikasi karbon netral.
-
-
-
 sections: []
-application_info:
-- label: Developer
-  label_id: Pengembang
-  value: Coffee Carbon Team, INSTIPER Yogyakarta
-  value_id: Tim Coffee Carbon INSTIPER Yogyakarta
-- label: Version
-  label_id: Versi
-  value: '2.0'
-  value_id: '2.0'
-- label: Year
-  label_id: Tahun
-  value: '2026'
-  value_id: '2026'
-- label: Platform
-  label_id: Platform
-  value: Web-based application
-  value_id: Aplikasi berbasis web
-- label: Access
-  label_id: Akses
-  value: Free online access
-  value_id: Gratis secara online
-- label: Data processing
-  label_id: Pemrosesan data
-  value: Client-side; no dedicated application server required
-  value_id: Pada browser pengguna, tanpa server aplikasi khusus
 ---
 ## Application Overview
 
