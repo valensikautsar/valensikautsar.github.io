@@ -10,6 +10,7 @@ description_id: >-
   hayati, atau pembenah tanah berdasarkan metode pencampuran dan aplikasi.
 category: Expert System
 cover: /assets/images/tools/fertimix-expert.webp
+cover_y: 0
 external_url: https://valensikautsar.github.io/fertimix/
 application_info:
   - label: Platform
