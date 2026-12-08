@@ -28,7 +28,7 @@ layout: default
         {% if page.venue %}<p><em>{{ page.venue | escape }}</em></p>{% endif %}
         {% if page.external_url and page.external_url != '' %}
         {% assign book_extension = page.external_url | split: '?' | first | split: '#' | first | downcase | slice: -4, 4 %}
-        <div class="book-actions"><a class="btn" href="{{ page.external_url | escape }}" target="_blank" rel="noopener noreferrer">{% if book_extension == '.pdf' %}Download PDF{% elsif book_category == 'book chapter' %}Official publication{% else %}Book details{% endif %} ↗</a></div>
+        <div class="book-actions"><a class="btn" href="{{ page.external_url | escape }}" target="_blank" rel="noopener noreferrer">{% assign drive_prefix = page.external_url | slice: 0, 32 %}{% if drive_prefix == 'https://drive.google.com/file/d/' %}{% include localized-value.html original='View PDF' indonesian='Buka PDF' %}{% elsif book_extension == '.pdf' %}Download PDF{% elsif book_category == 'book chapter' %}Official publication{% else %}Book details{% endif %} ↗</a></div>
         {% endif %}
         <div class="prose book-prose">{% include localized-value.html original=content indonesian=page.body_id mode="body" %}</div>
       </div>

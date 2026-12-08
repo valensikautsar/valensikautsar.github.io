@@ -13,7 +13,7 @@ description_id: >-
   pada tanah Andosol di Jepang.
 category: Book Chapter
 cover: /assets/images/FAO.webp
-external_url: https://doi.org/10.4060/cb6605en
+external_url: https://drive.google.com/file/d/1MiUWcShM0jUuDQOfzEVE7h7xOqtQR5ey/view?usp=sharing
 body_id: >-
   ## Book Overview
 
@@ -84,6 +84,10 @@ body_id: >-
   nonkomersial sesuai dengan ketentuan lisensi Creative Commons.
 
 
+  Buka PDF melalui tombol di atas untuk melihat dokumen di tab baru. Unduhan
+  dapat dilakukan dari halaman Google Drive apabila tersedia.
+
+
   - [Publikasi Resmi FAO](https://doi.org/10.4060/cb6605en)
 
   - [Lisensi Creative
@@ -134,6 +138,8 @@ The farming system relies on internal nutrient cycling through the incorporation
 ## Access &amp; Download
 
 The publication is available for non-commercial educational and research use under its Creative Commons license.
+
+Use the PDF button above to preview the document in a new tab. Downloading is available from Google Drive when permitted.
 
 - [Official FAO Publication](https://doi.org/10.4060/cb6605en)
 - [Creative Commons License](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/)

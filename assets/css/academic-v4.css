@@ -112,3 +112,74 @@ body .v48-platform:focus-visible{outline:2px solid #fff;outline-offset:3px;}
 @media(max-width:820px){.v48-software-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:540px){.v48-software-grid{grid-template-columns:minmax(0,1fr);}.v48-platforms{gap:8px;}body .v48-platform{padding:12px;}.v48-software-access{align-items:flex-start;flex-direction:column;}.v48-software-heading{margin-bottom:18px;}}
 @media(prefers-reduced-motion:reduce){body .site-footer .academic-links a,body .site-footer .academic-links a::after,#v48-reading-tip,body .v48-platform{transition:none;}}
+
+/* v4.9 — refined dyslexia toggle, software technology pattern, clearer contact hierarchy */
+#v4-reading{font:13px/1.45 system-ui,sans-serif;}
+#v4-reading-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:auto;height:30px;min-height:30px;padding:4px 10px;border-radius:999px;font-size:10px;line-height:1;background:#173c70;color:#fff;border:1px solid #dfe9f5;box-shadow:0 2px 10px #0002;}
+#v4-reading-toggle .v49-reading-label{font-size:10px;font-weight:700;letter-spacing:.02em;line-height:1;white-space:nowrap;}
+#v4-reading-toggle .v48-reading-state{font-size:9px;font-weight:700;letter-spacing:.06em;line-height:1;padding:3px 5px;border-radius:999px;background:#ffffff20;color:currentColor;}
+#v4-reading-toggle[aria-pressed=true]{background:#e1ecfb;color:#143a6c;border-color:#315b91;}
+#v4-reading-toggle[aria-pressed=true] .v48-reading-state{background:#cfe0f6;}
+#v48-reading-tip{width:min(360px,calc(100vw - 32px));}
+#v48-reading-tip p{font-size:.83rem;line-height:1.7;}
+
+body .v49-software-promo,body .v49-software-banner{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#143d73 0%,#1f5aa4 100%)!important;}
+body .v49-software-promo::before,body .v49-software-banner::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+radial-gradient(circle at 74% 28%,#ffffff30 0 2px,transparent 2.2px),
+radial-gradient(circle at 83% 42%,#ffffff2a 0 2px,transparent 2.2px),
+radial-gradient(circle at 68% 60%,#ffffff24 0 2px,transparent 2.2px),
+radial-gradient(circle at 90% 70%,#ffffff24 0 2px,transparent 2.2px),
+linear-gradient(90deg,transparent 0 60%,#ffffff1a 60% 60.6%,transparent 60.6% 100%),
+linear-gradient(180deg,transparent 0 18%,#ffffff15 18% 18.6%,transparent 18.6% 100%),
+linear-gradient(140deg,transparent 0 63%,#ffffff12 63% 63.6%,transparent 63.6% 100%),
+repeating-linear-gradient(90deg,transparent 0 24px,#ffffff12 24px 25px,transparent 25px 48px),
+repeating-linear-gradient(180deg,transparent 0 24px,#ffffff10 24px 25px,transparent 25px 48px);
+mask-image:linear-gradient(90deg,transparent 35%,#000 70%);
+-webkit-mask-image:linear-gradient(90deg,transparent 35%,#000 70%);
+opacity:.95;}
+body .v49-software-promo{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 32px;border-radius:8px;margin:28px 0 0;}
+body .v49-software-promo h2,body .v49-software-promo p{color:#fff;margin:.25em 0;}
+body .v49-software-promo .btn{background:#f7fbff;color:#143a6c;border:1px solid #cfe0f6;white-space:nowrap;}
+body .v49-software-promo .btn:hover{background:#e6f0fb;color:#0f315c;}
+body .v49-software-banner .v48-software-heading{max-width:48rem;}
+body .v49-software-banner .v48-platforms{position:relative;z-index:1;}
+body .v49-software-banner::after{content:"";position:absolute;inset:auto auto 14px 58%;width:120px;height:56px;border:1px solid #ffffff1e;border-radius:14px;box-shadow:36px -22px 0 -1px #ffffff10,90px -8px 0 -1px #ffffff18;opacity:.8;pointer-events:none;}
+.v49-software-dialog-intro{font-size:.92rem;line-height:1.6;color:#42546a;margin:8px 0 14px;}
+.v49-software-help{margin:10px 0 0;}
+.v49-software-help a{font-weight:600;color:#174581;text-decoration:none;}
+.v49-software-help a:hover,.v49-software-help a:focus-visible{text-decoration:underline;}
+.v49-software-dialog-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;}
+#software-dialog form button:not(.btn){padding:8px 12px;border:1px solid #bfcfe0;border-radius:6px;background:#fff;color:#21354e;font:inherit;cursor:pointer;}
+#software-message{margin:8px 0 0;color:#a03232;font-size:.85rem;min-height:1.2em;}
+
+body .v49-contact-panel h2.v49-contact-heading{color:#143c76;font-size:1.45rem;letter-spacing:-.01em;margin-bottom:18px;padding-bottom:8px;border-bottom:2px solid #d8e4f0;}
+body .v49-contact-panel h3.v49-contact-subheading{color:#1e6770;font-size:1.06rem;font-weight:700;margin:16px 0 4px;display:inline-block;padding:2px 0;border-bottom:1px solid #bfd5d8;}
+body .v49-contact-panel .v4-contact-link strong{color:#174581;font-size:1.06rem;}
+body .v49-contact-panel .v4-contact-link:hover strong,body .v49-contact-panel .v4-contact-link:focus-visible strong{color:#0f315c;}
+body .v49-contact-panel .v4-contact-link:hover,body .v49-contact-panel .v4-contact-link:focus-visible{background:#f8fbff;}
+body .v49-contact-panel p{color:#43586f;}
+
+@media(max-width:760px){
+  body .v49-software-promo{flex-direction:column;align-items:flex-start;padding:22px;}
+  #v4-reading-toggle{padding:4px 9px;}
+}
+
+/* v4.10 — explicit artwork layer, quiet agricultural footer, compact Dyslexia switch */
+body .v4-software-banner.v49-software-promo,
+body .v4-software-banner.v49-software-banner{position:relative;isolation:isolate;overflow:hidden;background:#174581!important;}
+body .v4-software-banner.v49-software-promo::before,
+body .v4-software-banner.v49-software-banner::before,
+body .v4-software-banner.v49-software-banner::after{display:none!important;}
+body .v4-software-banner .v410-circuit-art{position:absolute;display:block;right:0;top:0;bottom:0;width:64%;z-index:0;overflow:hidden;pointer-events:none;opacity:.39;}
+body .v4-software-banner .v410-circuit-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:right center;max-width:none;}
+body .v4-software-banner.v49-software-promo>div,
+body .v4-software-banner.v49-software-promo>a,
+body .v4-software-banner.v49-software-banner>.v48-software-heading,
+body .v4-software-banner.v49-software-banner>.v48-platforms{position:relative;z-index:1;}
+body .site-footer .v410-footer-agriculture{align-self:center;flex:0 0 auto;margin-left:auto;display:flex;align-items:center;justify-content:flex-end;width:clamp(88px,13vw,170px);color:var(--ct-footer-text,#e8eef5);opacity:.13;pointer-events:none;}
+body .site-footer .v410-footer-agriculture svg{display:block;width:100%;height:auto;max-height:104px;}
+#v4-reading-toggle{width:auto;min-width:0;height:30px;min-height:30px;max-width:none;white-space:nowrap;padding:4px 9px;gap:5px;}
+#v4-reading-toggle .v49-reading-label{font-size:11px;font-weight:600;letter-spacing:0;}
+#v4-reading-toggle .v48-reading-state{font-size:9px;padding:2px 4px;}
+html.v4-dyslexic #v4-reading-toggle,html.v4-dyslexic #v4-reading-toggle span{font-family:system-ui,sans-serif!important;}
+@media(max-width:600px){body .v4-software-banner .v410-circuit-art{width:82%;opacity:.26;}body .site-footer .v410-footer-agriculture{width:88px;opacity:.10;}}

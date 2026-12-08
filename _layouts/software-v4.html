@@ -2,19 +2,42 @@
 layout: default
 ---
 {% assign en = false %}{% if page.lang == 'en' %}{% assign en = true %}{% endif %}
-<main id="main" class="wrap page-main v48-software">
-  <header class="v4-software-banner v48-software-banner">
-    <div class="v48-software-heading"><h1>Software Library</h1><p>{% if en %}Academic software and computational resources for research, teaching, and scientific analysis.{% else %}Perangkat lunak akademik dan sumber daya komputasi untuk penelitian, pengajaran, dan analisis ilmiah.{% endif %}</p></div>
+{% assign ci = site.data.contact_v4 %}
+{% assign wa = site.data.site_info.academic_links | where: 'label','WhatsApp' | first %}
+{% assign wa_url = ci.whatsapp | default: wa.url %}
+<main id="main" class="wrap page-main v48-software v49-software-page">
+  <header class="v4-software-banner v48-software-banner v49-software-banner">
+    {% include software-circuit-pattern.html %}
+    <div class="v48-software-heading">
+      <h1>Software Library</h1>
+      <p>{% if en %}Academic software and computational resources for research, teaching, and scientific analysis.{% else %}Perangkat lunak akademik dan sumber daya komputasi untuk penelitian, pengajaran, dan analisis ilmiah.{% endif %}</p>
+    </div>
     <div class="v48-platforms" role="group" aria-label="{% if en %}Filter by operating system{% else %}Filter berdasarkan sistem operasi{% endif %}">
       <button type="button" class="v48-platform" data-software-platform="windows" aria-pressed="false" aria-controls="software-list"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M7 20h10"/></svg><strong>Windows</strong><span>{% if en %}Scientific &amp; academic software{% else %}Perangkat lunak ilmiah &amp; akademik{% endif %}</span></button>
       <button type="button" class="v48-platform" data-software-platform="macos" aria-pressed="false" aria-controls="software-list"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="4" width="14" height="12" rx="2"/><path d="M5 16l-3 4h20l-3-4"/></svg><strong>macOS</strong><span>{% if en %}Scientific &amp; academic software{% else %}Perangkat lunak ilmiah &amp; akademik{% endif %}</span></button>
     </div>
   </header>
+
   <section class="v48-software-access" aria-label="{% if en %}Access information{% else %}Informasi akses{% endif %}">
     <p>{% if en %}Access to restricted files is controlled by their storage provider. Use software only in accordance with its license.{% else %}Akses file terbatas diatur oleh penyedia penyimpanan. Gunakan perangkat lunak sesuai ketentuan lisensinya.{% endif %}</p>
     <button class="btn" id="software-open" type="button">{% if en %}Access library{% else %}Buka pustaka{% endif %}</button>
   </section>
-  <dialog id="software-dialog"><form id="software-form"><h2>{% if en %}Restricted access{% else %}Akses terbatas{% endif %}</h2><label for="software-password">{% if en %}Access password{% else %}Kata sandi akses{% endif %}</label><input id="software-password" type="password" required autocomplete="off"><p id="software-message" role="alert"></p><button class="btn" type="submit">{% if en %}Continue{% else %}Lanjutkan{% endif %}</button> <button type="button" id="software-cancel">{% if en %}Cancel{% else %}Batal{% endif %}</button></form></dialog>
+
+  <dialog id="software-dialog">
+    <form id="software-form" method="dialog">
+      <h2>{% if en %}Restricted access{% else %}Akses terbatas{% endif %}</h2>
+      <p class="v49-software-dialog-intro">{% if en %}Enter the access password. If you need assistance, please contact Valensi Kautsar via WhatsApp.{% else %}Masukkan kata sandi akses. Jika memerlukan bantuan, silakan hubungi Valensi Kautsar melalui WhatsApp.{% endif %}</p>
+      <label for="software-password">{% if en %}Access password{% else %}Kata sandi akses{% endif %}</label>
+      <input id="software-password" type="password" required autocomplete="off">
+      <p id="software-message" role="alert"></p>
+      <p class="v49-software-help"><a href="{{ wa_url | escape }}" target="_blank" rel="noopener noreferrer">{% if en %}Contact Valensi Kautsar on WhatsApp ↗{% else %}Hubungi Valensi Kautsar melalui WhatsApp ↗{% endif %}</a></p>
+      <div class="v49-software-dialog-actions">
+        <button class="btn" type="submit">{% if en %}Continue{% else %}Lanjutkan{% endif %}</button>
+        <button type="button" id="software-cancel">{% if en %}Cancel{% else %}Batal{% endif %}</button>
+      </div>
+    </form>
+  </dialog>
+
   <section id="software-list" hidden aria-labelledby="software-list-title">
     <div class="v48-software-list-heading"><h2 id="software-list-title">{% if en %}Available resources{% else %}Perangkat lunak tersedia{% endif %}</h2><button type="button" class="v48-all-platforms" data-software-platform="all" aria-pressed="true">{% if en %}All platforms{% else %}Semua platform{% endif %}</button></div>
     <p class="v48-software-count" id="software-count" role="status" data-label="{% if en %}resources{% else %}perangkat lunak{% endif %}"></p>

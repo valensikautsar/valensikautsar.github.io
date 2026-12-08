@@ -24,8 +24,8 @@
 <script>if(new URLSearchParams(location.search).get('lang')==='en'){document.documentElement.dataset.readingLanguage='en';document.documentElement.lang='en';}</script>
 <script defer src="{{ '/assets/js/bilingual-detail.js' | relative_url }}"></script>{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/bilingual.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/academic-v4.css' | relative_url }}">
-<script defer src="{{ '/assets/js/reading-preferences.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/assets/css/academic-v4.css' | relative_url }}?v=4.10">
+<script defer src="{{ '/assets/js/reading-preferences.js' | relative_url }}?v=4.10"></script>
 {% if page.layout == 'publications' or page.layout == 'publication' or page.collection == 'publications' %}<script defer src="{{ '/assets/js/publication-cite.js' | relative_url }}"></script>{% endif %}
 </head><body class="palette-{{ ap.palette | escape }} header-{{ ap.header_color | escape }} footer-{{ ap.footer_color | escape }} accent-{{ ap.accent | escape }} heading-{{ ap.heading_font | escape }} body-{{ ap.body_font | escape }} titles-{{ ap.heading_size | escape }} density-{{ ap.density | escape }} nav-{{ ap.header_layout | escape }} footer-layout-{{ ap.footer_layout | escape }}">
 <a class="skip" href="#main">Skip to content</a>
@@ -67,15 +67,13 @@
             {% endif %}
         </div>
 
-        <div>
-            <p>{{ si.affiliation | escape }}</p>
-            <p>{{ si.location | escape }}</p>
-
-            {% if si.email and si.email != '' %}
-                <a href="mailto:{{ si.email | escape }}">
-                    {{ si.email | escape }}
-                </a>
-            {% endif %}
+        <div class="v410-footer-agriculture" aria-hidden="true">
+            <svg viewBox="0 0 176 112" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M88 72V24M88 49C64 48 54 34 55 16c22 0 35 12 33 33ZM88 57c0-20 14-32 35-34 0 20-12 34-35 34Z"/>
+                    <path d="M88 30c-9-11-9-20 0-28 10 8 10 18 0 28ZM88 72c-30-13-57-13-79-5M88 72c30-13 57-13 79-5M9 80c28-9 56-9 79 0s51 9 79 0M9 91c28-8 55-8 79 0s51 8 79 0M9 102c28-8 55-8 79 0s51 8 79 0"/>
+                </g>
+            </svg>
         </div>
 
     </div>
