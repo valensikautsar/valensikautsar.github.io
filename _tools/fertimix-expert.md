@@ -12,7 +12,7 @@ category: Expert System
 cover: /assets/images/tools/fertimix-expert.webp
 cover_fit: contain
 cover_ratio: landscape
-cover_x: 5
+cover_x: 0
 cover_y: 50
 cover_width: large
 external_url: https://valensikautsar.github.io/fertimix/
