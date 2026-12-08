@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% assign bp = page %}{% if page.source_url %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}
+{% assign courses = site.resources | where: 'category', 'Course' | sort_natural: 'course_order' %}
+{% assign learning = site.resources | where: 'category', 'Learning Material' %}
+{% assign students = site.resources | where: 'category', 'Student Resource' %}
+<link rel="stylesheet" href="{{ '/assets/css/teaching-library.css' | relative_url }}">
+<main id="main" class="wrap page-main teaching-library">
+<header class="teach-hero"><div><h1>Teaching</h1><p>{% include localized-value.html original=bp.description indonesian=bp.description_id %}</p></div><div class="teach-hero-count"><strong>{{ courses.size }}</strong><span>{% if page.lang == 'en' %}Courses{% else %}Mata kuliah{% endif %}</span></div></header>
+{% if bp.body_id or content != empty %}<div class="prose">{% include bilingual-body.html %}</div>{% endif %}
+<section class="teach-section"><div class="teach-section-heading"><h2>Courses</h2><span>{% if page.lang == 'en' %}Explore course materials{% else %}Materi per mata kuliah{% endif %}</span></div><div class="teach-grid">{% for course in courses %}{% include teaching-resource-card.html item=course %}{% endfor %}</div></section>
+<section class="teach-section"><div class="teach-section-heading"><h2>Books &amp; Book Chapters</h2></div><div class="entry-grid teach-books">{% for item in site.resources %}{% assign kind = item.category | default: '' | strip | downcase %}{% if kind == 'book' or kind == 'book chapter' %}{% include entry-card.html item=item %}{% endif %}{% endfor %}</div></section>
+<div class="teach-extra"><section class="teach-section"><div class="teach-section-heading"><h2>Learning Materials</h2></div><div class="teach-grid">{% for item in learning %}{% include teaching-resource-card.html item=item %}{% endfor %}</div></section><section class="teach-section"><div class="teach-section-heading"><h2>Student Resources</h2></div><div class="teach-grid">{% for item in students %}{% include teaching-resource-card.html item=item %}{% endfor %}</div></section></div>
+{% assign other_count = 0 %}{% capture other_cards %}{% for item in site.resources %}{% assign kind = item.category | default: '' | strip | downcase %}{% unless kind == 'course' or kind == 'book' or kind == 'book chapter' or kind == 'learning material' or kind == 'student resource' %}{% assign other_count = other_count | plus: 1 %}{% include entry-card.html item=item %}{% endunless %}{% endfor %}{% endcapture %}{% if other_count > 0 %}<section class="teach-section"><div class="teach-section-heading"><h2>Other Resources</h2></div><div class="entry-grid">{{ other_cards }}</div></section>{% endif %}
+{% include sections.html source=bp %}
+</main>

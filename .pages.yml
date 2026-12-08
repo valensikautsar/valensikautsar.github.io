@@ -1,6 +1,24 @@
 media:
+- name: images
+  label: Images
   input: assets/images
   output: /assets/images
+- name: teaching_documents
+  label: Teaching Documents
+  input: assets/documents/teaching
+  output: /assets/documents/teaching
+  extensions:
+  - pdf
+  - ppt
+  - pptx
+  - doc
+  - docx
+  - xls
+  - xlsx
+  - csv
+  - txt
+  - zip
+  rename: safe
 settings:
   content:
     merge: true
@@ -1190,8 +1208,60 @@ content:
     label: Short description - Bahasa Indonesia (optional)
     type: text
   - name: category
-    label: Category
+    label: Category (Course, Book, Book Chapter, Learning Material, Student Resource)
     type: string
+  - name: course_order
+    label: Course display order (optional)
+    type: number
+  - name: materials
+    label: Materials / Upload files (optional)
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Material title - English
+      type: string
+      required: true
+    - name: title_id
+      label: Material title - Indonesian
+      type: string
+    - name: kind
+      label: Material type
+      type: select
+      options:
+        values:
+        - Syllabus
+        - Lecture
+        - Practical
+        - Assignment
+        - Reference
+        - Other
+    - name: description
+      label: Description - English (optional)
+      type: text
+    - name: description_id
+      label: Description - Indonesian (optional)
+      type: text
+    - name: file
+      label: Upload or select document
+      type: file
+      options:
+        media: teaching_documents
+        extensions:
+        - pdf
+        - ppt
+        - pptx
+        - doc
+        - docx
+        - xls
+        - xlsx
+        - csv
+        - txt
+        - zip
+    - name: url
+      label: External resource URL (optional)
+      type: string
+      pattern: ^https?://.+$
   - name: cover
     label: Cover image
     type: image
