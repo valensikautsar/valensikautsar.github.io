@@ -841,6 +841,17 @@ content:
   - name: description_id
     label: Short description - Bahasa Indonesia (optional)
     type: text
+  - name: abstract_source
+    label: Official abstract URL (https://...)
+    type: string
+    pattern: ^https://.+$
+  - name: abstract_language
+    label: Language of original abstract
+    type: select
+    options:
+      values:
+      - en
+      - id
   - name: abstract
     label: Abstract - original (optional)
     type: text
@@ -2127,6 +2138,23 @@ content:
     label: External URL (https://...)
     type: string
     pattern: ^https?://.+$
+  - name: application_info
+    label: Application information (right column)
+    type: object
+    list: true
+    fields:
+    - name: label
+      label: Label - English
+      type: string
+    - name: label_id
+      label: Label - Indonesia
+      type: string
+    - name: value
+      label: Value - English
+      type: text
+    - name: value_id
+      label: Value - Indonesia
+      type: text
   - name: body
     label: Content - English / original (optional)
     type: rich-text

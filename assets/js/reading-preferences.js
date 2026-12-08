@@ -1,1 +1,17 @@
-(()=>{const root=document.documentElement,key='vk-reading-v4';let pref={font:'standard',size:'normal',spacing:false};try{pref={...pref,...JSON.parse(localStorage.getItem(key)||'{}')}}catch{};const apply=()=>{root.classList.toggle('v4-dyslexic',pref.font==='dyslexic');root.classList.toggle('v4-large',pref.size==='large');root.classList.toggle('v4-xlarge',pref.size==='xlarge');root.classList.toggle('v4-spacing',!!pref.spacing);try{localStorage.setItem(key,JSON.stringify(pref))}catch{}};apply();const w=document.createElement('div');w.id='v4-reading';w.innerHTML=`<section id="v4-reading-panel" aria-label="Reading preferences" hidden><strong>Reading preferences / Preferensi membaca</strong><label for="v4-font">Font</label><select id="v4-font"><option value="standard">Standard</option><option value="dyslexic">OpenDyslexic</option></select><label for="v4-size">Text size / Ukuran teks</label><select id="v4-size"><option value="normal">Normal</option><option value="large">Large</option><option value="xlarge">Extra large</option></select><label><input id="v4-space" type="checkbox"> Increased spacing / Spasi lebih lebar</label><button id="v4-reset" type="button">Reset</button></section><button id="v4-reading-toggle" type="button" aria-expanded="false" aria-controls="v4-reading-panel" aria-label="Reading preferences / Preferensi membaca">Aa</button>`;document.body.append(w);const q=id=>document.getElementById(id),b=q('v4-reading-toggle'),p=q('v4-reading-panel'),sync=()=>{q('v4-font').value=pref.font;q('v4-size').value=pref.size;q('v4-space').checked=pref.spacing};sync();b.onclick=()=>{p.hidden=!p.hidden;b.setAttribute('aria-expanded',String(!p.hidden));if(!p.hidden)q('v4-font').focus()};q('v4-font').onchange=e=>{pref.font=e.target.value;apply()};q('v4-size').onchange=e=>{pref.size=e.target.value;apply()};q('v4-space').onchange=e=>{pref.spacing=e.target.checked;apply()};q('v4-reset').onclick=()=>{pref={font:'standard',size:'normal',spacing:false};sync();apply()};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){p.hidden=true;b.setAttribute('aria-expanded','false');b.focus()}})})();
+(()=>{
+  const root=document.documentElement,key='vk-reading-v4';
+  let enabled=false;
+  try{enabled=JSON.parse(localStorage.getItem(key)||'{}').font==='dyslexic'}catch{}
+  const w=document.createElement('div');w.id='v4-reading';
+  const b=document.createElement('button');b.id='v4-reading-toggle';b.type='button';
+  w.append(b);document.body.append(w);
+  const apply=()=>{
+    root.classList.toggle('v4-dyslexic',enabled);
+    b.setAttribute('aria-pressed',String(enabled));
+    b.setAttribute('aria-label','Dyslexic mode');
+    b.title='Dyslexic mode: '+(enabled?'ON':'OFF');
+    b.textContent='Dyslexic '+(enabled?'ON':'OFF');
+    try{localStorage.setItem(key,JSON.stringify({font:enabled?'dyslexic':'standard'}))}catch{}
+  };
+  b.addEventListener('click',()=>{enabled=!enabled;apply()});apply();
+})();

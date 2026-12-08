@@ -36,18 +36,23 @@ body_id: >-
   - Dukungan pengelolaan perkebunan berkelanjutan.
 
   - Penelitian dinamika karbon pada lanskap perkebunan kelapa sawit.
-
-
-  ## Application Information
-
-
-  - **Pengembang:** Badan Riset dan Inovasi Nasional (BRIN).
-
-  - **Platform:** Google Earth Engine.
-
-  - **Versi:** 1.
-
-  - **Status pengembangan:** Purwarupa.
+application_info:
+- label: Developer
+  label_id: Pengembang
+  value: National Research and Innovation Agency (BRIN), Indonesia
+  value_id: Badan Riset dan Inovasi Nasional (BRIN)
+- label: Platform
+  label_id: Platform
+  value: Google Earth Engine
+  value_id: Google Earth Engine
+- label: Version
+  label_id: Versi
+  value: '1'
+  value_id: '1'
+- label: Development status
+  label_id: Status pengembangan
+  value: Prototype
+  value_id: Purwarupa
 ---
 ## Application Overview
 
@@ -63,9 +68,3 @@ The application utilizes the Google Earth Engine platform, representing an imple
 - Support for sustainable plantation management.
 - Research on carbon dynamics in oil palm landscapes.
 
-## Application Information
-
-- **Developer:** National Research and Innovation Agency (BRIN), Indonesia.
-- **Platform:** Google Earth Engine.
-- **Version:** 1.
-- **Development status:** Prototype.

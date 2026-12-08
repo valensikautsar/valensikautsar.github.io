@@ -93,22 +93,33 @@ body_id: >-
   sertifikasi karbon netral.
 
 
-  ## Application Information
 
-
-  - **Pengembang:** Tim Coffee Carbon INSTIPER Yogyakarta.
-
-  - **Versi:** 2.0.
-
-  - **Tahun:** 2026.
-
-  - **Platform:** Aplikasi berbasis web.
-
-  - **Akses:** Gratis secara online.
-
-  - **Pemrosesan data:** Dilakukan pada browser pengguna tanpa memerlukan server
-  aplikasi khusus.
 sections: []
+application_info:
+- label: Developer
+  label_id: Pengembang
+  value: Coffee Carbon Team, INSTIPER Yogyakarta
+  value_id: Tim Coffee Carbon INSTIPER Yogyakarta
+- label: Version
+  label_id: Versi
+  value: '2.0'
+  value_id: '2.0'
+- label: Year
+  label_id: Tahun
+  value: '2026'
+  value_id: '2026'
+- label: Platform
+  label_id: Platform
+  value: Web-based application
+  value_id: Aplikasi berbasis web
+- label: Access
+  label_id: Akses
+  value: Free online access
+  value_id: Gratis secara online
+- label: Data processing
+  label_id: Pemrosesan data
+  value: Client-side; no dedicated application server required
+  value_id: Pada browser pengguna, tanpa server aplikasi khusus
 ---
 ## Application Overview
 
@@ -153,11 +164,3 @@ The calculation framework incorporates methodological references from the IPCC G
 
 The application provides an exploratory assessment tool for research, education, and scenario analysis. Results depend on the quality and completeness of user-provided data and do not constitute verified carbon neutrality claims.
 
-## Application Information
-
-- **Developer:** Coffee Carbon Team, INSTIPER Yogyakarta.
-- **Version:** 2.0.
-- **Year:** 2026.
-- **Platform:** Web-based application.
-- **Access:** Free online access.
-- **Data processing:** Client-side, without requiring a dedicated application server.

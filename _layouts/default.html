@@ -2,7 +2,7 @@
 {% assign ap = site.data.appearance %}
 {% assign bp = page %}{% if page.source_url %}{% if page.source_url == '/' %}{% assign bp = site.pages | where: 'path', 'index.html' | first %}{% else %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}{% endif %}
 {% assign bdesc = bp.description | default: bp.description_id %}{% if page.bilingual_main and page.lang != 'en' and bp.description_id and bp.description_id != empty %}{% assign bdesc = bp.description_id %}{% endif %}
-{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html' | split: ',' %}{% assign bsource = page.source_url | default: page.url %}{% if bsource == '/index.html' %}{% assign bsource = '/' %}{% endif %}{% assign bhome = '/' %}{% if page.lang == 'en' %}{% assign bhome = '/en/' %}{% endif %}
+{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html,/software/' | split: ',' %}{% assign bsource = page.source_url | default: page.url %}{% if bsource == '/index.html' %}{% assign bsource = '/' %}{% endif %}{% assign bhome = '/' %}{% if page.lang == 'en' %}{% assign bhome = '/en/' %}{% endif %}
 {% if bsource == '/' %}{% assign bdesc = site.data.home.intro | default: site.data.home.intro_id %}{% if page.lang != 'en' %}{% assign bdesc = site.data.home.intro_id | default: bdesc %}{% endif %}{% endif %}
 {% assign bdetail = false %}{% if page.collection %}{% assign bdetail = true %}{% endif %}
 {% assign btitle = bp.title | default: page.title %}

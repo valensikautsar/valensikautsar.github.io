@@ -45,6 +45,15 @@ body_id: >-
 
   Platform ini merupakan bagian dari kegiatan penelitian yang didukung oleh
   Badan Pengelola Dana Perkebunan Kelapa Sawit (BPDPKS).
+application_info:
+- label: Platform
+  label_id: Platform
+  value: Online platform / WebGIS
+  value_id: Platform online / WebGIS
+- label: Research support
+  label_id: Dukungan penelitian
+  value: BPDPKS
+  value_id: BPDPKS
 ---
 ## Application Overview
 

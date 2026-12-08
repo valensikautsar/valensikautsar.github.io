@@ -1,3 +1,13 @@
+# Academic Experience v4.4
+
+- Bilingual abstract template; existing two source abstracts retained and translated; official source links for other entries, without presenting summaries as abstracts.
+- DOI, publication/full-text (when present), and Cite actions styled as buttons.
+- Dyslexic mode direct toggle; removed size and spacing controls.
+- Consistent blue patterned headers, corrected scholarship contrast, minimal editorial guide, contact hover states.
+- Software ID/EN switch in global navigation; existing access gate unchanged.
+- All six tools have structured right-column application metadata; CMS editable.
+- Existing application files, images, articles, and publication findings retained.
+
 # Changelog
 ## v2.2 — 2026-12-06
 - Removed header subtitle, updated footer tagline, added circular PNG favicon.
