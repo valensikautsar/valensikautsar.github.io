@@ -13,9 +13,9 @@ category: Expert System
 cover: /assets/images/tools/palmnutri-expert.webp
 cover_fit: contain
 cover_ratio: landscape
-cover_x: 50
+cover_x: 40
 cover_y: 50
-cover_width: medium
+cover_width: large
 external_url: https://valensikautsar.github.io/palmnutri/
 application_info:
   - label: Platform
