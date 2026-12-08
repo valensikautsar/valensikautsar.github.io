@@ -3406,3 +3406,93 @@ content:
       - 220px
       - 260px
       - 300px
+- name: contact_v4
+  label: Contact Settings
+  type: file
+  path: _data/contact_v4.yml
+  fields:
+  - name: email
+    label: Email
+    type: string
+  - name: whatsapp
+    label: Whatsapp
+    type: string
+  - name: affiliation
+    label: Affiliation
+    type: string
+  - name: intro
+    label: Intro
+    type: text
+  - name: intro_id
+    label: Intro Id
+    type: text
+  - name: collaboration
+    label: Collaboration
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: description_id
+      label: Description Id
+      type: text
+- name: research_areas
+  label: Research Areas
+  type: file
+  path: _data/research_areas.yml
+  fields:
+  - name: intro
+    label: Intro
+    type: text
+  - name: intro_id
+    label: Intro Id
+    type: text
+  - name: areas
+    label: Areas
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: description_id
+      label: Description Id
+      type: text
+- name: software_library
+  label: Software Library
+  type: file
+  path: _data/software_library.yml
+  fields:
+  - name: items
+    label: Software
+    type: object
+    list: true
+    fields:
+    - name: name
+      label: Name
+      type: string
+    - name: platform
+      label: Platform
+      type: string
+    - name: version
+      label: Version
+      type: string
+    - name: license
+      label: License
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: description_id
+      label: Description Id
+      type: text
+    - name: url
+      label: Url
+      type: string
