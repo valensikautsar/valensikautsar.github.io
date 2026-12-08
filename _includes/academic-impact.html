@@ -1,6 +1,6 @@
 {% assign impact = site.data.academic_impact %}
 {% assign scholar = site.data.site_info.academic_links | where: 'label', 'Google Scholar' | first %}
-<section class="wrap v47-impact" aria-labelledby="impact-heading">
+<section class="{% unless include.context == 'publications' %}wrap {% endunless %}v47-impact{% if include.context == 'publications' %} v48-impact-publications{% endif %}" aria-labelledby="impact-heading">
   <div class="v47-impact-intro">
     <h2 id="impact-heading">Academic Impact</h2>
     <p>{% if page.lang == 'en' %}Research citations and scholarly contributions.{% else %}Sitasi penelitian dan kontribusi ilmiah.{% endif %}</p>
