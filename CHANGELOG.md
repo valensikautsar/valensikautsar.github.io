@@ -1,3 +1,13 @@
+# Academic Experience v4.6 — Clean Publication Library and Academic Impact
+
+- Replace the entire `_publications` directory before copying this update; exactly 40 publication records, all with the established short filenames and permalinks.
+- Home metrics use author-supplied fixed values: 535 citations, h-index 13, i10-index 15.
+- Expanded bilingual key findings for every publication, with four detailed findings for the optical footprint study.
+- Updated optical footprint abstract to author-supplied wording.
+- Removed redundant abstract source links and notes. DOI and Full Text actions remain.
+- At author request the negative sign in the reported COD R² was removed in both displayed abstract languages; the negative association wording was retained. This change is not independently verified against the publisher.
+- Updated shared Home abstract rendering and CMS note fields.
+
 # Academic Experience v4.5 — Publication Update
 
 - 40 publications with source abstracts supplied by the author and bilingual versions.

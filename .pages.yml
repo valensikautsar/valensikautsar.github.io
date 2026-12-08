@@ -868,12 +868,6 @@ content:
   - name: abstract_en
     label: Abstract - English translation (optional)
     type: text
-  - name: abstract_note
-    label: Abstract note - English (optional)
-    type: text
-  - name: abstract_note_id
-    label: Abstract note - Bahasa Indonesia (optional)
-    type: text
   - name: key_findings
     label: Key Findings
     type: object
