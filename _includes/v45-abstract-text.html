@@ -1,0 +1,1 @@
+{% if include.format == 'html' %}{{ include.value }}{% else %}<p>{{ include.value | escape | newline_to_br }}</p>{% endif %}

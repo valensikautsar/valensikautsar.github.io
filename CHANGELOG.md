@@ -1,3 +1,12 @@
+# Academic Experience v4.5 — Publication Update
+
+- 40 publications with source abstracts supplied by the author and bilingual versions.
+- Three publications removed; replace the entire `_publications` folder to apply deletion.
+- Three DOI additions; IOP Science link corrected for oil palm root architecture.
+- 120 bilingual key findings stored in front matter and editable through CMS.
+- Existing permalinks preserved for the 40 retained publications.
+- Formatted abstracts support safe source text, superscript, subscript and italic markup.
+
 # Academic Experience v4.4
 
 - Bilingual abstract template; existing two source abstracts retained and translated; official source links for other entries, without presenting summaries as abstracts.

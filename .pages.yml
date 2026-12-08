@@ -852,8 +852,15 @@ content:
       values:
       - en
       - id
+  - name: abstract_format
+    label: Abstract formatting (html = formatted markup; plain = plain text)
+    type: select
+    options:
+      values:
+      - plain
+      - html
   - name: abstract
-    label: Abstract - original (optional)
+    label: Abstract - original (HTML markup if format is html)
     type: text
   - name: abstract_id
     label: Abstract - Bahasa Indonesia translation (optional)
@@ -861,6 +868,29 @@ content:
   - name: abstract_en
     label: Abstract - English translation (optional)
     type: text
+  - name: abstract_note
+    label: Abstract note - English (optional)
+    type: text
+  - name: abstract_note_id
+    label: Abstract note - Bahasa Indonesia (optional)
+    type: text
+  - name: key_findings
+    label: Key Findings
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Heading - English
+      type: string
+    - name: title_id
+      label: Heading - Bahasa Indonesia
+      type: string
+    - name: en
+      label: Finding - English
+      type: text
+    - name: id
+      label: Finding - Bahasa Indonesia
+      type: text
   - name: body
     label: Additional information - English / original (optional)
     type: rich-text
