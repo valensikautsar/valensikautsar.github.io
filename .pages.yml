@@ -66,6 +66,23 @@ content:
     - name: description_id
       label: Description - Bahasa Indonesia
       type: text
+- name: academic_impact
+  label: Academic Impact (Publications)
+  type: file
+  path: _data/academic_impact.yml
+  fields:
+  - name: citations
+    label: Total citations (Google Scholar)
+    type: number
+    required: true
+  - name: h_index
+    label: h-index (Google Scholar)
+    type: number
+    required: true
+  - name: i10_index
+    label: i10-index (Google Scholar)
+    type: number
+    required: true
 - name: about
   label: About Me
   type: file

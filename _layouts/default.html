@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/bilingual.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-v4.css' | relative_url }}">
 <script defer src="{{ '/assets/js/reading-preferences.js' | relative_url }}"></script>
+{% if page.layout == 'publications' or page.layout == 'publication' or page.collection == 'publications' %}<script defer src="{{ '/assets/js/publication-cite.js' | relative_url }}"></script>{% endif %}
 </head><body class="palette-{{ ap.palette | escape }} header-{{ ap.header_color | escape }} footer-{{ ap.footer_color | escape }} accent-{{ ap.accent | escape }} heading-{{ ap.heading_font | escape }} body-{{ ap.body_font | escape }} titles-{{ ap.heading_size | escape }} density-{{ ap.density | escape }} nav-{{ ap.header_layout | escape }} footer-layout-{{ ap.footer_layout | escape }}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="nav-inner">

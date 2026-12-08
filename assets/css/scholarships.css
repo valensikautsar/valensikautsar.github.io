@@ -17,3 +17,10 @@ body .scholarship-page .sch-guide p,body .scholarship-page .sch-guide .sch-bylin
 body .scholarship-page .sch-guide .sch-kicker{color:#315b91;}
 body .scholarship-page .sch-guide-link{background:transparent;color:#17477e;padding:0;border-radius:0;border:0;text-decoration:underline;text-underline-offset:4px;}
 body .scholarship-page .sch-guide-link:hover{color:#0b70a6;}
+
+/* v4.7: Illustrated editorial, no extra card */
+body .scholarship-page .sch-guide.v47-illustrated-guide{display:grid;grid-template-columns:clamp(100px,16vw,180px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;padding:24px 0 32px;margin:14px 0 28px;background:transparent;border:0;border-bottom:1px solid #cbd6e4;border-radius:0;}
+.v47-guide-art svg{display:block;width:100%;height:auto;max-width:165px;margin:auto;}
+body .scholarship-page .v47-guide-copy h2{font-size:clamp(1.35rem,2.1vw,1.85rem);color:#174581;line-height:1.25;}
+body .scholarship-page .v47-illustrated-guide .sch-guide-link{font-weight:650;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;}
+@media(max-width:540px){body .scholarship-page .sch-guide.v47-illustrated-guide{grid-template-columns:68px minmax(0,1fr);gap:15px;align-items:start;}}

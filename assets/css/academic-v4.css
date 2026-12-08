@@ -28,3 +28,39 @@ body .v4-tool-info dl{margin-bottom:20px;}body .v4-tool-info dd{font-weight:500;
 body .v4-tool-info .v4-launch{margin-top:12px;}
 body .v4-tool-info dt{font-size:.85rem;color:#536879;font-weight:600;margin:0 0 3px;}
 body .v4-tool-info dd{margin:0 0 13px;}
+
+/* v4.7 — Indigo Heritage & Academic Impact */
+body .hero{background:#00377b;}
+body .articles-editorial .dossier-heading{background:#123f80!important;}
+body .teaching-library .teach-hero{background:#194b89!important;}
+body .scholarship-page .v4-sch-hero{background:#174581!important;--v4-pattern:url(../images/patterns/yagasuri.svg);}
+body .scholarship-page .v4-sch-hero:before{background-size:72px 84px;opacity:.22;}
+body .v4-contact-hero{background:#143c76!important;}
+body .v4-software-banner{background:#204e90!important;}
+body .v47-impact{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,1.8fr);align-items:center;gap:clamp(20px,4vw,55px);margin-top:26px;margin-bottom:34px;padding-top:12px;padding-bottom:18px;}
+body .v47-impact-intro h2{font-size:1.35rem;margin:0 0 5px;color:#17477e;line-height:1.2;}
+body .v47-impact-intro p{font-size:.9rem;color:#52647a;margin:0 0 7px;line-height:1.45;}
+body .v47-impact-intro a{font-size:.85rem;color:#24558d;font-weight:600;text-decoration:none;}
+body .v47-impact-intro a:hover{text-decoration:underline;}
+body .v47-impact-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-left:1px solid #c4d0dd;margin:0;padding:7px 0 7px 16px;gap:8px;}
+body .v47-impact-metrics>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;min-width:0;}
+body .v47-impact-metrics dd{order:-1;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:700;line-height:1.15;color:#00377b;margin:0;font-variant-numeric:tabular-nums;}
+body .v47-impact-metrics dt{font-size:.86rem;color:#42546a;white-space:nowrap;}
+.v47-info{color:#52759b;cursor:help;font-size:.8em;}
+@media(max-width:660px){body .v47-impact{grid-template-columns:minmax(0,1fr);gap:17px;margin-top:18px;margin-bottom:22px;}body .v47-impact-metrics{border-left:0;border-top:1px solid #c4d0dd;padding:17px 0 0;}body .v47-impact-metrics dt{font-size:.8rem;}}
+body .v47-cite-dialog{width:min(600px,calc(100% - 32px));max-height:90vh;overflow:auto;border:1px solid #ccd8e6;border-radius:12px;padding:24px;background:#fff;color:#192b42;box-shadow:0 18px 55px #0a244a30;}
+body .v47-cite-dialog::backdrop{background:#0d234c70;}
+body .v47-cite-top{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+body .v47-cite-top h2{font-size:1.4rem;color:#17477e;margin:0;}
+body .v47-cite-top button{font:inherit;font-size:1.6rem;border:0;background:transparent;cursor:pointer;color:#17477e;}
+body .v47-cite-title{font-size:.9rem;color:#52647a;margin:10px 0 18px;}
+body .v47-cite-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0;}
+body .v47-cite-dialog label{font-size:.85rem;font-weight:600;min-width:0;}
+body .v47-cite-dialog select,body .v47-cite-dialog textarea{display:block;width:100%;box-sizing:border-box;background:#f7f9fc;color:#192b42;border:1px solid #ccd8e6;border-radius:6px;padding:10px;font:inherit;font-size:.9rem;margin:5px 0;}
+body .v47-cite-dialog textarea{resize:vertical;min-height:150px;line-height:1.5;}
+body .v47-cite-note,body .v47-cite-dialog [data-status]{font-size:.8rem;color:#52647a;}
+body .v47-cite-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+body .v47-cite-buttons button{background:#17477e;border:1px solid #17477e;color:#fff;padding:9px 18px;border-radius:6px;cursor:pointer;font:inherit;font-weight:600;}
+body .v47-cite-buttons button:hover{background:#00377b;}
+body .v47-cite-buttons button:focus-visible,body .v47-cite-dialog select:focus-visible{outline:2px solid #0b70a6;outline-offset:2px;}
+@media(max-width:480px){body .v47-cite-controls{grid-template-columns:1fr;}body .v47-cite-dialog{padding:16px;}}

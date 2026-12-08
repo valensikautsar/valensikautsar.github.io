@@ -35,7 +35,7 @@ layout: default
 <article class="pub-item" data-year="{{ item.year | escape }}" data-type="{{ item.category | escape }}" data-title="{{ item.title | escape }}" data-authors="{{ item.authors | escape }}" data-venue="{{ item.venue | escape }}" data-volume="{{ item.volume | escape }}" data-issue="{{ item.issue | escape }}" data-pages="{{ item.pages | escape }}" data-doi="{{ item.doi | escape }}" data-url="{{ item.external_url | escape }}" data-keywords="{{ item.keywords | escape }}">
 <h3 class="pub-title"><a href="{% include collection-url.html item=item %}">{{ item.title | escape }}</a></h3>
 {% include publication-meta.html pub=item %}
-<div class="pub-actions">{% include publication-links.html pub=item %}<a href="{% include collection-url.html item=item %}">Details ↗</a><button type="button" data-copy-citation>Cite</button><button type="button" data-bibtex>BibTeX ↓</button></div>
+<div class="pub-actions">{% include publication-links.html pub=item %}<a href="{% include collection-url.html item=item %}">Details ↗</a><button type="button" data-v47-cite="citation">Cite</button><button type="button" data-v47-cite="bib">BibTeX ↓</button></div>
 <details class="pub-expand"><summary>{% if page.lang == 'en' %}Abstract{% else %}Abstrak{% endif %}</summary><div class="prose">{% include v4-publication-summary.html pub=item no_heading=true %}</div></details>
 </article>
 {% endfor %}
@@ -68,11 +68,5 @@ sort.addEventListener('change',update);
 document.getElementById('pub-expand-all').addEventListener('click',()=>groups.forEach(g=>{if(!g.hidden)g.open=true;}));
 document.getElementById('pub-collapse-all').addEventListener('click',()=>groups.forEach(g=>{if(!g.hidden)g.open=false;}));
 update();
-function doi(d){return (d.doi||(/^https:\/\/doi\.org\//i.test(d.url||'')?d.url:'')).trim().replace(/^(?:https?:\/\/doi\.org\/|doi:\s*)/i,'');}
-function citation(d){const journal=[d.venue,d.volume+(d.issue?'('+d.issue+')':''),d.pages].filter(Boolean).join(', ');const url=doi(d)?'https://doi.org/'+doi(d):d.url;return [d.authors.replace(/;\s*/g,', '),d.year?'('+d.year+').':'',d.title+(d.title.endsWith('.')?'':'.'),journal?journal+'.':'',url].filter(Boolean).join(' ');}
-async function copy(text){try{await navigator.clipboard.writeText(text);status.textContent='Citation copied.';}catch(e){window.prompt('Copy citation:',text);status.textContent='Citation ready to copy.';}}
-function tex(v){const map={'\\':'\\textbackslash{}','{':'\\{','}':'\\}','&':'\\&','%':'\\%','$':'\\$','#':'\\#','_':'\\_','~':'\\textasciitilde{}','^':'\\textasciicircum{}'};return String(v||'').replace(/[\\{}&%$#_~^]/g,c=>map[c]).replace(/\s+/g,' ').trim();}
-function bib(d){const key=('kautsar'+(d.year||'nd')+d.title.split(/\s+/).slice(0,3).join('')).replace(/[^a-zA-Z0-9]/g,'');const cat=d.type.toLowerCase();const kind=cat.includes('journal')?'article':cat.includes('conference')||cat.includes('proceeding')?'inproceedings':cat.includes('chapter')?'incollection':cat==='book'?'book':'misc';const venueKey=kind==='article'?'journal':kind==='inproceedings'||kind==='incollection'?'booktitle':kind==='book'?'publisher':'howpublished';const fields={title:d.title,author:d.authors.split(';').map(v=>v.trim()).filter(Boolean).join(' and '),year:d.year,[venueKey]:d.venue,volume:d.volume,number:d.issue,pages:d.pages,doi:doi(d),url:d.url};return '@'+kind+'{'+key+',\n'+Object.entries(fields).filter(([,v])=>v).map(([k,v])=>'  '+k+' = {'+tex(v)+'}').join(',\n')+'\n}\n';}
-root.addEventListener('click',e=>{const button=e.target.closest('button');if(!button)return;const item=button.closest('.pub-item');if(!item)return;const d=item.dataset;if(button.hasAttribute('data-copy-citation'))copy(citation(d));if(button.hasAttribute('data-bibtex')){const a=document.createElement('a');const url=URL.createObjectURL(new Blob([bib(d)],{type:'text/plain;charset=utf-8'}));a.href=url;a.download=(d.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,80)||'publication')+'.bib';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='BibTeX download requested.';}});
 })();
 </script>

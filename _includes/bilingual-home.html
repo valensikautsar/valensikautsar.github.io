@@ -1,31 +1,7 @@
 {% assign h = site.data.home %}
 <main id="main" class="home-main"><section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><div class="eyebrow">{{ h.eyebrow | downcase | capitalize | escape }}</div><h1>{{ h.name | escape }}</h1><span class="rule"></span><p class="hero-tagline">{{ h.tagline | escape }}</p><p class="hero-intro">{% if page.lang != 'en' and h.intro_id and h.intro_id != empty %}{{ h.intro_id | escape }}{% else %}{{ h.intro | default: h.intro_id | escape }}{% endif %}</p><p class="affiliation">{{ h.affiliation | escape }}</p><div class="actions"><a class="btn" href="{% if page.lang == 'en' %}{{ '/en/research.html' | relative_url }}{% else %}{{ '/research.html' | relative_url }}{% endif %}">Explore research →</a><a class="btn secondary" href="{% if page.lang == 'en' %}{{ '/en/publications.html' | relative_url }}{% else %}{{ '/publications.html' | relative_url }}{% endif %}">Publications</a></div></div><div class="portrait-area"><div class="portrait-frame"><img src="{{ h.photo | relative_url }}" alt="{{ h.name | escape }}" width="350" height="350"></div><span class="portrait-caption">SOIL · PLANTS · DATA</span></div></div></section>
 
-<section class="wrap" aria-label="Academic impact">
-<div style="display:flex; flex-wrap:wrap; gap:12px; margin:24px 0;">
-  <div style="flex:1; min-width:100px; border-left:2px solid #832F32; padding:4px 16px;">
-    <div style="display:flex; align-items:center; gap:7px;">
-      <span style="font-size:32px; font-weight:700; line-height:1.2;">535</span>
-      <span tabindex="0" title="The total number of citations received by indexed scholarly publications." style="color:#832F32; font-size:17px; cursor:help;">&#9432;</span>
-    </div>
-    <div style="font-size:14px; margin-top:5px;">Citations</div>
-  </div>
-  <div style="flex:1; min-width:100px; border-left:2px solid #832F32; padding:4px 16px;">
-    <div style="display:flex; align-items:center; gap:7px;">
-      <span style="font-size:32px; font-weight:700; line-height:1.2;">13</span>
-      <span tabindex="0" title="An h-index of 13 means that at least 13 publications have each received 13 or more citations." style="color:#832F32; font-size:17px; cursor:help;">&#9432;</span>
-    </div>
-    <div style="font-size:14px; margin-top:5px;">h-index</div>
-  </div>
-  <div style="flex:1; min-width:100px; border-left:2px solid #832F32; padding:4px 16px;">
-    <div style="display:flex; align-items:center; gap:7px;">
-      <span style="font-size:32px; font-weight:700; line-height:1.2;">15</span>
-      <span tabindex="0" title="The number of publications that have received at least 10 citations." style="color:#832F32; font-size:17px; cursor:help;">&#9432;</span>
-    </div>
-    <div style="font-size:14px; margin-top:5px;">i10-index</div>
-  </div>
-</div>
-</section>
+{% include academic-impact.html %}
 <section class="wrap home-section"><div class="section-heading"><div><span class="eyebrow">FIELDS OF INTEREST</span><h2>Research interests</h2></div><a class="text-link" href="{% if page.lang == 'en' %}{{ '/en/research.html' | relative_url }}{% else %}{{ '/research.html' | relative_url }}{% endif %}">Explore research →</a></div><div class="focus-grid">{% for area in h.focus %}<article class="focus-card"><span class="focus-num">0{{ forloop.index }}</span><h3>{{ area.title | escape }}</h3><p>{% if page.lang != 'en' and area.description_id and area.description_id != empty %}{{ area.description_id | escape }}{% else %}{{ area.description | default: area.description_id | escape }}{% endif %}</p></article>{% endfor %}</div></section>
 <section class="wrap home-section v4-home-tools"><div class="section-heading"><h2>Scientific Tools &amp; Data</h2><a href="{% if page.lang == 'en' %}{{ '/en/tools.html' | relative_url }}{% else %}{{ '/tools.html' | relative_url }}{% endif %}">Explore all tools →</a></div><p>{% if page.lang == 'en' %}Interactive scientific tools for analysis and agronomic decisions.{% else %}Perangkat ilmiah interaktif untuk membantu analisis dan keputusan agronomi.{% endif %}</p><div class="v4-tool-features">{% assign featured_titles = 'Soil Texture Calculator|FertiMix Expert|PalmNutri Expert' | split: '|' %}{% for name in featured_titles %}{% assign item = site.tools | where: 'title', name | first %}{% if item %}<a href="{% include collection-url.html item=item %}"><span class="v4-feature-icon" aria-hidden="true">{% case name %}{% when 'Soil Texture Calculator' %}△{% when 'FertiMix Expert' %}⚗{% else %}♧{% endcase %}</span><small>{{ item.category | escape }}</small><h3>{% include localized-value.html original=item.title indonesian=item.title_id %}</h3><p>{% include localized-value.html original=item.description indonesian=item.description_id %}</p><span aria-hidden="true">↗</span></a>{% endif %}{% endfor %}</div></section><section class="wrap home-section"><div class="section-heading"><h2>Recent publications</h2><a class="text-link" href="{% if page.lang == 'en' %}{{ '/en/publications.html' | relative_url }}{% else %}{{ '/publications.html' | relative_url }}{% endif %}">View all →</a></div>
 {% assign recent_pubs = site.publications | sort_natural: 'year' | reverse %}

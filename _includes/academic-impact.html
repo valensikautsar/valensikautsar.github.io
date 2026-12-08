@@ -1,0 +1,14 @@
+{% assign impact = site.data.academic_impact %}
+{% assign scholar = site.data.site_info.academic_links | where: 'label', 'Google Scholar' | first %}
+<section class="wrap v47-impact" aria-labelledby="impact-heading">
+  <div class="v47-impact-intro">
+    <h2 id="impact-heading">Academic Impact</h2>
+    <p>{% if page.lang == 'en' %}Research citations and scholarly contributions.{% else %}Sitasi penelitian dan kontribusi ilmiah.{% endif %}</p>
+    {% if scholar.url %}<a href="{{ scholar.url | escape }}" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>{% endif %}
+  </div>
+  <dl class="v47-impact-metrics">
+    <div><dt>{% if page.lang == 'en' %}Citations{% else %}Sitasi{% endif %} <span tabindex="0" class="v47-info" title="{% if page.lang == 'en' %}Total citations received by indexed publications.{% else %}Total sitasi yang diterima publikasi terindeks.{% endif %}">ⓘ</span></dt><dd>{{ impact.citations | escape }}</dd></div>
+    <div><dt>h-index <span tabindex="0" class="v47-info" title="{% if page.lang == 'en' %}The largest h for which h publications each have at least h citations.{% else %}Nilai h terbesar dengan h publikasi masing-masing disitasi minimal h kali.{% endif %}">ⓘ</span></dt><dd>{{ impact.h_index | escape }}</dd></div>
+    <div><dt>i10-index <span tabindex="0" class="v47-info" title="{% if page.lang == 'en' %}Number of publications cited at least ten times.{% else %}Jumlah publikasi yang disitasi minimal sepuluh kali.{% endif %}">ⓘ</span></dt><dd>{{ impact.i10_index | escape }}</dd></div>
+  </dl>
+</section>
