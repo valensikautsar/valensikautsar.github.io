@@ -26,10 +26,13 @@ application_info:
     value: Expert system
     value_id: Sistem pakar
 body_id: >-
-  <p>Bandingkan interaksi kimia, fisik, biologis, dan agronomis pada pencampuran
-  langsung, penyimpanan, pencampuran dalam air, serta aplikasi terpisah di
-  lapangan. Aplikasi bilingual ini merupakan panduan awal, bukan rekomendasi
-  dosis atau pengganti uji kompatibilitas produk.</p>
+  FertiMix Expert adalah aplikasi yang membantu pengguna mengetahui apakah dua
+  atau tiga jenis pupuk dapat dicampur. Aplikasi ini mencakup pupuk anorganik,
+  pupuk organik, pupuk hayati, dan pembenah tanah. Setiap hasil analisis
+  dilengkapi dengan penjelasan ilmiah yang mudah dipahami, potensi manfaat dan
+  risiko pencampuran, serta saran cara aplikasi yang tepat. Aplikasi ini dapat
+  digunakan sebagai panduan awal untuk mendukung pemupukan yang lebih efektif
+  dan efisien.
 sections: []
 ---
-Compare chemical, physical, biological and agronomic interactions, including immediate blending, storage, mixing in water and separate field application. The bilingual tool provides preliminary guidance, not a dosage recommendation or a substitute for product-specific compatibility testing.
+FertiMix Expert is an application designed to help users determine whether two or three types of fertilizers can be mixed. It covers inorganic fertilizers, organic fertilizers, biofertilizers, and soil amendments. Each analysis provides easy-to-understand scientific explanations, potential benefits and risks of mixing, and practical recommendations for appropriate application. The application serves as a preliminary guide to support more effective and efficient fertilizer management.
