@@ -11,6 +11,7 @@ description_id: >-
   dan audit pemupukan 4T.
 category: Expert System
 cover: /assets/images/tools/palmnutri-expert.webp
+cover_y: 0
 external_url: https://valensikautsar.github.io/palmnutri/
 application_info:
   - label: Platform
