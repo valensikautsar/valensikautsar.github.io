@@ -11,6 +11,7 @@ description_id: >-
   pengelolaan sampel, dan ekspor Excel.
 category: Calculator
 cover: /assets/images/tools/soil-texture-calculator.webp
+cover_y: 0
 external_url: https://valensikautsar.github.io/soiltexture/
 application_info:
   - label: Platform
