@@ -1,0 +1,492 @@
+10.3390/resources15010012:
+  source: https://doi.org/10.3390/resources15010012
+  summary: Ten regression approaches were compared for estimating standing oil palm carbon from Landsat-8, Landsat-9
+    and Sentinel-2 vegetation indices at tree and hectare scales. Correlated indices were screened before model
+    evaluation.
+  summary_id: Sepuluh metode regresi dibandingkan untuk mengestimasi stok karbon tegakan sawit dengan indeks Landsat-8,
+    Landsat-9, dan Sentinel-2 pada skala pohon dan hektare. Indeks yang berkorelasi disaring sebelum evaluasi model.
+  findings:
+  - title: Model performance
+    en: Tree-based ensemble methods achieved R² of 0.86–0.88, with RMSE around 59–64 kg C/tree or 8–9 Mg C/ha. This
+      supports their use over the linear alternatives evaluated in this study.
+    id: Model ensemble berbasis pohon mencapai R² 0,86–0,88 dengan RMSE sekitar 59–64 kg C/pohon atau 8–9 Mg C/ha.
+      Hasil ini menunjukkan keunggulan atas model linear yang diuji.
+  - title: Spectral predictors
+    en: The paper identifies NDMI as an important predictor; vegetation indices were screened to reduce redundancy.
+      Sensor-specific rankings should be checked against the original feature-importance table.
+    id: Artikel mengidentifikasi NDMI sebagai prediktor penting; penyaringan indeks mengurangi redundansi. Peringkat
+      setiap sensor perlu dicocokkan dengan tabel kepentingan fitur asli.
+  - title: Practical scope
+    en: The results provide a basis for spatial carbon-stock monitoring within the studied concession; transfer
+      to other plantations requires independent validation.
+    id: Hasil mendukung pemantauan spasial stok karbon di konsesi penelitian; penerapan pada kebun lain memerlukan
+      validasi independen.
+10.1016/j.jia.2025.07.007:
+  source: https://doi.org/10.1016/j.jia.2025.07.007
+  summary: Seven reconstructed rice fields in Tochigi, Japan, were sampled on the former high and low sides to examine
+    soil carbon, nitrogen and crop yield after terrace consolidation. Soil was sampled at 0–15 and 15–30 cm.
+  summary_id: Tujuh sawah hasil rekonstruksi di Tochigi, Jepang, diamati pada sisi bekas lahan tinggi dan rendah
+    untuk menilai karbon, nitrogen, dan hasil padi setelah penggabungan teras. Tanah diambil pada kedalaman 0–15
+    dan 15–30 cm.
+  findings:
+  - title: Yield differences
+    en: Reconstruction significantly altered yield and yield components between opposite sides of the fields. A
+      level surface does not necessarily imply uniform soil fertility.
+    id: Rekonstruksi mengubah hasil dan komponen hasil secara nyata antarsisi sawah. Permukaan yang rata tidak otomatis
+      menunjukkan kesuburan seragam.
+  - title: Subsoil changes
+    en: The 15–30 cm layer exhibited notable changes in SOC, total N and decomposition dynamics.
+    id: Lapisan 15–30 cm menunjukkan perubahan penting pada karbon organik, N total, dan dinamika dekomposisi.
+  - title: Management implication
+    en: Fertility assessment to 30 cm is particularly useful for diagnosing productivity after land reconstruction.
+    id: Evaluasi kesuburan hingga 30 cm penting untuk memahami produktivitas setelah rekonstruksi lahan.
+10.12911/22998993/216148:
+  source: https://doi.org/10.12911/22998993/216148
+  summary: Field monitoring followed a continuously loaded tropical palm oil mill effluent pond sequence, examining
+    methane flux alongside COD, TSS and ammonia nitrogen.
+  summary_id: Pemantauan lapangan mengikuti rangkaian kolam limbah cair pabrik kelapa sawit dengan beban kontinu,
+    mengukur fluks metana bersama COD, TSS, dan nitrogen amonia.
+  findings:
+  - title: Methane gradient
+    en: Methane flux declined from 4,931.3 to 2,758.5 mg m⁻² h⁻¹ between the early anaerobic and final polishing
+      ponds, consistent with changing pond conditions.
+    id: Fluks metana turun dari 4.931,3 menjadi 2.758,5 mg m⁻² jam⁻¹ antara kolam anaerob awal dan kolam akhir,
+      sejalan dengan perubahan kondisi kolam.
+  - title: Monitoring
+    en: The study relates methane emissions to treatment-stage water quality rather than treating all ponds as a
+      single emission source.
+    id: Penelitian menghubungkan emisi metana dengan kualitas air pada setiap tahap pengolahan, bukan memperlakukan
+      seluruh kolam sebagai satu sumber.
+  - title: Interpretation
+    en: The downstream flux remained substantial. Pollutant removal and greenhouse-gas mitigation therefore warrant
+      separate assessment.
+    id: Fluks pada kolam akhir masih cukup besar. Pengurangan pencemar dan mitigasi gas rumah kaca perlu dinilai
+      secara terpisah.
+10.22146/ipas.93484:
+  source: https://doi.org/10.22146/ipas.93484
+  summary: A three-month main-nursery experiment compared urea alone with mixtures containing 20% or 40% activated
+    or untreated zeolite. The objective was to evaluate nutrient-retention amendments for oil palm seedlings.
+  summary_id: Percobaan pembibitan utama selama tiga bulan membandingkan urea tunggal dengan campuran zeolit aktif
+    dan tidak aktif pada proporsi 20% atau 40%, untuk mengevaluasi bahan penahan hara pada bibit sawit.
+  findings:
+  - title: Seedling growth
+    en: Growth with zeolite treatments was similar to the urea-only treatment across the tested proportions and
+      activation conditions.
+    id: Pertumbuhan pada perlakuan zeolit serupa dengan urea tunggal pada proporsi dan kondisi aktivasi yang diuji.
+  - title: Nitrogen use efficiency
+    en: The authors report a significant increase in NUE with zeolite, alongside similar seedling growth, suggesting
+      potential to reduce urea input under the experimental conditions.
+    id: Penulis melaporkan peningkatan NUE yang nyata dengan zeolit, disertai pertumbuhan bibit serupa, sehingga
+      berpotensi mengurangi input urea pada kondisi percobaan.
+  - title: Interpretation
+    en: The trial addresses fertilizer efficiency rather than demonstrating a universal growth advantage. The result
+      is specific to the tested nursery conditions.
+    id: Percobaan menilai efisiensi pupuk, bukan membuktikan keunggulan pertumbuhan universal. Hasil terbatas pada
+      kondisi pembibitan yang diuji.
+10.3390/agronomy11101904:
+  source: https://doi.org/10.3390/agronomy11101904
+  summary: Rotary weeding was performed zero to eight times in organic rice in Tsuruoka, Japan. Researchers sampled
+    rice and weeds during growth to compare biomass, tillering and nitrogen uptake.
+  summary_id: Penyiangan mekanis dilakukan nol hingga delapan kali pada padi organik di Tsuruoka, Jepang. Padi dan
+    gulma diamati selama pertumbuhan untuk membandingkan biomassa, anakan, dan serapan nitrogen.
+  findings:
+  - title: Weed suppression
+    en: Eight weedings reduced weed biomass by 79% relative to the unweeded treatment at 110 days after transplanting.
+    id: Delapan kali penyiangan menurunkan biomassa gulma sebesar 79% dibandingkan tanpa penyiangan pada 110 hari
+      setelah tanam.
+  - title: Rice growth
+    en: At the same observation, rice biomass was 277% greater and tiller number was nearly threefold with eight
+      weedings.
+    id: Pada pengamatan yang sama, biomassa padi meningkat 277% dan jumlah anakan hampir tiga kali lipat dengan
+      delapan penyiangan.
+  - title: Nitrogen uptake
+    en: Rice nitrogen uptake at six and eight weedings was approximately two and four times that without weeding,
+      respectively. This demonstrates the importance of managing competition for N.
+    id: Serapan N padi pada enam dan delapan penyiangan sekitar dua dan empat kali perlakuan tanpa penyiangan. Ini
+      menunjukkan pentingnya pengelolaan kompetisi N.
+10.1080/00380768.2025.2482941:
+  source: https://doi.org/10.1080/00380768.2025.2482941
+  summary: The study examined repeated mechanical weeding in organic rice in northeastern Japan, following crop
+    and weed biomass, density and nitrogen uptake across five sampling occasions.
+  summary_id: Penelitian mengamati penyiangan mekanis berulang pada padi organik di timur laut Jepang dengan lima
+    kali pengamatan biomassa, kerapatan, dan serapan N padi serta gulma.
+  findings:
+  - title: Competition for N
+    en: Mechanical weeding supported rice growth by limiting competition from weeds for nitrogen.
+    id: Penyiangan mekanis mendukung pertumbuhan padi dengan membatasi persaingan gulma terhadap nitrogen.
+  - title: Frequency trade-off
+    en: Six weedings produced less biomass than eight, but biomass and nitrogen uptake did not differ markedly.
+      Additional operations should therefore be weighed against labour requirements.
+    id: Enam penyiangan menghasilkan biomassa lebih rendah daripada delapan, tetapi biomassa dan serapan N tidak
+      berbeda mencolok. Tambahan penyiangan perlu dipertimbangkan bersama kebutuhan tenaga kerja.
+10.1080/00380768.2021.2024424:
+  source: https://doi.org/10.1080/00380768.2021.2024424
+  summary: Incubations of paddy soil assessed carbon decomposition and nitrogen mineralization after adding foxtail
+    and milk vetch residues, including differences in residue maturity and farming history.
+  summary_id: Inkubasi tanah sawah mengevaluasi dekomposisi karbon dan mineralisasi N setelah penambahan residu
+    foxtail dan milk vetch, termasuk perbedaan umur residu dan riwayat budidaya.
+  findings:
+  - title: Residue quality
+    en: Milk vetch had a much lower C:N ratio than foxtail; mineralization reported for milk vetch was 68.7–75.1%,
+      versus 24.6–38.6% for foxtail.
+    id: Milk vetch memiliki rasio C:N jauh lebih rendah daripada foxtail; mineralisasi yang dilaporkan 68,7–75,1%,
+      dibandingkan 24,6–38,6% pada foxtail.
+  - title: Agronomic implication
+    en: Residue species and maturity matter when planning nitrogen supply from incorporated vegetation; results
+      should not be converted directly into a field fertilizer rate.
+    id: Jenis dan umur residu perlu diperhatikan ketika merencanakan pasokan N dari vegetasi yang dibenamkan; hasil
+      tidak langsung menjadi rekomendasi dosis lapangan.
+10.1080/00380768.2020.1725914:
+  source: https://doi.org/10.1080/00380768.2020.1725914
+  summary: The study evaluated incorporated winter vegetation in flooded rice soil as a means of reducing summer
+    weed emergence and modifying soil inorganic nitrogen.
+  summary_id: Penelitian mengevaluasi pembenaman vegetasi musim dingin pada tanah sawah tergenang untuk menekan
+    kemunculan gulma musim panas dan memodifikasi N anorganik tanah.
+  findings:
+  - title: Germination
+    en: At 1% incorporation, foxtail and milk vetch reduced summer weed germination by 56% and 50%, respectively,
+      relative to the control.
+    id: Pada pembenaman 1%, foxtail dan milk vetch menekan perkecambahan gulma musim panas masing-masing 56% dan
+      50% dibandingkan kontrol.
+  - title: Management
+    en: The authors identify 1.5% incorporation as a promising treatment in the tested conditions. Field application
+      must account for residue quantity, decomposition and crop response.
+    id: Penulis mengidentifikasi pembenaman 1,5% sebagai perlakuan potensial pada kondisi percobaan. Aplikasi lapangan
+      perlu mempertimbangkan jumlah residu, dekomposisi, dan respons tanaman.
+10.31545/intagr/195907:
+  source: https://doi.org/10.31545/intagr/195907
+  summary: The study examined changes in the physicochemical properties of paddy soils and their compact plough-pan
+    layer under organic farming practices.
+  summary_id: Penelitian mengkaji perubahan sifat fisikokimia tanah sawah dan lapisan tapak bajak akibat praktik
+    pertanian organik.
+  findings:
+  - title: Physical properties
+    en: After a decade of organic management, the study reported greater porosity and topsoil thickness alongside
+      reductions in plough-pan thickness and mechanical resistance.
+    id: Setelah sepuluh tahun pengelolaan organik, penelitian melaporkan peningkatan porositas dan ketebalan tanah
+      atas serta penurunan ketebalan tapak bajak dan tahanan mekanis.
+  - title: Chemical properties
+    en: The authors reported changes in humic substances, cation exchange capacity and metal–humic associations.
+      These changes indicate that assessment should include chemical as well as physical properties.
+    id: Penulis melaporkan perubahan senyawa humat, kapasitas tukar kation, dan asosiasi logam–humat. Evaluasi perlu
+      mencakup sifat kimia dan fisik.
+10.1088/1755-1315/260/1/012040:
+  source: https://doi.org/10.1088/1755-1315/260/1/012040
+  summary: An oil palm water balance tool was used to simulate root water uptake and water footprint in an Ultisol
+    plantation in Central Kalimantan, including distribution among root-zone layers.
+  summary_id: Alat neraca air sawit digunakan untuk menyimulasikan serapan air akar dan jejak air pada perkebunan
+    Ultisol di Kalimantan Tengah, termasuk distribusi antar lapisan zona akar.
+  findings:
+  - title: Modelled uptake
+    en: For the simulated 11-year-old palms, mean root water uptake was 3.46 mm/day, with 63% allocated to the second
+      root-zone layer.
+    id: Pada sawit berumur 11 tahun yang disimulasikan, rerata serapan air akar 3,46 mm/hari, dengan 63% pada lapisan
+      zona akar kedua.
+  - title: Interpretation
+    en: The values are simulation outputs for a particular climate and soil scenario, not general constants for
+      all plantations.
+    id: Nilai tersebut merupakan keluaran simulasi skenario iklim dan tanah tertentu, bukan konstanta bagi semua
+      kebun.
+10.35891/agx.v15i2.4527:
+  source: https://doi.org/10.35891/agx.v15i2.4527
+  summary: The nursery study compared organic amendments including guano and vermicompost to examine early oil palm
+    seedling growth.
+  summary_id: Penelitian pembibitan awal membandingkan pembenah organik, termasuk guano dan kascing, terhadap pertumbuhan
+    bibit sawit.
+  findings:
+  - title: Guano response
+    en: The reported conclusion identifies 10% guano as a treatment that improved seedling growth and performed
+      better than vermicompost in the experiment.
+    id: Kesimpulan penelitian menunjukkan guano 10% memperbaiki pertumbuhan bibit dan lebih baik daripada kascing
+      dalam percobaan tersebut.
+  - title: Scope
+    en: The treatment proportion is a result of this nursery experiment, not a universal recommendation for commercial
+      growing media.
+    id: Proporsi perlakuan merupakan hasil percobaan pembibitan ini, bukan rekomendasi universal media tanam komersial.
+10.30598/agrologia.v13i2.12916:
+  source: https://doi.org/10.30598/agrologia.v13i2.12916
+  summary: Rabbit-urine liquid organic fertilizer concentrations were compared in Inceptisol and Ultisol growing
+    media in oil palm main nursery.
+  summary_id: Konsentrasi pupuk organik cair urin kelinci dibandingkan pada media Inceptisol dan Ultisol di pembibitan
+    utama sawit.
+  findings:
+  - title: Interaction
+    en: The experiment did not identify a statistically significant interaction between urine fertilizer concentration
+      and soil type for seedling growth.
+    id: Percobaan tidak menemukan interaksi nyata antara konsentrasi pupuk urin dan jenis tanah terhadap pertumbuhan
+      bibit.
+  - title: Interpretation
+    en: Lack of a detected interaction does not establish equivalence of soil types or fertilizer rates. Main effects
+      and uncertainty should be examined separately.
+    id: Interaksi yang tidak nyata bukan bukti kesetaraan jenis tanah atau dosis pupuk. Pengaruh utama dan ketidakpastian
+      perlu diperiksa terpisah.
+10.18196/pt.v10i1.12707:
+  source: https://doi.org/10.18196/pt.v10i1.12707
+  summary: The research evaluated weeding as a management intervention affecting nitrogen availability in organic
+    rice soil.
+  summary_id: Penelitian mengevaluasi penyiangan sebagai tindakan pengelolaan yang memengaruhi ketersediaan nitrogen
+    tanah pada padi organik.
+  findings:
+  - title: Nitrogen availability
+    en: The study reports that appropriately managed weeding can improve available nitrogen as well as suppress
+      weeds in organic rice fields.
+    id: Penelitian melaporkan bahwa penyiangan yang dikelola dengan tepat dapat memperbaiki ketersediaan N sekaligus
+      menekan gulma pada sawah organik.
+  - title: Interpretation
+    en: The study highlights nutrient cycling as an additional consideration when planning weed management, not
+      solely the removal of competing vegetation.
+    id: Penelitian menyoroti siklus hara sebagai pertimbangan tambahan dalam pengelolaan gulma, bukan sekadar penghilangan
+      tanaman pesaing.
+10.12912/27197050/241532:
+  source: https://doi.org/10.12912/27197050/241532
+  summary: The study evaluated black and white backgrounds for miniature multispectral rice-leaf measurements and
+    separately assessed SPAD prediction using a narrower optical setup.
+  summary_id: Penelitian membandingkan latar hitam dan putih pada pengukuran daun padi dengan sensor multispektral
+    miniatur, serta mengevaluasi prediksi SPAD pada konfigurasi optik sempit secara terpisah.
+  findings:
+  - title: Optical geometry
+    en: The wide measurement configuration exposed an estimated 68–85% of its footprint to background. The narrow
+      configuration produced an approximately 7.5 mm nominal footprint.
+    id: Konfigurasi lebar memiliki estimasi paparan latar 68–85% dari footprint. Konfigurasi sempit menghasilkan
+      footprint nominal sekitar 7,5 mm.
+  - title: Background effects
+    en: Black background consistently improved chlorophyll predictions, while paired comparisons found no clear
+      background-dependent difference for SPAD or leaf nitrogen.
+    id: Latar hitam secara konsisten memperbaiki prediksi klorofil, sedangkan perbandingan berpasangan tidak menemukan
+      perbedaan yang jelas untuk SPAD atau N daun.
+  - title: SPAD accuracy
+    en: The narrow-geometry independent dataset gave R² 0.665, RMSE 2.720 and CCC 0.810. Because the dataset was
+      independent, these figures do not isolate a causal geometry effect.
+    id: Dataset independen geometri sempit menghasilkan R² 0,665, RMSE 2,720, dan CCC 0,810. Karena dataset independen,
+      angka ini tidak mengisolasi efek kausal geometri.
+10.18196/pt.v12i2.20553:
+  source: https://doi.org/10.18196/pt.v12i2.20553
+  summary: Smartphone photographs of 86 rice leaves were calibrated using a color reference and converted to CIELAB
+    for comparison with SPAD, nitrogen and chlorophyll measurements.
+  summary_id: Foto smartphone dari 86 daun padi dikalibrasi dengan referensi warna dan dikonversi ke CIELAB untuk
+    dibandingkan dengan SPAD, nitrogen, serta klorofil.
+  findings:
+  - title: Calibration
+    en: Color calibration strengthened associations between color coordinates and the measured physiological parameters,
+      highlighting the importance of controlling variable illumination.
+    id: Kalibrasi warna memperkuat hubungan koordinat warna dengan parameter fisiologis, menegaskan pentingnya pengendalian
+      variasi pencahayaan.
+  - title: Reported prediction
+    en: The abstract reports SPAD prediction precision of 87.9–92.3% and chlorophyll accuracy of approximately 65–76%;
+      these are the authors’ reported measures, not relabelled R².
+    id: Abstrak melaporkan presisi prediksi SPAD 87,9–92,3% serta akurasi klorofil sekitar 65–76%; angka ini mengikuti
+      istilah penulis, bukan diubah menjadi R².
+10.12911/22998993/200277:
+  source: https://doi.org/10.12911/22998993/200277
+  summary: A paddy field experiment compared raw and mature manure under flooded and non-flooded management, measuring
+    rice yield and seasonal greenhouse-gas emissions.
+  summary_id: Percobaan sawah membandingkan pupuk kandang mentah dan matang pada kondisi tergenang dan tidak tergenang,
+    dengan pengukuran hasil padi serta emisi gas rumah kaca.
+  findings:
+  - title: Yield and emissions
+    en: Mature manure under flooded conditions produced 5.87 t/ha and lower reported CO₂ and CH₄ emissions, compared
+      with 3.57 t/ha for raw manure under non-flooded conditions.
+    id: Pupuk kandang matang pada kondisi tergenang menghasilkan 5,87 t/ha dan emisi CO₂ serta CH₄ lebih rendah,
+      dibandingkan hasil 3,57 t/ha pada pupuk mentah tidak tergenang.
+  - title: Management implication
+    en: Manure maturity and water management should be assessed jointly; these findings are specific to the treatments
+      tested.
+    id: Kematangan pupuk kandang dan pengelolaan air perlu dinilai bersama; temuan terbatas pada perlakuan yang
+      diuji.
+10.1007/s42773-021-00116-z:
+  source: https://doi.org/10.1007/s42773-021-00116-z
+  summary: An eight-treatment pot trial combined poultry litter biochar with chemical fertilizer and/or Azolla to
+    evaluate rice yield, nitrogen use and soil properties.
+  summary_id: Percobaan pot delapan perlakuan menggabungkan biochar kotoran unggas dengan pupuk kimia dan/atau Azolla
+    untuk menilai hasil padi, penggunaan N, dan sifat tanah.
+  findings:
+  - title: Rice performance
+    en: Compared with treatments without biochar, the combined treatments increased grain N uptake by 23.9%, NUE
+      by 34.3–246.9% and grain yield by 32.4%.
+    id: Dibandingkan perlakuan tanpa biochar, kombinasi meningkatkan serapan N gabah 23,9%, NUE 34,3–246,9%, dan
+      hasil gabah 32,4%.
+  - title: Interaction
+    en: Despite these improvements, statistically significant synergistic interactions were generally absent except
+      for soil pH and EC. A positive combined response does not by itself establish synergy.
+    id: Meskipun terjadi peningkatan, interaksi sinergis nyata umumnya tidak ditemukan kecuali pH dan EC tanah.
+      Respons kombinasi positif bukan otomatis bukti sinergi.
+10.3390/w11010035:
+  source: https://doi.org/10.3390/w11010035
+  summary: Water use and water footprint were assessed in Pundu, Central Kalimantan, with varying palm age and soil
+    type, using soil moisture, rainfall, groundwater and root-water uptake estimates.
+  summary_id: Penggunaan dan jejak air dievaluasi di Pundu, Kalimantan Tengah, pada variasi umur sawit dan jenis
+    tanah berdasarkan lengas, hujan, air tanah, serta estimasi serapan akar.
+  findings:
+  - title: Water use
+    en: Daily water use ranged from 3.07 to 3.73 mm/day and estimated water footprints ranged from 0.56 to 1.14
+      m³/kg across the studied conditions.
+    id: Penggunaan air harian berkisar 3,07–3,73 mm/hari dan jejak air 0,56–1,14 m³/kg pada kondisi yang diteliti.
+  - title: Water sources
+    en: Rain-derived green water in the upper root zone contributed more than groundwater-derived blue water in
+      the lower zone. Root distribution and local hydrology are therefore important to the assessment.
+    id: Air hijau dari hujan pada zona akar atas berkontribusi lebih besar daripada air biru dari air tanah pada
+      lapisan bawah. Distribusi akar dan hidrologi lokal penting dalam evaluasi.
+10.15282/ijets.v5i2.1393:
+  source: https://doi.org/10.15282/ijets.v5i2.1393
+  summary: The research developed an hourly oil palm soil-water balance model using climate, soil properties, crop
+    stage and root information.
+  summary_id: Penelitian mengembangkan model neraca air tanah sawit pada skala waktu per jam dengan input iklim,
+    sifat tanah, tahap pertumbuhan, dan informasi akar.
+  findings:
+  - title: Model structure
+    en: The tool combines Penman–Monteith reference evapotranspiration, van Genuchten soil hydraulic parameters
+      and Richards-equation water flow to estimate water content and drainage/capillary flux across three root zones.
+    id: Alat menggabungkan evapotranspirasi acuan Penman–Monteith, parameter hidraulik van Genuchten, serta aliran
+      air persamaan Richards untuk memperkirakan lengas dan fluks drainase/kapiler pada tiga zona akar.
+  - title: Boundary conditions
+    en: The model was developed for Inceptisol free drainage, Spodosol no-flow bottom and Ultisol groundwater contribution
+      scenarios. These illustrate why boundary conditions must be specified for a particular plantation.
+    id: Model dikembangkan untuk skenario Inceptisol drainase bebas, Spodosol batas bawah tanpa fluks, dan Ultisol
+      dengan kontribusi air tanah. Kondisi batas harus ditetapkan untuk kebun tertentu.
+10.54387/jpp.v4i1.32:
+  source: https://doi.org/10.54387/jpp.v4i1.32
+  summary: Urea coated with activated or untreated zeolite at 20% or 40% was compared with uncoated urea during
+    a three-month oil palm main nursery experiment.
+  summary_id: Urea berlapis zeolit aktif atau tidak aktif pada 20% dan 40% dibandingkan dengan urea tanpa lapisan
+    dalam percobaan pembibitan utama sawit tiga bulan.
+  findings:
+  - title: Physical characteristics
+    en: Zeolite coating reduced hygroscopicity and dissolution in distilled water, indicating altered physical behaviour
+      of the fertilizer.
+    id: Pelapisan zeolit mengurangi higroskopisitas dan kelarutan dalam akuades, menunjukkan perubahan sifat fisik
+      pupuk.
+  - title: Seedling response
+    en: The coated treatments achieved growth comparable to uncoated urea. The authors identify potential for reducing
+      urea input under the tested conditions.
+    id: Perlakuan berlapis menghasilkan pertumbuhan sebanding dengan urea tanpa lapisan. Penulis mengidentifikasi
+      potensi pengurangan input urea pada kondisi percobaan.
+10.24198/jt.vol18n1.3:
+  source: https://doi.org/10.24198/jt.vol18n1.3
+  summary: Smartphone soil images from 26 Yogyakarta samples were compared with Munsell chart and chromameter observations
+    under different illumination and calibration conditions.
+  summary_id: Citra smartphone dari 26 sampel tanah Yogyakarta dibandingkan dengan pengamatan Munsell dan kromameter
+    pada kondisi pencahayaan dan kalibrasi berbeda.
+  findings:
+  - title: Color space
+    en: CIELAB performed better than RGB for resolving small color differences in the study.
+    id: CIELAB lebih baik daripada RGB dalam membedakan perbedaan warna kecil pada penelitian ini.
+  - title: Measurement interpretation
+    en: The authors reported lower color differences for visual Munsell assessment relative to chromameter readings
+      across lighting conditions, and suggested the latter may be sensitive to soil impurities.
+    id: Penulis melaporkan perbedaan warna lebih kecil pada penilaian visual Munsell dibandingkan kromameter pada
+      berbagai pencahayaan, serta menduga kromameter sensitif terhadap pengotor tanah.
+10.55180/agi.v8i1.982:
+  source: https://doi.org/10.55180/agi.v8i1.982
+  summary: A factorial completely randomized design assessed plant growth regulators and Arabica coffee varieties
+    against berry ripening and related harvest measurements.
+  summary_id: Rancangan acak lengkap faktorial mengevaluasi zat pengatur tumbuh dan varietas kopi arabika terhadap
+    pematangan buah serta pengukuran panen terkait.
+  findings:
+  - title: Interaction
+    en: No statistically significant regulator-by-variety interaction was identified for accelerated ripening.
+    id: Tidak ditemukan interaksi nyata antara jenis zat pengatur tumbuh dan varietas dalam percepatan pematangan.
+  - title: Treatment response
+    en: The authors highlighted Yellow Catura treated with Ethrel as showing a favourable ripening response. This
+      observation should not be read as proof of a significant interaction.
+    id: Penulis menyoroti Yellow Catura dengan Ethrel sebagai kombinasi dengan respons pematangan yang baik. Pengamatan
+      ini bukan bukti interaksi nyata.
+10.62951/botani.v2i3.468:
+  source: https://doi.org/10.62951/botani.v2i3.468
+  summary: A factorial randomized block trial in Central Kalimantan compared attractant rates and plantation topography
+    for oil palm pollinator visits and fruit set.
+  summary_id: Percobaan rancangan acak kelompok faktorial di Kalimantan Tengah membandingkan dosis atraktan dan
+    topografi kebun terhadap kunjungan serangga penyerbuk serta fruit set sawit.
+  findings:
+  - title: Pollinator response
+    en: Topography, attractant rate and their interaction significantly influenced beetle visits and fruit set (p
+      < 0.01).
+    id: Topografi, dosis atraktan, dan interaksinya memengaruhi kunjungan kumbang dan fruit set secara nyata (p
+      < 0,01).
+  - title: Observed extremes
+    en: Flat land with a high attractant rate yielded 69.04 beetles/spike and 75.11% fruit set; untreated hilly
+      land gave 34.60 and 61.22%, respectively.
+    id: Lahan datar dengan dosis atraktan tinggi menghasilkan 69,04 kumbang/spike dan fruit set 75,11%; lahan berbukit
+      tanpa atraktan masing-masing 34,60 dan 61,22%.
+  - title: Scope
+    en: The response depends on the tested topographic conditions, and economic benefits require site-specific assessment.
+    id: Respons bergantung pada topografi yang diuji, dan manfaat ekonomi memerlukan evaluasi spesifik lokasi.
+2018-water-footprint-analysis-of-oil-palm-case-study-of-the-pundu-region-central-borneo:
+  source: https://ijop.id/index.php/ijop/article/view/14
+  summary: The Pundu case study estimated the water footprint of oil palm production under specified productivity,
+    fertilizer use and nursery irrigation assumptions.
+  summary_id: Studi kasus Pundu memperkirakan jejak air produksi sawit berdasarkan asumsi produktivitas, penggunaan
+    pupuk, dan irigasi pembibitan tertentu.
+  findings:
+  - title: Footprint components
+    en: The reported total was 1,002.1 m³/t, comprising 876.7 green, 35.9 blue and 89.5 grey m³/t.
+    id: Total yang dilaporkan 1.002,1 m³/t, terdiri atas 876,7 air hijau, 35,9 air biru, dan 89,5 air abu-abu m³/t.
+  - title: Interpretation
+    en: Green water dominates this particular annual estimate; the footprint is conditional on yield, fertilizer
+      and irrigation assumptions.
+    id: Air hijau mendominasi estimasi tahunan tersebut; jejak air bergantung pada asumsi hasil, pupuk, dan irigasi.
+2024-pemanfaatan-limbah-blotong-dari-pabrik-gula-sebagai-pupuk-hayati-untuk-peningkatan-produktivitas-tanaman-padi: &id001
+  source: https://doi.org/10.54387/jpp.v5i1.52
+  summary: A completely randomized experiment with four replicates compared full NPK with two combinations of NPK
+    and filter-cake-derived biofertilizer in rice.
+  summary_id: Percobaan acak lengkap dengan empat ulangan membandingkan NPK penuh dengan dua kombinasi NPK dan pupuk
+    hayati berbahan blotong pada padi.
+  findings:
+  - title: Growth response
+    en: The 50% NPK plus 50% biofertilizer treatment produced plant height and tiller numbers comparable to full
+      NPK at 30 and 72 days after planting.
+    id: Perlakuan 50% NPK dan 50% pupuk hayati menghasilkan tinggi dan jumlah anakan yang sebanding dengan NPK penuh
+      pada 30 dan 72 HST.
+  - title: Biomass and interpretation
+    en: Fresh and dry plant weights were not significantly different from full NPK in this treatment. This indicates
+      potential for reducing mineral fertilizer input; it does not establish statistical equivalence or a guaranteed
+      grain-yield response.
+    id: Bobot segar dan kering tidak berbeda nyata dari NPK penuh pada perlakuan tersebut. Hal ini menunjukkan potensi
+      pengurangan pupuk mineral, bukan bukti kesetaraan statistik atau jaminan hasil gabah.
+10.54387/jpp.v5i1.52: *id001
+2024-pemberdayaan-petani-tembakau-melalui-diskusi-konservasi-tanah-dan-air-di-desa-kwadungan-gunung: &id002
+  source: https://doi.org/10.25134/empowerment.v7i01.9251
+  summary: An extension programme in Kwadungan Gunung, Temanggung, combined field assessment and farmer discussions
+    about soil and water conservation.
+  summary_id: Kegiatan pengabdian di Kwadungan Gunung, Temanggung, memadukan penilaian lapangan dan diskusi petani
+    mengenai konservasi tanah dan air.
+  findings:
+  - title: Local constraints
+    en: Field observations indicated low to moderate erosion at several sites, while farmers reported limited dry-season
+      water availability.
+    id: Pengamatan lapangan menunjukkan erosi ringan hingga sedang di sejumlah lokasi, sedangkan petani melaporkan
+      keterbatasan air pada musim kemarau.
+  - title: Conservation adoption
+    en: Farmers had adopted some conservation measures, though implementation remained limited. Participants responded
+      positively to the extension activities.
+    id: Petani telah menerapkan sebagian tindakan konservasi, tetapi penerapannya masih terbatas. Peserta memberikan
+      tanggapan positif terhadap penyuluhan.
+  - title: Next step
+    en: The authors proposed a demonstration plot to show conservation practices and support farm evaluation; this
+      was a planned activity, not a measured impact.
+    id: Penulis mengusulkan demplot untuk memperagakan konservasi dan mendukung evaluasi usaha tani; hal ini merupakan
+      rencana, bukan dampak yang sudah diukur.
+10.25134/empowerment.v7i01.9251: *id002
+? 2026-pengaruh-kondisi-hidrologi-banjir-terhadap-produktivitas-biomassa-dan-stok-karbon-kelapa-sawit-swadaya-di-lahan-gambut
+: &id003
+  source: https://doi.org/10.54387/jpp.v7i1.127
+  summary: An observational agronomic survey in Riau compared three smallholder oil palm plantation hydrological
+    conditions on peat, including flooded sites, unflooded sites in flood-prone areas and unflooded controls.
+  summary_id: 'Survei agronomi observasional di Riau membandingkan tiga kondisi hidrologi kebun sawit swadaya di
+    gambut: tergenang, tidak tergenang di wilayah banjir, dan kontrol tidak tergenang.'
+  findings:
+  - title: Yield differences
+    en: Reported productivity was 10.77 t/ha/semester in controls, compared with 6.48 in flooded sites and 6.57
+      in unflooded sites within flood-prone areas.
+    id: Produktivitas yang dilaporkan mencapai 10,77 ton/ha/semester pada kontrol, dibandingkan 6,48 pada lokasi
+      tergenang dan 6,57 pada lokasi tidak tergenang di wilayah banjir.
+  - title: Carbon stock
+    en: Reported carbon stocks were 45.66, 44.91 and 33.25 t/ha in controls, flooded sites and unflooded sites in
+      flood-prone areas, respectively.
+    id: Stok karbon yang dilaporkan masing-masing 45,66, 44,91, dan 33,25 ton/ha pada kontrol, lokasi tergenang,
+      serta lokasi tidak tergenang di wilayah banjir.
+  - title: Interpretation
+    en: The proportion of leaning palms did not differ significantly. The observational design supports associations,
+      not a randomized causal estimate of flood effects.
+    id: Persentase pohon doyong tidak berbeda nyata. Desain observasional mendukung interpretasi asosiasi, bukan
+      estimasi kausal banjir dari percobaan acak.
+10.54387/jpp.v7i1.127: *id003

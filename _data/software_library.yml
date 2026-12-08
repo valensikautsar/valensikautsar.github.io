@@ -1,0 +1,22 @@
+items:
+- name: SPSS Statistics
+  platform: Windows
+  version: ''
+  description: Statistical analysis
+  description_id: Analisis statistika
+  license: Commercial — authorized access only
+  url: ''
+- name: QGIS
+  platform: Windows / macOS
+  version: ''
+  description: Geographic information systems
+  description_id: Sistem informasi geografis
+  license: Open source
+  url: ''
+- name: R / RStudio
+  platform: Windows / macOS
+  version: ''
+  description: Statistical computing
+  description_id: Komputasi statistik
+  license: Check product license
+  url: ''

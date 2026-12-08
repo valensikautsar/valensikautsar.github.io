@@ -1,13 +1,13 @@
 ---
 layout: default
 ---
-<main id="main" class="wrap page-main"><article class="article">
+<main id="main" class="wrap page-main"><article class="article v4-wide">
 <a class="back" href="{{ '/publications.html' | relative_url }}" data-en-href="{{ '/en/publications.html' | relative_url }}">← Back to Publications</a>
 <header class="page-heading"><div class="eyebrow">{{ page.category | default: 'PUBLICATION' | escape }}</div><h1>{{ page.title | escape }}</h1><span class="rule"></span></header>
 {% include publication-meta.html pub=page %}
 <p style="display:flex;flex-wrap:wrap;gap:1rem">{% include publication-links.html pub=page %}</p>
 {% if page.description or page.description_id %}<p>{% include localized-value.html original=page.description indonesian=page.description_id %}</p>{% endif %}
-{% assign abstract_available = page.abstract | append: page.abstract_id | append: page.abstract_en | strip %}{% if abstract_available != empty %}<section class="prose"><h2>Abstract</h2><p>{% include localized-value.html original=page.abstract indonesian=page.abstract_id english=page.abstract_en mode="multiline" %}</p></section>{% endif %}
+{% assign v4_doi = page.doi | default: '' | remove_first: 'https://doi.org/' | remove_first: 'http://doi.org/' | strip | downcase %}{% if v4_doi == empty %}{% assign v4_doi = page.path | split: '/' | last | remove: '.md' %}{% endif %}{% assign v4_brief = site.data.publication_briefs[v4_doi] %}{% unless v4_brief %}{% assign v4_slug = page.path | split: '/' | last | remove: '.md' %}{% assign v4_brief = site.data.publication_briefs[v4_slug] %}{% endunless %}<div class="v4-detail-grid"><section class="v4-panel prose">{% include v4-publication-summary.html pub=page %}</section><aside class="v4-panel v4-findings"><h2>Key Findings</h2>{% if v4_brief %}{% for f in v4_brief.findings %}<section><h3>{{ forloop.index | prepend: '0' }} — {{ f.title | escape }}</h3><p>{% include localized-value.html original=f.en indonesian=f.id %}</p></section>{% endfor %}<p class="v4-source">Source: <a href="{{ v4_brief.source | escape }}" target="_blank" rel="noopener noreferrer">Original publication ↗</a></p>{% else %}<p>{% if page.lang == 'en' %}Verified findings are not yet available.{% else %}Temuan yang terverifikasi belum tersedia.{% endif %}</p>{% endif %}</aside></div>
 {% assign notes = content | strip %}{% assign notes_id = page.body_id | default: '' | strip %}{% if notes != empty or notes_id != empty %}<section class="prose"><h2>Additional information</h2>{% include localized-value.html original=content indonesian=page.body_id mode="body" %}</section>{% endif %}
 {% if page.keywords and page.keywords != empty %}<p><strong>Keywords:</strong> {{ page.keywords | escape }}</p>{% endif %}
 {% include sections.html %}

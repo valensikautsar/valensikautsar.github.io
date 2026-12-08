@@ -1,0 +1,26 @@
+intro: My research integrates agricultural science, technology and data analytics to support sustainable agricultural
+  systems.
+intro_id: Penelitian saya mengintegrasikan ilmu pertanian, teknologi, dan analitika data untuk mendukung sistem
+  pertanian berkelanjutan.
+areas:
+- title: Soil Science & Plant Nutrition
+  description: Soil fertility, nutrient cycling and soil–plant interactions.
+  description_id: Kesuburan tanah, siklus hara, dan interaksi tanah–tanaman.
+- title: Sustainable Agriculture
+  description: Resource efficiency and environmental sustainability.
+  description_id: Efisiensi sumber daya dan keberlanjutan lingkungan.
+- title: Precision Agriculture
+  description: Measurement and data-driven crop management.
+  description_id: Pengukuran dan pengelolaan tanaman berbasis data.
+- title: Sensors, IoT & Real-time Monitoring
+  description: Instrument development and environmental monitoring.
+  description_id: Pengembangan instrumen dan pemantauan lingkungan.
+- title: Agricultural Data Analytics & Machine Learning
+  description: Statistical modelling, calibration and prediction.
+  description_id: Pemodelan statistik, kalibrasi, dan prediksi.
+- title: Oil Palm Productivity & Management
+  description: Plantation productivity and agronomic decision support.
+  description_id: Produktivitas perkebunan dan pengambilan keputusan agronomi.
+- title: Water & Carbon Footprints
+  description: Water use, greenhouse gases and carbon accounting.
+  description_id: Penggunaan air, gas rumah kaca, dan perhitungan karbon.
