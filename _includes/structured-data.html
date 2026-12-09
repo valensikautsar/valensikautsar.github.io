@@ -1,0 +1,100 @@
+{% assign si = site.data.site_info %}
+{% assign home_url = '/' | absolute_url %}
+{% assign person_image = site.data.home.photo | default: si.header_logo %}
+{% if person_image and person_image != '' %}
+  {% unless person_image contains '://' %}{% assign person_image = person_image | absolute_url %}{% endunless %}
+{% endif %}
+{% capture person_sameas %}
+{% for link in si.academic_links %}{% unless forloop.first %},{% endunless %}{{ link.url | jsonify }}{% endfor %}
+{% endcapture %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ si.footer_name | default: site.title | jsonify }},
+  "honorificSuffix": "Ph.D.",
+  "url": {{ home_url | jsonify }},
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": {{ si.affiliation | default: 'INSTIPER Yogyakarta' | jsonify }}
+  },
+  "jobTitle": "Academic, Researcher, Educator",
+  "knowsAbout": ["Soil Science", "Plant Nutrition", "Sustainable Agriculture", "Sensors and IoT", "Agricultural Data Analytics"],
+  {% if person_image and person_image != '' %}"image": {{ person_image | jsonify }},{% endif %}
+  "sameAs": [{{ person_sameas }}]
+}
+</script>
+{% if page.url == '/' or page.url == '/en/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ si.site_title | default: site.title | jsonify }},
+  "url": {{ home_url | jsonify }},
+  "description": {{ site.description | default: si.site_description | jsonify }},
+  "inLanguage": [{% if page.lang == 'en' %}"en","id"{% else %}"id","en"{% endif %}]
+}
+</script>
+{% endif %}
+{% if page.collection == 'publications' %}
+  {% assign pub_keywords = page.keywords | split: ',' %}
+  {% assign authors = page.authors | split: ';' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ page.title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "datePublished": {{ page.year | append: '-01-01' | jsonify }},
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": {{ page.venue | jsonify }}
+  },
+  "author": [
+    {% for author in authors %}
+    {"@type":"Person","name":{{ author | strip | jsonify }}}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]{% if page.doi or page.external_url or page.full_text_url %},
+  "identifier": [
+    {% assign first_identifier = true %}
+    {% if page.doi %}{"@type":"PropertyValue","propertyID":"DOI","value":{{ page.doi | jsonify }}}{% assign first_identifier = false %}{% endif %}{% if page.external_url %}{% unless first_identifier %},{% endunless %}{"@type":"PropertyValue","propertyID":"URL","value":{{ page.external_url | jsonify }}}{% assign first_identifier = false %}{% endif %}{% if page.full_text_url %}{% unless first_identifier %},{% endunless %}{"@type":"PropertyValue","propertyID":"FullTextURL","value":{{ page.full_text_url | jsonify }}}{% endif %}
+  ]{% endif %}{% if page.abstract %},
+  "description": {{ page.abstract | strip_html | normalize_whitespace | jsonify }}{% endif %}{% if page.venue %},
+  "publisher": {"@type":"Organization","name":{{ page.venue | jsonify }}}{% endif %}{% if page.volume %},
+  "volumeNumber": {{ page.volume | jsonify }}{% endif %}{% if page.issue %},
+  "issueNumber": {{ page.issue | jsonify }}{% endif %}{% if page.pages %},
+  "pagination": {{ page.pages | jsonify }}{% endif %}{% if page.keywords %},
+  "keywords": [
+    {% for keyword in pub_keywords %}{{ keyword | strip | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]{% endif %}
+}
+</script>
+{% elsif page.collection == 'articles' or page.layout == 'article' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "author": {"@type":"Person","name":{{ si.footer_name | default: site.title | jsonify }}},
+  "publisher": {"@type":"Organization","name":{{ si.site_title | default: site.title | jsonify }}},
+  "description": {{ page.description | default: page.description_id | strip_html | normalize_whitespace | jsonify }}{% if page_image and page_image != '' %},
+  "image": {{ page_image_abs | jsonify }}{% endif %}
+}
+</script>
+{% elsif page.collection == 'tools' %}
+{% assign tool_url = page.external_url | default: page.url %}
+{% unless tool_url contains "://" %}{% assign tool_url = tool_url | absolute_url %}{% endunless %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ page.title | jsonify }},
+  "url": {{ tool_url | jsonify }},
+  "applicationCategory": {{ page.category | default: 'ScientificApplication' | jsonify }},
+  "operatingSystem": "Web",
+  "description": {{ page.description | default: page.description_id | strip_html | normalize_whitespace | jsonify }}{% if page_image and page_image != '' %},
+  "image": {{ page_image_abs | jsonify }}{% endif %}
+}
+</script>
+{% endif %}

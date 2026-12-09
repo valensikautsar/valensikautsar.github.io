@@ -1,9 +1,12 @@
 title: Valensi Kautsar
-description: Personal Academic Website
-url: https://valensikautsar.github.io
+description: Academic website of Valensi Kautsar, Ph.D., focusing on soil science, plant nutrition, sustainable agriculture, sensors and IoT, and agricultural data analytics.
+url: https://www.valensikautsar.com
 baseurl: ''
 lang: en
+timezone: Asia/Jakarta
 markdown: kramdown
+plugins:
+  - jekyll-sitemap
 collections:
   articles:
     output: true

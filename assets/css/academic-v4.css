@@ -183,3 +183,14 @@ body .site-footer .v410-footer-agriculture svg{display:block;width:100%;height:a
 #v4-reading-toggle .v48-reading-state{font-size:9px;padding:2px 4px;}
 html.v4-dyslexic #v4-reading-toggle,html.v4-dyslexic #v4-reading-toggle span{font-family:system-ui,sans-serif!important;}
 @media(max-width:600px){body .v4-software-banner .v410-circuit-art{width:82%;opacity:.26;}body .site-footer .v410-footer-agriculture{width:88px;opacity:.10;}}
+
+/* v4.12 — SEO release with denser Seigaiha refinement */
+body .hero:before{
+  background-size:48px 42px;
+  opacity:.28;
+  mask-image:linear-gradient(90deg,transparent 24%,#000 84%);
+  -webkit-mask-image:linear-gradient(90deg,transparent 24%,#000 84%);
+}
+body .hero{
+  --v4-pattern:url(../images/patterns/seigaiha.svg);
+}

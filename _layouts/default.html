@@ -1,33 +1,80 @@
 {% assign si = site.data.site_info %}
 {% assign ap = site.data.appearance %}
-{% assign bp = page %}{% if page.source_url %}{% if page.source_url == '/' %}{% assign bp = site.pages | where: 'path', 'index.html' | first %}{% else %}{% assign bp = site.pages | where: 'url', page.source_url | first %}{% endif %}{% endif %}
-{% assign bdesc = bp.description | default: bp.description_id %}{% if page.bilingual_main and page.lang != 'en' and bp.description_id and bp.description_id != empty %}{% assign bdesc = bp.description_id %}{% endif %}
-{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html,/software/' | split: ',' %}{% assign bsource = page.source_url | default: page.url %}{% if bsource == '/index.html' %}{% assign bsource = '/' %}{% endif %}{% assign bhome = '/' %}{% if page.lang == 'en' %}{% assign bhome = '/en/' %}{% endif %}
-{% if bsource == '/' %}{% assign bdesc = site.data.home.intro | default: site.data.home.intro_id %}{% if page.lang != 'en' %}{% assign bdesc = site.data.home.intro_id | default: bdesc %}{% endif %}{% endif %}
-{% assign bdetail = false %}{% if page.collection %}{% assign bdetail = true %}{% endif %}
+{% assign bp = page %}
+{% if page.source_url %}
+  {% if page.source_url == '/' %}
+    {% assign bp = site.pages | where: 'path', 'index.html' | first %}
+  {% else %}
+    {% assign bp = site.pages | where: 'url', page.source_url | first %}
+  {% endif %}
+{% endif %}
+{% assign bdesc = bp.description | default: bp.description_id %}
+{% if page.bilingual_main and page.lang != 'en' and bp.description_id and bp.description_id != empty %}
+  {% assign bdesc = bp.description_id %}
+{% endif %}
+{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html,/software/' | split: ',' %}
+{% assign bsource = page.source_url | default: page.url %}
+{% if bsource == '/index.html' %}{% assign bsource = '/' %}{% endif %}
+{% assign bhome = '/' %}
+{% if page.lang == 'en' %}{% assign bhome = '/en/' %}{% endif %}
+{% if bsource == '/' %}
+  {% assign bdesc = site.data.home.intro | default: site.data.home.intro_id %}
+  {% if page.lang != 'en' %}{% assign bdesc = site.data.home.intro_id | default: bdesc %}{% endif %}
+{% endif %}
+{% assign bdetail = false %}
+{% if page.collection %}{% assign bdetail = true %}{% endif %}
 {% assign btitle = bp.title | default: page.title %}
-{% if bdetail %}{% assign bdesc = page.description_id | default: page.description %}{% unless page.collection == 'publications' %}{% assign btitle = page.title_id | default: page.title %}{% endunless %}{% endif %}
+{% if bdetail %}
+  {% assign bdesc = page.description_id | default: page.description %}
+  {% unless page.collection == 'publications' %}{% assign btitle = page.title_id | default: page.title %}{% endunless %}
+{% endif %}
+{% assign canonical_url = page.url | absolute_url %}
+{% assign page_type = 'website' %}
+{% if page.collection or page.layout == 'article' or page.layout == 'publication' %}{% assign page_type = 'article' %}{% endif %}
+{% assign page_author = page.authors | default: si.footer_name | replace: ';', ', ' %}
+{% assign page_image = page.cover | default: page.photo | default: site.data.home.photo | default: si.header_logo %}
+{% assign page_image_abs = '' %}
+{% if page_image and page_image != '' %}
+  {% assign page_image_abs = page_image %}
+  {% unless page_image_abs contains '://' %}{% assign page_image_abs = page_image_abs | absolute_url %}{% endunless %}
+{% endif %}
 <!doctype html>
 <html lang="{% if bdetail %}id{% else %}{{ page.lang | default: 'en' | escape }}{% endif %}"{% if bdetail %} data-bilingual-detail data-reading-language="id"{% endif %}>
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ btitle | escape }} · {% endif %}{{ si.site_title | default: site.title | escape }}</title>
 <meta name="description" content="{{ bdesc | default: si.site_description | default: site.description | escape }}">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/contemporary.css' | relative_url }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="{{ page_author | escape }}">
+<meta name="theme-color" content="#00377b">
+<link rel="canonical" href="{{ canonical_url | escape }}">
 <link rel="icon" href="{{ si.favicon | default: '/assets/images/favicon.png' | relative_url | escape }}">
-<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/contemporary.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/bilingual.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/academic-v4.css' | relative_url }}?v=4.12">
+<meta property="og:site_name" content="{{ si.site_title | default: site.title | escape }}">
 <meta property="og:title" content="{{ btitle | default: si.site_title | escape }}">
 <meta property="og:description" content="{{ bdesc | default: si.site_description | escape }}">
+<meta property="og:type" content="{{ page_type }}">
+<meta property="og:url" content="{{ canonical_url | escape }}">
+{% if page_image_abs != '' %}<meta property="og:image" content="{{ page_image_abs | escape }}">{% endif %}
+<meta name="twitter:card" content="{% if page_image_abs != '' %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:title" content="{{ btitle | default: si.site_title | escape }}">
+<meta name="twitter:description" content="{{ bdesc | default: si.site_description | escape }}">
+{% if page_image_abs != '' %}<meta name="twitter:image" content="{{ page_image_abs | escape }}">{% endif %}
 {% include bilingual-seo.html %}
-{% if bdetail %}<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+{% include structured-data.html %}
+{% if bdetail %}
 <script>if(new URLSearchParams(location.search).get('lang')==='en'){document.documentElement.dataset.readingLanguage='en';document.documentElement.lang='en';}</script>
-<script defer src="{{ '/assets/js/bilingual-detail.js' | relative_url }}"></script>{% endif %}
-<link rel="stylesheet" href="{{ '/assets/css/bilingual.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/academic-v4.css' | relative_url }}?v=4.11">
-<script defer src="{{ '/assets/js/reading-preferences.js' | relative_url }}?v=4.10"></script>
+<script defer src="{{ '/assets/js/bilingual-detail.js' | relative_url }}"></script>
+{% endif %}
+<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/reading-preferences.js' | relative_url }}?v=4.12"></script>
 {% if page.layout == 'publications' or page.layout == 'publication' or page.collection == 'publications' %}<script defer src="{{ '/assets/js/publication-cite.js' | relative_url }}"></script>{% endif %}
-</head><body class="palette-{{ ap.palette | escape }} header-{{ ap.header_color | escape }} footer-{{ ap.footer_color | escape }} accent-{{ ap.accent | escape }} heading-{{ ap.heading_font | escape }} body-{{ ap.body_font | escape }} titles-{{ ap.heading_size | escape }} density-{{ ap.density | escape }} nav-{{ ap.header_layout | escape }} footer-layout-{{ ap.footer_layout | escape }}">
+</head>
+<body class="palette-{{ ap.palette | escape }} header-{{ ap.header_color | escape }} footer-{{ ap.footer_color | escape }} accent-{{ ap.accent | escape }} heading-{{ ap.heading_font | escape }} body-{{ ap.body_font | escape }} titles-{{ ap.heading_size | escape }} density-{{ ap.density | escape }} nav-{{ ap.header_layout | escape }} footer-layout-{{ ap.footer_layout | escape }}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="nav-inner">
 <a class="brand" href="{{ bhome | relative_url }}"{% if bdetail %} data-en-href="{{ '/en/' | relative_url }}"{% endif %}>{% if si.header_logo and si.header_logo != '' %}<img src="{{ si.header_logo | relative_url | escape }}" alt="" width="40" height="40">{% endif %}<span>{{ si.header_name | default: site.title | escape }}</span></a>
@@ -41,40 +88,23 @@
 </nav></div></header>
 {{ content }}
 <footer class="site-footer">
-
-    <div class="wrap footer-inner">
-
-        <div>
-            <a class="footer-brand"
-               href="{{ bhome | relative_url }}"{% if bdetail %} data-en-href="{{ '/en/' | relative_url }}"{% endif %}>
-                {{ si.footer_name | default: site.title | escape }}
-            </a>
-
-            <p>{{ si.footer_tagline | escape }}</p>
-
-            {% if si.academic_links %}
-            <div class="academic-links">
-                {% for link in si.academic_links %}
-                    {% assign scheme = link.url | slice: 0, 8 %}
-                    {% if scheme == "https://" %}
-                        <a href="{{ link.url | escape }}"
-                           rel="noopener noreferrer">
-                            {{ link.label | escape }}
-                        </a>
-                    {% endif %}
-                {% endfor %}
-            </div>
-            {% endif %}
-        </div>
-
-
+  <div class="wrap footer-inner">
+    <div>
+      <a class="footer-brand" href="{{ bhome | relative_url }}"{% if bdetail %} data-en-href="{{ '/en/' | relative_url }}"{% endif %}>{{ si.footer_name | default: site.title | escape }}</a>
+      <p>{{ si.footer_tagline | escape }}</p>
+      {% if si.academic_links %}
+      <div class="academic-links">
+        {% for link in si.academic_links %}
+          {% assign scheme = link.url | slice: 0, 8 %}
+          {% if scheme == 'https://' %}
+            <a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }}</a>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% endif %}
     </div>
-
-    <div class="wrap copyright">
-        © {{ site.time | date: '%Y' }}
-        {{ si.footer_name | default: site.title | escape }}.
-        All rights reserved.
-    </div>
+  </div>
+  <div class="wrap copyright">© {{ site.time | date: '%Y' }} {{ si.footer_name | default: site.title | escape }}. All rights reserved.</div>
 </footer>
 </body>
 </html>
