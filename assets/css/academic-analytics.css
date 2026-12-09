@@ -1,11 +1,13 @@
-.vk-analytics-notice { position: fixed; left: 18px; bottom: 18px; z-index: 9999; width: min(350px, calc(100vw - 36px)); box-sizing: border-box; background: #fff; color: #172a40; border: 1px solid #d7e0eb; border-radius: 12px; padding: 17px; box-shadow: 0 8px 30px #132e4726; font: 14px/1.5 system-ui,sans-serif; text-align:left; }
+/* v4.22 — unobtrusive, inline footer privacy preferences. */
+.vk-analytics-footer { display:block; text-align:center; margin:4px auto 0; }
+.vk-analytics-footer .vk-analytics-settings { appearance:none; background:transparent; border:0; padding:3px 5px; color:inherit; text-decoration:underline; text-underline-offset:3px; font:inherit; font-size:.85em; cursor:pointer; opacity:.8; }
+.vk-analytics-footer .vk-analytics-settings:hover { opacity:1; }
+.vk-analytics-footer .vk-analytics-notice { position:static; width:min(440px,100%); box-sizing:border-box; margin:12px auto 4px; background:#fff; color:#172a40; border:1px solid #d7e0eb; border-radius:8px; padding:16px; font:14px/1.5 system-ui,sans-serif; text-align:left; }
 .vk-analytics-notice[hidden] { display:none !important; }
 .vk-analytics-notice strong { display:block; font-size:16px; color:#174581; }
-.vk-analytics-notice p { margin: 8px 0 10px; }
+.vk-analytics-notice p { margin:8px 0 10px; color:#172a40; }
 .vk-analytics-actions { display:flex; gap:8px; flex-wrap:wrap; }
-.vk-analytics-actions button { font: inherit; font-weight:600; padding:8px 13px; border:1px solid #174581; border-radius:6px; cursor:pointer; background:#174581; color:white; }
+.vk-analytics-actions button { font:inherit; font-weight:600; padding:8px 13px; border:1px solid #174581; border-radius:6px; cursor:pointer; background:#174581; color:white; }
 .vk-analytics-actions button.vk-analytics-decline { background:white; color:#174581; }
 .vk-analytics-notice a { color:#174581; text-decoration:underline; }
-.vk-analytics-settings { appearance:none; background:transparent; border:0; padding:4px 0; color:inherit; text-decoration:underline; font:inherit; cursor:pointer; opacity:.86; }
-.vk-analytics-settings:hover { opacity:1; }
-.vk-analytics-notice button:focus-visible,.vk-analytics-settings:focus-visible { outline: 2px solid #2683c1; outline-offset:3px; }
+.vk-analytics-notice button:focus-visible,.vk-analytics-settings:focus-visible { outline:2px solid #2683c1; outline-offset:3px; }

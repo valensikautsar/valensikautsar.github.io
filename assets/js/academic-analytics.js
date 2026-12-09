@@ -1,4 +1,4 @@
-/* Academic Experience 4.21 — opt-in academic analytics, no scientific input data. */
+/* Academic Experience 4.22 — opt-in academic analytics, no scientific input data. */
 (() => {
   'use strict';
   const id = document.currentScript?.dataset.measurementId || '';
@@ -39,7 +39,7 @@
     }
   }
   const notice = document.createElement('section');
-  notice.className='vk-analytics-notice'; notice.hidden=true;
+  notice.className='vk-analytics-notice'; notice.id='vk-analytics-preferences'; notice.hidden=true;
   notice.setAttribute('role','region'); notice.setAttribute('aria-label',tr('Preferensi analitik','Analytics preferences'));
   const heading=document.createElement('strong'); heading.textContent=tr('Preferensi privasi','Privacy preferences');
   const desc=document.createElement('p'); desc.textContent=tr('Dengan izin Anda, Google Analytics membantu memahami kunjungan dan pemanfaatan sumber akademik. Pelacakan bersifat opsional. Kami tidak mengirimkan nilai input kalkulator. Anda dapat mengubah pilihan kapan saja melalui pengaturan privasi.','With your permission, Google Analytics helps us understand visits and use of academic resources. Analytics is optional. We do not send calculator input values. You can change your choice anytime in privacy settings.');
@@ -48,14 +48,25 @@
   const yes=document.createElement('button'); yes.type='button'; yes.textContent=tr('Izinkan','Allow');
   const no=document.createElement('button'); no.type='button'; no.className='vk-analytics-decline'; no.textContent=tr('Tolak','Decline');
   actions.append(yes,no); const policyLine=document.createElement('p'); policyLine.append(policy);
-  notice.append(heading,desc,policyLine,actions); document.body.append(notice);
+  notice.append(heading,desc,policyLine,actions);
   const settings=document.createElement('button'); settings.type='button'; settings.className='vk-analytics-settings'; settings.textContent=tr('Pengaturan privasi','Privacy settings');
-  const footer=document.querySelector('.site-footer .academic-links') || document.querySelector('.site-footer') || document.body;
-  footer.append(settings);
-  settings.onclick=()=>{notice.hidden=!notice.hidden;if(!notice.hidden)yes.focus();};
-  yes.onclick=()=>{save('granted');notice.hidden=true;start();settings.focus();};
-  no.onclick=()=>{save('denied');notice.hidden=true;if(active){window['ga-disable-'+id]=true;active=false;eraseCookies();location.reload();}else{eraseCookies();settings.focus();}};
-  if (consent==='granted') start(); else if(consent!=='denied') notice.hidden=false;
+  const footer=document.querySelector('.site-footer .copyright') || document.querySelector('.site-footer');
+  settings.setAttribute('aria-controls',notice.id);
+  settings.setAttribute('aria-expanded','false');
+  const holder=document.createElement('div'); holder.className='vk-analytics-footer';
+  holder.append(settings,notice);
+  if(footer) footer.append(holder);
+  function showPreferences(open) {
+    notice.hidden=!open;
+    settings.setAttribute('aria-expanded',String(open));
+    if(open) yes.focus(); else settings.focus();
+  }
+  settings.onclick=()=>showPreferences(notice.hidden);
+  notice.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();showPreferences(false);}});
+  yes.onclick=()=>{save('granted');showPreferences(false);start();};
+  no.onclick=()=>{save('denied');showPreferences(false);if(active){window['ga-disable-'+id]=true;active=false;eraseCookies();location.reload();}else{eraseCookies();}};
+  // No automatic notice: first-time visitors opt in only via the footer.
+  if (consent==='granted') start();
   const appNames={coffeecalc:'coffee_carbon',fertimix:'fertimix',palmnutri:'palmnutri',palmbio:'palmbio',soiltexture:'soil_texture'};
   document.addEventListener('click',e=>{
     if (!active || consent!=='granted' || !(e.target instanceof Element)) return;
