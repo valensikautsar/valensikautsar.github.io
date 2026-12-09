@@ -1,18 +1,18 @@
 email: valkauts@instiperjogja.ac.id
 whatsapp: https://wa.me/6281227605905
 affiliation: Faculty of Agriculture · INSTIPER Yogyakarta · Indonesia
-intro: Open to research collaboration, academic discussions, and professional partnerships.
-intro_id: Terbuka untuk kolaborasi penelitian, diskusi akademik, dan kemitraan profesional.
+intro: ""
+intro_id: ""
 collaboration:
-- title: Research Collaboration
-  description: Joint research and scientific publications.
-  description_id: Penelitian bersama dan publikasi ilmiah.
-- title: Industry Partnership
-  description: Agricultural innovation and sustainability.
-  description_id: Inovasi pertanian dan keberlanjutan.
-- title: Academic Engagement
-  description: Teaching, seminars and academic exchange.
-  description_id: Pengajaran, seminar, dan pertukaran akademik.
-- title: Scientific Tools & Data
-  description: Sensors, modelling and agricultural data analytics.
-  description_id: Sensor, pemodelan, dan analitika data pertanian.
+  - title: Research Collaboration
+    description: Joint research and scientific publications.
+    description_id: Penelitian bersama dan publikasi ilmiah.
+  - title: Industry Partnership
+    description: Agricultural innovation and sustainability.
+    description_id: Inovasi pertanian dan keberlanjutan.
+  - title: Academic Engagement
+    description: Teaching, seminars and academic exchange.
+    description_id: Pengajaran, seminar, dan pertukaran akademik.
+  - title: Scientific Tools & Data
+    description: Sensors, modelling and agricultural data analytics.
+    description_id: Sensor, pemodelan, dan analitika data pertanian.
