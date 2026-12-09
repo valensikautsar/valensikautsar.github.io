@@ -1,13 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="42" viewBox="0 0 48 42">
-  <g stroke="#e5f2ff" stroke-width="0.78" fill="none" stroke-linecap="round">
-    <path d="M0 42a12 12 0 0 1 24 0M24 42a12 12 0 0 1 24 0"/>
-    <path d="M4 42a8 8 0 0 1 16 0M28 42a8 8 0 0 1 16 0"/>
-    <path d="M8 42a4 4 0 0 1 8 0M32 42a4 4 0 0 1 8 0"/>
-    <path d="M-12 21a12 12 0 0 1 24 0M12 21a12 12 0 0 1 24 0M36 21a12 12 0 0 1 24 0"/>
-    <path d="M-8 21a8 8 0 0 1 16 0M16 21a8 8 0 0 1 16 0M40 21a8 8 0 0 1 16 0"/>
-    <path d="M-4 21a4 4 0 0 1 8 0M20 21a4 4 0 0 1 8 0M44 21a4 4 0 0 1 8 0"/>
-    <path d="M0 0a12 12 0 0 1 24 0M24 0a12 12 0 0 1 24 0"/>
-    <path d="M4 0a8 8 0 0 1 16 0M28 0a8 8 0 0 1 16 0"/>
-    <path d="M8 0a4 4 0 0 1 8 0M32 0a4 4 0 0 1 8 0"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="26" viewBox="0 0 52 26">
+<g fill="none" stroke="#e5f2ff" stroke-width="0.82" stroke-linejoin="round">
+<g transform="translate(-26 -13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(26 -13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(78 -13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(130 -13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(-52 0)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(0 0)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(52 0)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(104 0)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(-26 13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(26 13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(78 13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(130 13)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(-52 26)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(0 26)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(52 26)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(104 26)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(-26 39)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(26 39)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(78 39)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(130 39)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(-52 52)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(0 52)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(52 52)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+<g transform="translate(104 52)"><path d="M-26 0 A26 26 0 0 1 26 0 Z" fill="#00377b" stroke="none"/>
+<path d="M-26 0 A26 26 0 0 1 26 0"/>
+<path d="M-19.5 0 A19.5 19.5 0 0 1 19.5 0"/>
+<path d="M-13 0 A13 13 0 0 1 13 0"/>
+<path d="M-6.5 0 A6.5 6.5 0 0 1 6.5 0"/>
+</g>
+</g>
 </svg>

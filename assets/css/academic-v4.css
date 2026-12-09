@@ -186,11 +186,11 @@ html.v4-dyslexic #v4-reading-toggle,html.v4-dyslexic #v4-reading-toggle span{fon
 
 /* v4.12 — SEO release with denser Seigaiha refinement */
 body .hero:before{
-  background-size:48px 42px;
+  background-size:52px 26px;
   opacity:.28;
   mask-image:linear-gradient(90deg,transparent 24%,#000 84%);
   -webkit-mask-image:linear-gradient(90deg,transparent 24%,#000 84%);
 }
 body .hero{
-  --v4-pattern:url(../images/patterns/seigaiha.svg);
+  --v4-pattern:url(../images/patterns/seigaiha.svg?v=4.13);
 }
