@@ -1,0 +1,4 @@
+{% if site.data.academic_analytics.enabled == true and site.data.academic_analytics.measurement_id != empty %}
+<link rel="stylesheet" href="{{ '/assets/css/academic-analytics.css' | relative_url }}?v=4.21">
+<script defer src="{{ '/assets/js/academic-analytics.js' | relative_url }}?v=4.21" data-measurement-id="{{ site.data.academic_analytics.measurement_id | escape }}"></script>
+{% endif %}

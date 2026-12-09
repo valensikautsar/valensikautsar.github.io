@@ -23,6 +23,18 @@ settings:
   content:
     merge: true
 content:
+- name: academic_analytics
+  label: Analytics Settings
+  type: file
+  path: _data/academic_analytics.yml
+  fields:
+  - name: enabled
+    label: Enable Google Analytics (requires visitor consent)
+    type: boolean
+  - name: measurement_id
+    label: GA4 Measurement ID
+    type: string
+    required: true
 - name: home
   label: Home
   type: file
