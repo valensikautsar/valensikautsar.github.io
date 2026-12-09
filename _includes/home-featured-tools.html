@@ -1,0 +1,46 @@
+{% comment %}Pages CMS stores tool paths; the list order is the display order. Both Home languages share this data.{% endcomment %}
+{% assign featured_paths = site.data.home_featured_tools.items %}
+{% unless featured_paths %}
+  {% assign featured_paths = '_tools/nze-palm-oil-greenhouse-gas-monitoring-platform.md|_tools/palmbio-calculator.md|_tools/palmnutri-expert.md' | split: '|' %}
+{% endunless %}
+<div class="v4-tool-features">
+  {% assign displayed_count = 0 %}
+  {% assign seen_paths = '|' %}
+  {% for featured_path in featured_paths %}
+    {% if displayed_count >= 3 %}{% break %}{% endif %}
+    {% assign selected_path = featured_path | strip %}
+    {% assign first_char = selected_path | slice: 0, 1 %}
+    {% if first_char == '/' %}{% assign selected_path = selected_path | remove_first: '/' %}{% endif %}
+    {% assign selected_file = selected_path | remove_first: '_tools/' %}
+    {% assign item = site.tools | where: 'path', selected_path | first %}
+    {% unless item %}{% assign item = site.tools | where: 'path', selected_file | first %}{% endunless %}
+    {% unless item %}
+      {% assign prefixed_path = '_tools/' | append: selected_file %}
+      {% assign item = site.tools | where: 'path', prefixed_path | first %}
+    {% endunless %}
+    {% if item %}
+      {% assign path_marker = '|' | append: item.path | append: '|' %}
+      {% unless seen_paths contains path_marker %}
+        {% assign seen_paths = seen_paths | append: item.path | append: '|' %}
+        {% assign displayed_count = displayed_count | plus: 1 %}
+        <a href="{% include collection-url.html item=item %}">
+          <span class="v4-feature-icon" aria-hidden="true">
+            {% if item.title contains 'NZE Palm Oil' %}
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle"><path d="M3 19h18M5 16v-4m5 4V8m5 8V5m5 11V3"/><path d="M3 8l5-4 4 2 5-4"/></svg>
+            {% elsif item.title == 'PalmBio Calculator' %}
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle"><path d="M12 21V8m0 8c-5 0-8-3-8-7 5 0 8 3 8 7Zm0-3c5 0 8-3 8-7-5 0-8 3-8 7ZM12 8c-3-2-3-5 0-7 3 2 3 5 0 7ZM5 21h14"/></svg>
+            {% elsif item.title == 'Soil Texture Calculator' %}△
+            {% elsif item.title == 'FertiMix Expert' %}⚗
+            {% elsif item.title == 'PalmNutri Expert' %}♧
+            {% elsif item.category contains 'Calculator' %}▤
+            {% else %}◉{% endif %}
+          </span>
+          <small>{{ item.category | escape }}</small>
+          <h3>{% include localized-value.html original=item.title indonesian=item.title_id %}</h3>
+          <p>{% include localized-value.html original=item.description indonesian=item.description_id %}</p>
+          <span aria-hidden="true">↗</span>
+        </a>
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+</div>

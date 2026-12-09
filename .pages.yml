@@ -66,6 +66,23 @@ content:
     - name: description_id
       label: Description - Bahasa Indonesia
       type: text
+- name: home_featured_tools
+  label: Home - Featured Tools
+  type: file
+  path: _data/home_featured_tools.yml
+  fields:
+  - name: items
+    label: Featured tools (display order)
+    description: Select up to three tools. Drag the list items to change their order on both the Indonesian and English Home pages.
+    type: reference
+    required: true
+    list:
+      min: 1
+      max: 3
+    options:
+      collection: tools
+      value: '{path}'
+      label: '{primary}'
 - name: academic_impact
   label: Academic Impact (Publications)
   type: file
