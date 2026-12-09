@@ -212,21 +212,16 @@ body .scholarship-page .v4-sch-hero{--v4-pattern:url(../images/patterns/yagasuri
 body .scholarship-page .v4-sch-hero:before{background-size:48px 72px;opacity:.28;}
 body .v4-contact-hero{--v4-pattern:url(../images/patterns/kiku.svg?v=4.16);background:#143c76!important;}
 body .v4-contact-hero:before{background-size:232px 180px;opacity:.27;}
-/* Local contrast plus restrained, static blue-white glow. No animated effects. */
+/* v4.17 — clean counters: no separator, no dark shadow, no dark backing. */
 body .articles-editorial .dossier-issue,body .teaching-library .teach-hero-count{
-  color:#fff;isolation:isolate;
-  background:radial-gradient(ellipse at 45% 50%,#092650b8 0%,#09265080 43%,transparent 76%);
-  border-color:#b9d5f48c;
-  text-shadow:0 1px 3px #071c3c,0 0 8px #c4e1ff50;
+  color:#fff; border:0!important; background:none!important; box-shadow:none!important;
+  text-shadow:0 0 7px #c4e1ff68;
 }
 body .articles-editorial .dossier-issue :is(span,small),body .teaching-library .teach-hero-count span{
-  color:#f2f7ff!important;font-weight:600;
-  text-shadow:0 1px 3px #061b39,0 0 6px #c4e1ff60;
+  color:#fff!important; font-weight:600; text-shadow:0 0 6px #c4e1ff70;
 }
 body .articles-editorial .dossier-issue strong,body .teaching-library .teach-hero-count strong{
-  color:#fff!important;font-weight:700;
-  text-shadow:0 2px 4px #071b3c,0 0 8px #bcdcff75,0 0 16px #bcdcff30;
+  color:#fff!important; font-weight:700; text-shadow:0 0 8px #d1e7ff90,0 0 15px #a3ccff45;
 }
-@media(max-width:600px){
-  body .articles-editorial .dossier-issue,body .teaching-library .teach-hero-count{background:radial-gradient(ellipse at center,#092650a8,transparent 85%);}
-}
+body .v4-contact-hero{--v4-pattern:url(../images/patterns/kiku.svg?v=4.17);}
+body .v4-contact-hero:before{background-size:300px 224px;opacity:.34;}
