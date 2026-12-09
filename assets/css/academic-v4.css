@@ -194,3 +194,13 @@ body .hero:before{
 body .hero{
   --v4-pattern:url(../images/patterns/seigaiha.svg?v=4.13);
 }
+
+/* v4.15 — page header pattern reassignment */
+body .articles-editorial .dossier-heading{--v4-pattern:url(../images/patterns/sayagata.svg);background:#123f80!important;}
+body .articles-editorial .dossier-heading:before{background-size:92px 92px;opacity:.18;}
+body .teaching-library .teach-hero{--v4-pattern:url(../images/patterns/shippo.svg);background:#194b89!important;}
+body .teaching-library .teach-hero:before{background-size:44px 39px;opacity:.17;}
+body .scholarship-page .v4-sch-hero{--v4-pattern:url(../images/patterns/yagasuri.svg);background:#174581!important;}
+body .scholarship-page .v4-sch-hero:before{background-size:72px 84px;opacity:.22;}
+body .v4-contact-hero{--v4-pattern:url(../images/patterns/kiku.svg);background:#143c76!important;}
+body .v4-contact-hero:before{background-size:96px 96px;opacity:.17;}
