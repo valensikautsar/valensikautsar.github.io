@@ -14,8 +14,8 @@ version: '2.0'
 application_info:
 - label: Developer
   label_id: Pengembang
-  value: Valensi Kautsar
-  value_id: Valensi Kautsar
+  value: Oil Palm Nutrition and Fertilization Research Team
+  value_id: Tim Riset Nutrisi dan Pemupukan Kelapa Sawit
 - label: Version
   label_id: Versi
   value: '2.0'
@@ -67,7 +67,7 @@ body_id: '## Gambaran aplikasi
   - Menyimpan dan membandingkan hingga empat strategi pemupukan, mengevaluasi biaya pupuk, asumsi produksi TBS,
   perubahan penerimaan dan anggaran parsial; hasil dapat diekspor ke XLSX.
 
-  - Menyediakan spesifikasi model ilmiah, referensi, panduan dan fasilitas sitasi aplikasi.
+  - Menyediakan spesifikasi model ilmiah, referensi, dan panduan aplikasi.
 
 
   ## Kerangka ilmiah dan batasan
@@ -98,7 +98,7 @@ FertiLab is an interactive virtual agronomy laboratory for exploring the fate of
 - Specify mineral and organic fertilizers, application-specific doses and schedules, placement and prices; explore standard and expert settings.
 - Visualize nutrient release, plant uptake, leaching, runoff, nitrogen gaseous losses and residual nutrient pools in an animated virtual laboratory. Inspect daily trajectories and the annual mass balance.
 - Compare up to four saved strategies and examine fertilizer costs, assumed fresh fruit bunch yield, additional revenue and partial-budget outcomes. Export results to XLSX.
-- Consult scientific model specifications, references, guidance and citation formats in the application.
+- Consult scientific model specifications, references, and guidance in the application.
 
 ## Scientific framework and limitations
 
