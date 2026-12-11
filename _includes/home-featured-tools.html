@@ -1,7 +1,7 @@
 {% comment %}Pages CMS stores tool paths; the list order is the display order. Both Home languages share this data.{% endcomment %}
 {% assign featured_paths = site.data.home_featured_tools.items %}
 {% unless featured_paths %}
-  {% assign featured_paths = '_tools/nze-palm-oil-greenhouse-gas-monitoring-platform.md|_tools/palmbio-calculator.md|_tools/palmnutri-expert.md' | split: '|' %}
+  {% assign featured_paths = '_tools/nze-palm-oil-greenhouse-gas-monitoring-platform.md|_tools/fertilab.md|_tools/palmbio-calculator.md' | split: '|' %}
 {% endunless %}
 <div class="v4-tool-features">
   {% assign displayed_count = 0 %}
@@ -27,6 +27,8 @@
           <span class="v4-feature-icon" aria-hidden="true">
             {% if item.title contains 'NZE Palm Oil' %}
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle"><path d="M3 19h18M5 16v-4m5 4V8m5 8V5m5 11V3"/><path d="M3 8l5-4 4 2 5-4"/></svg>
+            {% elsif item.title contains 'FertiLab' %}
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10"/><path d="M12 16v3m-2-1h4"/></svg>
             {% elsif item.title == 'PalmBio Calculator' %}
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle"><path d="M12 21V8m0 8c-5 0-8-3-8-7 5 0 8 3 8 7Zm0-3c5 0 8-3 8-7-5 0-8 3-8 7ZM12 8c-3-2-3-5 0-7 3 2 3 5 0 7ZM5 21h14"/></svg>
             {% elsif item.title == 'Soil Texture Calculator' %}△

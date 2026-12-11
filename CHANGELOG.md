@@ -28,6 +28,12 @@
 - Existing application files, images, articles, and publication findings retained.
 
 # Changelog
+## v4.23 — 2026-12-11
+- Added FertiLab v2.0 as a standalone scientific tool, and updated CMS-controlled Home featured tools.
+- Added bilingual Activities gallery, yearly archives, multiple dynamic tags, photo lightbox, external video links, and responsive layout settings in Pages CMS.
+- Reordered Home sections and revised Home/About narratives.
+- Preserved existing navigation, SEO, Analytics, redirects and publication content.
+
 ## v2.2 — 2026-12-06
 - Removed header subtitle, updated footer tagline, added circular PNG favicon.
 - Replaced Spectroscopy & Sensors with Sensors & IoT; aligned About and Research. Preserved Teaching and article content.

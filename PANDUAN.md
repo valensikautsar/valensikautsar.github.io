@@ -39,3 +39,17 @@ Paket ini dibuat dari backup `valensikautsar.github.io-main.zip`, commit e610167
 
 ## E. Batas pengujian
 Sumber Jekyll dan YAML telah diperiksa; pratinjau HTML lokal dihasilkan dengan renderer pengganti terbatas, bukan build Jekyll asli. Browser Chromium digunakan untuk menguji tampilan desktop dan HP, daftar artikel, filter kategori/pencarian dan tombol menu. Tautan lokal diperiksa. Build Jekyll asli dan semua penyimpanan CMS harus diuji pada GitHub karena instalasi Jekyll tidak dapat diakses dari lingkungan pengujian. CMS block mengikuti dokumentasi Pages CMS tetapi belum diuji di akun pengguna. Publikasi, proyek, dataset, kontak, dan materi lama dari Google Sites belum dimigrasikan; tidak ada rujukan atau dataset fiktif yang ditambahkan. URL domain tetap github.io. 
+
+
+## v4.23 — Activities dan FertiLab
+
+### Activities
+- Di Pages CMS, buka **Activity Tags** untuk menambah, mengedit, atau menghapus tag. Nama EN dan ID dapat diedit tanpa mengubah nama file tag. Atur angka Display order (angka kecil tampil dahulu). Jangan mengganti nama file tag yang telah dipakai karena referensi disimpan berdasarkan path file. Tag baru langsung tersedia pada daftar filter setelah deployment, termasuk jika belum digunakan. Referensi tag terhapus diabaikan di website.
+- Buka **Activities** dan buat entri baru. Isi judul, tanggal, caption ID/EN, jenis media, dan satu atau beberapa tag. Untuk album foto, tambahkan gambar melalui Album photos, dengan caption per foto opsional. Cover dan thumbnail opsional; jika cover kosong, gambar pertama menjadi cover. Untuk satu foto, cukup isi Cover image; untuk video, isi cover dan URL https. Foto akan terbuka di lightbox; video dibuka di tab baru. Aktifkan Published untuk tampil di website, dan Include in Recent Activities on Home bila ingin disertakan pada Home. Home menampilkan kegiatan terpilih terbaru sesuai batas jumlah di pengaturan.
+- Buka **Activities Settings** untuk menentukan kolom desktop (3–6), tablet (2–4), mobile (1–2), rasio thumbnail, dan batas kegiatan pada Home (3–6). Home tetap memakai tiga kolom desktop agar konsisten dengan bagian lain.
+- Foto disimpan di `assets/activities-media/`. Kompres menjadi WebP sebelum upload (disarankan 1.200–1.600 px untuk foto besar, 480–640 px untuk thumbnail; ukuran 80–200 KB dan 20–50 KB merupakan target, bukan batas otomatis). CMS tidak otomatis mengompres file. Gunakan foto yang diizinkan untuk dipublikasikan dan hapus metadata lokasi jika perlu.
+- Galeri awal kosong, tanpa foto atau kegiatan fiktif. Perubahan CMS muncul setelah GitHub Pages menyelesaikan build/deployment; lakukan refresh.
+
+### FertiLab
+- Aplikasi asli v2.0 dipertahankan byte-for-byte di `OilPalmFertilizationSimulator/index.html`. Detail bilingual di `_tools/fertilab.md`; urutan Featured Tools diatur pada Home - Featured Tools.
+- Pengujian lokal: konfigurasi YAML/front matter, integritas aplikasi, simulasi default FertiLab di Chromium, serta CSS dan JS Activities dengan fixture DOM (filter multi-tag OR, arsip tahun, lazy loading, lightbox, keyboard, fokus, dan breakpoint). Build Jekyll penuh dan penyimpanan CMS nyata perlu diverifikasi setelah push.

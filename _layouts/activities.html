@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% include activity-assets.html %}
+{% assign activities = site.activities | where: 'enabled', true | sort: 'activity_date' | reverse %}
+{% assign tags = site.activity_tags | sort: 'order' %}
+<main id="main" class="wrap page-main activities-page" data-activities-root>
+<header class="activities-heading"><h1>Activities</h1><p>{% if page.lang == 'en' %}A collection of experiences, events, and moments.{% else %}Dokumentasi pengalaman, kegiatan, dan berbagai momen.{% endif %}</p></header>
+<div class="activities-filters" role="group" aria-label="{% if page.lang == 'en' %}Filter by tags{% else %}Filter berdasarkan tag{% endif %}"><button type="button" data-all-tags aria-pressed="true">{% if page.lang == 'en' %}All{% else %}Semua{% endif %}</button>{% for tag in tags %}<button type="button" data-tag="{{ tag.path | escape }}" aria-pressed="false">{% include localized-value.html original=tag.title indonesian=tag.title_id %}</button>{% endfor %}</div>
+{% assign year_groups = activities | group_by_exp: 'activity', 'activity.activity_date | date: "%Y"' %}
+{% for group in year_groups %}{% assign first_year = forloop.first %}<details class="activity-year" data-year {% if forloop.first %}open{% endif %}><summary><span class="activity-year-label">{{ group.name | escape }}</span><span class="activity-year-count"><span data-year-count>{{ group.items.size }}</span> {% if page.lang == 'en' %}activities{% else %}kegiatan{% endif %}</span></summary><div class="activity-grid" style="{% include activity-layout-vars.html %}">{% for act in group.items %}{% if first_year %}{% include activity-card.html activity=act %}{% else %}{% include activity-card.html activity=act defer=true %}{% endif %}{% endfor %}</div></details>{% endfor %}
+<p class="activities-empty" data-activities-empty {% if activities.size > 0 %}hidden{% endif %}>{% if page.lang == 'en' %}No activities to display.{% else %}Belum ada kegiatan yang ditampilkan.{% endif %}</p>
+<noscript><p>{% if page.lang == 'en' %}Enable JavaScript to use filters and enlarge albums.{% else %}Aktifkan JavaScript untuk menggunakan filter dan memperbesar album.{% endif %}</p></noscript>
+{% include activity-lightbox.html %}
+</main>

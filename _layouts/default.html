@@ -12,7 +12,7 @@
 {% if page.bilingual_main and page.lang != 'en' and bp.description_id and bp.description_id != empty %}
   {% assign bdesc = bp.description_id %}
 {% endif %}
-{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html,/software/' | split: ',' %}
+{% assign bpaths = '/,/about.html,/research.html,/publications.html,/teaching.html,/articles.html,/tools.html,/scholarships.html,/contact.html,/software/,/activities/' | split: ',' %}
 {% assign bsource = page.source_url | default: page.url %}
 {% if bsource == '/index.html' %}{% assign bsource = '/' %}{% endif %}
 {% assign bhome = '/' %}

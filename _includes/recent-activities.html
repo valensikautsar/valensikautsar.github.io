@@ -1,0 +1,6 @@
+{% include activity-assets.html %}
+{% assign ac = site.data.activities_settings.home_count | default: 3 | plus: 0 %}{% if ac < 3 or ac > 6 %}{% assign ac = 3 %}{% endif %}
+{% assign recent_activities = site.activities | where: 'enabled', true | where: 'featured', true | sort: 'activity_date' | reverse %}
+<section class="wrap home-section recent-activities" data-activities-root><div class="section-heading"><h2>Recent Activities</h2><a class="text-link" href="{% if page.lang == 'en' %}{{ '/en/activities/' | relative_url }}{% else %}{{ '/activities/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}View all activities{% else %}Lihat semua kegiatan{% endif %} →</a></div>
+{% if recent_activities.size > 0 %}<div class="activity-grid activity-home-grid" style="{% include activity-layout-vars.html %}">{% for act in recent_activities limit:ac %}{% include activity-card.html activity=act home=true %}{% endfor %}</div>{% else %}<p class="activities-empty">{% if page.lang == 'en' %}Activity documentation will appear here.{% else %}Dokumentasi kegiatan akan ditampilkan di sini.{% endif %}</p>{% endif %}
+{% include activity-lightbox.html %}</section>

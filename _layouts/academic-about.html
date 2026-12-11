@@ -25,6 +25,7 @@ layout: default
   <article class="about-content">
     <div class="about-copy">{% include bilingual-body.html %}</div>
     {% include sections.html source=bp %}
+    <p class="activity-about-link"><a class="text-link" href="{% if page.lang == 'en' %}{{ '/en/activities/' | relative_url }}{% else %}{{ '/activities/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}View activities{% else %}Lihat dokumentasi kegiatan{% endif %} →</a></p>
   </article>
 </main>
 <style>

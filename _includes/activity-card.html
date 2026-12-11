@@ -1,0 +1,23 @@
+{% assign act = include.activity %}
+{% assign album = '' | split: ',' %}{% for photo in act.photos %}{% if photo.image and photo.image != empty %}{% assign album = album | push: photo %}{% endif %}{% endfor %}
+{% assign cover = act.cover | default: album.first.image %}
+{% assign thumb = act.thumbnail | default: cover %}
+{% assign photo_count = album.size %}
+{% if photo_count == 0 and cover and cover != empty %}{% assign photo_count = 1 %}{% endif %}
+{% capture act_tags %}{% for tag in site.activity_tags %}{% if act.tags contains tag.path %}{{ tag.path }}|{% endif %}{% endfor %}{% endcapture %}
+{% assign title = act.title %}{% assign caption = act.caption %}{% if page.lang != 'en' %}{% assign title = act.title_id | default: title %}{% assign caption = act.caption_id | default: caption %}{% else %}{% assign title = title | default: act.title_id %}{% assign caption = caption | default: act.caption_id %}{% endif %}
+{% assign video_prefix = act.video_url | slice: 0,8 %}
+<article class="activity-card" data-activity-card data-tags="{{ act_tags | strip | escape }}">
+{% if act.kind == 'video' and video_prefix == 'https://' %}<a class="activity-picture" href="{{ act.video_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{% if page.lang == 'en' %}Watch video{% else %}Tonton video{% endif %}: {{ title | escape }}">
+{% elsif act.kind != 'video' and photo_count > 0 %}<button class="activity-picture" type="button" data-album-open aria-label="{% if page.lang == 'en' %}Open album{% else %}Buka album{% endif %}: {{ title | escape }}">
+{% else %}<div class="activity-picture">{% endif %}
+{% if thumb and thumb != empty %}<img {% if include.defer %}data-src{% else %}src{% endif %}="{{ thumb | relative_url | escape }}" alt="{{ title | escape }}" loading="lazy" decoding="async">{% else %}<span class="activity-placeholder" aria-hidden="true">{% if act.kind == 'video' %}▷{% else %}▧{% endif %}</span>{% endif %}
+{% if act.kind == 'video' %}<span class="activity-media-label">▷ Video ↗</span>{% elsif photo_count > 0 %}<span class="activity-media-label">▧ {{ photo_count }} {% if page.lang == 'en' %}photos{% else %}foto{% endif %}</span>{% endif %}
+{% if act.kind == 'video' and video_prefix == 'https://' %}</a>{% elsif act.kind != 'video' and photo_count > 0 %}</button>{% else %}</div>{% endif %}
+<h3>{{ title | escape }}</h3><time datetime="{{ act.activity_date | date: '%Y-%m-%d' }}">{{ act.activity_date | date: '%d %b %Y' }}</time>
+{% if caption and caption != empty %}<p class="activity-caption">{{ caption | escape | newline_to_br }}</p>{% endif %}
+{% unless include.home %}<div class="activity-card-tags">{% assign ordered_tags = site.activity_tags | sort: 'order' %}{% for tag in ordered_tags %}{% if act.tags contains tag.path %}<button type="button" class="activity-mini-tag" data-tag="{{ tag.path | escape }}" aria-pressed="false">{% include localized-value.html original=tag.title indonesian=tag.title_id %}</button>{% endif %}{% endfor %}</div>{% endunless %}
+{% if act.kind != 'video' and photo_count > 0 %}<template data-album><div data-album-title="{{ title | escape }}" data-album-date="{{ act.activity_date | date: '%d %b %Y' }}">
+{% if album.size > 0 %}{% for photo in album %}{% assign pc = photo.caption | default: caption | default: title %}{% if page.lang != 'en' %}{% assign pc = photo.caption_id | default: photo.caption | default: caption | default: title %}{% endif %}<span data-photo="{{ photo.image | relative_url | escape }}" data-caption="{{ pc | escape }}"></span>{% endfor %}{% else %}<span data-photo="{{ cover | relative_url | escape }}" data-caption="{{ caption | default: title | escape }}"></span>{% endif %}
+</div></template>{% endif %}
+</article>
