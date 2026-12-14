@@ -62,9 +62,10 @@ content:
     label: Caption - Indonesian
     type: text
   - name: activity_date
-    label: Activity date
-    type: date
-    required: true
+    label: Activity date (YYYY, YYYY-MM or YYYY-MM-DD; optional)
+    type: string
+    required: false
+    pattern: '^(?:[0-9]{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12][0-9]|3[01]))?)?$'
   - name: kind
     label: Media type
     type: select
@@ -105,6 +106,16 @@ content:
       required: true
       options:
         media: activity_images
+    - name: thumbnail
+      label: Smaller WebP thumbnail (optional)
+      type: image
+      options:
+        media: activity_images
+    - name: photo_date
+      label: Photo date (YYYY, YYYY-MM or YYYY-MM-DD; optional)
+      type: string
+      required: false
+      pattern: '^(?:[0-9]{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12][0-9]|3[01]))?)?$'
     - name: caption
       label: Photo caption - English
       type: text

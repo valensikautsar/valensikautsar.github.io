@@ -1,0 +1,5 @@
+{%- for doc in include.activities -%}
+  {%- capture ds -%}{%- include activity-date-values.html activity=doc -%}{%- endcapture -%}
+  {%- assign sorted_dates = ds | split: '|' | sort | reverse -%}
+  {{- sorted_dates.first | append: "-00-00" | slice: 0,10 -}}~{{- doc.path -}}|
+{%- endfor -%}

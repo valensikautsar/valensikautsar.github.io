@@ -1,0 +1,11 @@
+{%- assign fallback = include.activity.activity_date | default: '' | append: '' | strip -%}
+{%- assign found = false -%}
+{%- for p in include.activity.photos -%}
+  {%- if p.image and p.image != empty -%}
+    {%- assign d = p.photo_date | default: fallback | append: '' | strip -%}
+    {%- if d == '' -%}{%- assign d = '0000' -%}{%- endif -%}
+    {{- d -}}|
+    {%- assign found = true -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- unless found -%}{%- if fallback == '' -%}0000{%- else -%}{{- fallback -}}{%- endif -%}|{%- endunless -%}

@@ -1,0 +1,9 @@
+{%- assign date_text = include.value | default: '' | append: '' | strip -%}
+{%- assign date_parts = date_text | split: '-' -%}
+{%- if date_text == '' or date_text == '0000' -%}{% if page.lang == 'en' %}Date not specified{% else %}Tanggal belum ditentukan{% endif %}
+{%- elsif date_parts.size == 1 -%}{{ date_text | escape }}
+{%- else -%}
+{%- if page.lang == 'en' -%}{%- assign month_names = 'January,February,March,April,May,June,July,August,September,October,November,December' | split: ',' -%}{%- else -%}{%- assign month_names = 'Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember' | split: ',' -%}{%- endif -%}
+{%- assign month_index = date_parts[1] | minus: 1 -%}
+{%- if date_parts.size > 2 -%}{{ date_parts[2] | plus: 0 }} {% endif -%}{{ month_names[month_index] }} {{ date_parts[0] }}
+{%- endif -%}

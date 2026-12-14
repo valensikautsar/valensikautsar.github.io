@@ -1,6 +1,8 @@
 {% include activity-assets.html %}
 {% assign ac = site.data.activities_settings.home_count | default: 3 | plus: 0 %}{% if ac < 3 or ac > 6 %}{% assign ac = 3 %}{% endif %}
-{% assign recent_activities = site.activities | where: 'enabled', true | where: 'featured', true | sort: 'activity_date' | reverse %}
+{% assign recent_activities = site.activities | where: 'enabled', true | where: 'featured', true %}
+{% capture sort_keys %}{% include activity-sort-keys.html activities=recent_activities %}{% endcapture %}
+{% assign ordered = sort_keys | strip | split: '|' | sort | reverse %}
 <section class="wrap home-section recent-activities" data-activities-root><div class="section-heading"><h2>Recent Activities</h2><a class="text-link" href="{% if page.lang == 'en' %}{{ '/en/activities/' | relative_url }}{% else %}{{ '/activities/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}View all activities{% else %}Lihat semua kegiatan{% endif %} →</a></div>
-{% if recent_activities.size > 0 %}<div class="activity-grid activity-home-grid" style="{% include activity-layout-vars.html %}">{% for act in recent_activities limit:ac %}{% include activity-card.html activity=act home=true %}{% endfor %}</div>{% else %}<p class="activities-empty">{% if page.lang == 'en' %}Activity documentation will appear here.{% else %}Dokumentasi kegiatan akan ditampilkan di sini.{% endif %}</p>{% endif %}
+{% if recent_activities.size > 0 %}<div class="activity-grid activity-home-grid" style="{% include activity-layout-vars.html %}">{% for entry in ordered limit:ac %}{% assign token = entry | split: '~' %}{% assign act = recent_activities | where: 'path', token[1] | first %}{% if act %}{% assign yr = token[0] | slice: 0,4 %}{% include activity-card.html activity=act year=yr home=true %}{% endif %}{% endfor %}</div>{% else %}<p class="activities-empty">{% if page.lang == 'en' %}Activity documentation will appear here.{% else %}Dokumentasi kegiatan akan ditampilkan di sini.{% endif %}</p>{% endif %}
 {% include activity-lightbox.html %}</section>

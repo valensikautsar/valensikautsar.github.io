@@ -1,0 +1,20 @@
+Academic v4.24b — Activities & Remaining Favicons
+
+Patch untuk repository setelah v4.23 + v4.24a.
+1. Pull Origin terlebih dahulu dan simpan backup repo.
+2. Ekstrak ZIP, salin seluruh isinya (termasuk .pages.yml) ke root repo, Replace.
+3. Commit: Academic v4.24b - Activities and Remaining Favicons
+4. Push Origin. Periksa Actions / GitHub Pages deployment.
+5. Buka /activities/ dan /en/activities/, Home / Recent Activities, serta empat URL aplikasi.
+6. Hard refresh (Ctrl+F5) bila favicon lama masih tersimpan di browser.
+
+19 foto dalam 14 kegiatan foto, termasuk 3 album; 3 tautan video lama (2 tanggal belum diketahui).
+38 WebP: 19 thumbnail (maks sisi 640) dan 19 full (maks sisi 1600).
+Tanggal foto menggunakan rekap sementara dari diskusi sebelumnya, bukan EXIF. Konfirmasi bila ada yang tidak tepat.
+Tanggal ditulis sebagai YYYY, YYYY-MM, atau YYYY-MM-DD; kosong apabila belum diketahui. CMS Activities: activity_date adalah fallback; photo_date tiap foto dapat mengatur tahun dan tanggal lightbox sendiri. Nilai tidak lengkap tidak diubah menjadi tanggal 1 Januari/1 bulan. Urutan foto/cover dapat diedit. Album lintas tahun muncul pada tahun yang bersangkutan, membuka foto sesuai tahun lalu seluruh album dapat dijelajahi. Home tidak menduplikasi album; diurutkan berdasarkan foto terbaru (tanggal parsial diurutkan sebelum tanggal lebih spesifik dalam periode yang sama). Semua foto ditandai featured; Home mengikuti home_count yang telah ada. Tag tetap direferensikan berdasarkan path. Tag baru: 12, melengkapi 8 tag bawaan v4.23.
+
+Video lama: Yamagata, Pascasarjana Ilmu Tanah UGM, AOGS (Agustus 2021). Link diambil dari embed Google Sites. Thumbnail tidak diambil karena koneksi dibatasi; placeholder video digunakan sementara. Playback belum terverifikasi. Tiga foto dari Google Sites lama belum dimasukkan karena file tidak dapat diunduh. Tidak ada foto pengganti fiktif.
+
+Favicon: coffeecalc, fertimix, palmbio, palmnutri. Link favicon ditambahkan pada head masing-masing index.html; kode asli dari ZIP repository main_2 dipertahankan selain penambahan link. Jika HTML suatu aplikasi telah diperbarui sendiri setelah ZIP tersebut, jangan timpa versi baru dengan index.html lama: salin aset favicon lalu salin enam tag link favicon dari head patch ke head versi terbaru. FertiLab dan Soil Texture tidak ditimpa (sudah v4.24a).
+
+Pemeriksaan: YAML, data file referensi, gambar dan dimensi, JavaScript node --check, simulasi DOM Chromium menggunakan data foto (filter, lintas tahun, navigasi lightbox, thumbnail). Build Jekyll penuh dan validasi CMS produksi belum dilakukan (Jekyll tidak tersedia; akses jaringan dibatasi). Konfigurasi SEO/Analytics, Home lainnya, setting galeri, dan kedua HTML v4.24a tidak diubah.

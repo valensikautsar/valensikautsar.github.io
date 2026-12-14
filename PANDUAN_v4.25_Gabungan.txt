@@ -1,0 +1,23 @@
+ACADEMIC v4.25 — Activities, Favicons & OpenAgriLab v1.0
+
+Paket gabungan v4.24b + OpenAgriLab v1.0, berdasarkan repository main_3 (commit 97986618859dd9595a81cebf6b804f3d82f338f7). v4.24a merupakan prasyarat; kedua HTML dan aset v4.24a sudah ada pada snapshot ini dan tidak ditimpa. Jangan memasang patch v4.24b atau OpenAgriLab terpisah setelah paket ini.
+
+PEMASANGAN
+1. Pull Origin pada GitHub Desktop. Backup repository saat ini.
+2. Extract ZIP dan salin semua isi ke root repository, termasuk .pages.yml, folder _activities dan openagrilab, serta openagrilab-sw.js di root sejajar CNAME. Pilih Replace.
+3. Jika ada edit CMS/HTML sendiri setelah snapshot main_3, tinjau diff sebelum commit agar tidak menimpa perubahan tersebut. Patch mengubah .pages.yml untuk schema Activities; 4 HTML aplikasi hanya ditambah link favicon dibanding snapshot main_3.
+4. Commit: Academic v4.25 - Activities, Favicons and OpenAgriLab
+5. Push Origin sekali. Periksa status deployment GitHub Pages.
+
+PERIKSA SETELAH DEPLOYMENT
+- https://www.valensikautsar.com/ (Recent Activities), /activities/, /en/activities/; Pages CMS: Activities, Activity Tags, Activities Settings.
+- Keenam aplikasi: FertiLab, Soil Texture (v4.24a); Coffee Carbon, FertiMix, PalmBio, PalmNutri (patch ini). Ctrl+F5 bila favicon lama tersimpan.
+- https://www.valensikautsar.com/openagrilab/ : lima modul, Pustaka, Data Saya, bahasa ID/EN, Lainnya. Uji pemasangan PWA di Android/iOS dan uji offline setelah cache lengkap. Coffee Carbon, NZE, GEE tidak masuk PWA.
+- Service worker di root, tetapi handler hanya melayani daftar path eksplisit; tidak melakukan cache halaman Home/Activities/Analytics. Cache ID diperbarui dan 56 aset mencakup lima HTML dan favicon masing-masing. Ikon dashboard kelima modul diselaraskan dengan favicon. Aplikasi menggunakan iframe URL yang sama, bukan salinan HTML. Algoritma kalkulator tidak diubah. Pustaka dan navigasi OpenAgriLab tetap seperti patch asal. Tidak menambahkan menu/link baru pada website utama dalam paket gabungan ini.
+- Jika PWA sebelumnya sudah terpasang, gunakan fitur pembaruan di Lainnya bila tersedia; muat ulang setelah worker baru aktif. Jangan menghapus data situs jika ingin mempertahankan arsip lokal Data Saya.
+
+VALIDASI
+- Kedua ZIP tidak memiliki path yang bertabrakan. Dibandingkan dengan main_3, 4 HTML yang diperbarui hanya berbeda pada blok favicon. FertiLab/Soil Texture dan _tools/fertilab.md, _config.yml, CNAME identik.
+- 17 kegiatan (14 foto/album + 3 video), 20 tag, 38 WebP (19 pasang thumbnail/full); YAML valid, JavaScript lolos node --check. Simulasi service worker Node: install 56 aset, akses offline shell/lima modul/favicon, rute website di luar daftar tidak diintersepsi.
+- Chromium localhost diblokir lingkungan pengujian; offline aktual, instalasi ponsel, build Jekyll, Pages CMS dan deployment publik belum diuji. Pengujian Node bukan pengujian browser nyata.
+- Baca PANDUAN_v4.24b.txt untuk batasan foto/video lama dan ketelitian tanggal. Tanggal berasal dari rekap sebelumnya, bukan metadata EXIF.
