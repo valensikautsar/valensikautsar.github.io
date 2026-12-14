@@ -131,7 +131,7 @@ content:
     type: boolean
     default: true
   - name: featured
-    label: Include in Recent Activities on Home
+    label: Include in Recent Activities on Home (automatic mode)
     type: boolean
     default: true
 - name: activity_tags
@@ -286,6 +286,32 @@ content:
       max: 3
     options:
       collection: tools
+      value: '{path}'
+      label: '{primary}'
+- name: home_featured_activities
+  label: Home - Featured Activities
+  type: file
+  path: _data/home_featured_activities.yml
+  fields:
+  - name: mode
+    label: Selection mode
+    description: Automatic uses the newest published activities marked for Home. Manual uses the ordered selection below, regardless of the individual Home toggle. Unpublished activities are always excluded.
+    type: select
+    options:
+      values:
+      - automatic
+      - manual
+    default: automatic
+    required: true
+  - name: items
+    label: Featured activities (display order)
+    description: Select up to six activities and drag to reorder. Only used in manual mode. The maximum displayed follows Activities Settings. An empty manual list displays no activities.
+    type: reference
+    required: false
+    list:
+      max: 6
+    options:
+      collection: activities
       value: '{path}'
       label: '{primary}'
 - name: academic_impact

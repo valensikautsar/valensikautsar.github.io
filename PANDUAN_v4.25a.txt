@@ -1,0 +1,7 @@
+Academic v4.25a — Home Featured Activities
+
+Pemasangan: jika v4.25 telah dipasang, gunakan ZIP patch kecil ini. Copy ketiga file ke root repository dengan struktur folder tetap. Pull Origin terlebih dahulu. Jika .pages.yml telah diedit manual setelah v4.25, gabungkan blok home_featured_activities secara manual untuk mempertahankan pengaturan lain. Commit dan Push Origin.
+
+Pages CMS > Home - Featured Activities > Selection mode: manual > Featured activities: pilih dan urutkan > Save. Default automatic, sama dengan v4.25. Mode manual mengabaikan toggle featured individual, tetapi selalu mengecualikan Published OFF. Daftar manual kosong menampilkan pesan kosong, bukan kembali ke mode automatic. Referensi hilang dan duplikat dilewati. Jumlah maksimum mengikuti Activities Settings > Recent Activities on Home (3–6). Pilihan berlaku untuk Home ID dan EN. Galeri Activities tidak berubah.
+
+Tidak mengubah data foto, tanggal, aplikasi, atau OpenAgriLab. Pengujian: YAML dan simulasi logika pemilihan; build Jekyll serta Pages CMS aktual belum diverifikasi.
