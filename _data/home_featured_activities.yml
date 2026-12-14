@@ -1,5 +1,6 @@
 mode: automatic
 items:
-- _activities/instiper-68-anniversary.md
-- _activities/plantation-forum.md
-- _activities/biochar.md
+  - _activities/greenhouse-gas-monitoring.md
+  - _activities/hiti.md
+  - _activities/plantation-forum.md
+  - _activities/instiper-68-anniversary.md
