@@ -206,7 +206,8 @@ content:
     default: '4:3'
     required: true
   - name: home_count
-    label: Recent Activities on Home
+    label: Number of activities on Home
+    description: Maximum number of activities shown on Home. Desktop layout has four columns. Set to 4 for one full row.
     type: select
     options:
       values:
@@ -214,7 +215,7 @@ content:
       - '4'
       - '5'
       - '6'
-    default: '3'
+    default: '4'
     required: true
 - name: academic_analytics
   label: Analytics Settings
@@ -295,17 +296,17 @@ content:
   fields:
   - name: mode
     label: Selection mode
-    description: Automatic uses the newest published activities marked for Home. Manual uses the ordered selection below, regardless of the individual Home toggle. Unpublished activities are always excluded.
+    description: Choose manual to use the selected activities below in exactly the saved order. Choose automatic ONLY to switch back to sorting by newest date. Unpublished activities are always excluded.
     type: select
     options:
       values:
-      - automatic
       - manual
-    default: automatic
+      - automatic
+    default: manual
     required: true
   - name: items
     label: Featured activities (display order)
-    description: Select up to six activities and drag to reorder. Only used in manual mode. The maximum displayed follows Activities Settings. An empty manual list displays no activities.
+    description: Select up to six activities and drag to reorder. IMPORTANT - set Selection mode to manual above to apply this list. Dates do not change the order. The maximum displayed follows Activities Settings (default 4). An empty manual list displays no activities.
     type: reference
     required: false
     list:

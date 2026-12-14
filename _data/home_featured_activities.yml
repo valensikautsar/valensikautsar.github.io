@@ -1,4 +1,4 @@
-mode: automatic
+mode: manual
 items:
   - _activities/greenhouse-gas-monitoring.md
   - _activities/hiti.md

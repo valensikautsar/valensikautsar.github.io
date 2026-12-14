@@ -1,0 +1,15 @@
+Academic v4.25c - Home Featured Activities Fix
+Patch berdasarkan valensikautsar.github.io-main_4.zip (repository terbaru).
+
+1. Pull Origin dan backup repository sebelum extract/copy/replace/commit/push.
+2. Home - Featured Activities: Selection mode = manual. Empat kegiatan yang tersimpan dipertahankan dalam urutan asli.
+3. Activities Settings: Number of activities on Home = 4.
+4. Desktop 4 kolom, tablet 4 kolom, mobile mengikuti Mobile columns (saat ini 2).
+5. Manual: urutan daftar CMS, tidak diurut berdasarkan tanggal; Published wajib aktif. Toggle featured hanya untuk automatic. Automatic tetap tersedia jika sengaja dipilih.
+6. Setelah CMS Save, tunggu deployment GitHub Pages selesai, refresh Home ID dan EN.
+
+Tidak mengubah data kegiatan, gambar, tag, OpenAgriLab, aplikasi atau SEO/Analytics. Pemeriksaan logika pemilihan merupakan simulasi independen, bukan build Jekyll penuh.
+
+Academic v4.25c - Home Recent Activities Tablet Layout
+Desktop dan tablet (viewport > 600 CSS px): 4 kolom. Mobile (<=600 px): mengikuti Mobile columns (default 2). Galeri Activities utama tidak berubah.
+Paket gabungan: menggantikan patch v4.25b apabila belum dipasang.

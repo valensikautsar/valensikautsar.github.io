@@ -1,25 +1,34 @@
 {% include activity-assets.html %}
-{% assign ac = site.data.activities_settings.home_count | default: 3 | plus: 0 %}
-{% if ac < 3 or ac > 6 %}{% assign ac = 3 %}{% endif %}
+{% assign ac = site.data.activities_settings.home_count | default: 4 | plus: 0 %}
+{% if ac < 3 or ac > 6 %}{% assign ac = 4 %}{% endif %}
 {% assign published_activities = site.activities | where: 'enabled', true %}
 {% assign recent_activities = published_activities | where: 'featured', true %}
-{% assign selection_mode = site.data.home_featured_activities.mode | default: 'automatic' %}
+{% assign selection_mode = site.data.home_featured_activities.mode | default: 'manual' | downcase | strip %}
 {% assign displayed_count = 0 %}
-{% assign seen = '' | split: ',' %}
+{% assign seen = '|' %}
 {% capture activity_cards %}
-  {% if selection_mode == 'manual' %}
+  {% unless selection_mode == 'automatic' %}
     {% for item in site.data.home_featured_activities.items %}
       {% if displayed_count >= ac %}{% break %}{% endif %}
       {% assign item_path = item | append: '' | strip %}
+      {% assign first_char = item_path | slice: 0, 1 %}
+      {% if first_char == '/' %}{% assign item_path = item_path | remove_first: '/' %}{% endif %}
+      {% assign item_file = item_path | remove_first: '_activities/' %}
       {% assign act = published_activities | where: 'path', item_path | first %}
+      {% unless act %}{% assign act = published_activities | where: 'path', item_file | first %}{% endunless %}
+      {% unless act %}
+        {% assign prefixed_path = '_activities/' | append: item_file %}
+        {% assign act = published_activities | where: 'path', prefixed_path | first %}
+      {% endunless %}
       {% if act %}
-        {% unless seen contains item_path %}
+        {% assign path_marker = '|' | append: act.path | append: '|' %}
+        {% unless seen contains path_marker %}
+          {% assign seen = seen | append: act.path | append: '|' %}
           {% capture ds %}{% include activity-date-values.html activity=act %}{% endcapture %}
           {% assign dates = ds | strip | split: '|' | sort | reverse %}
           {% assign yr = dates.first | slice: 0,4 %}
           {% include activity-card.html activity=act year=yr home=true %}
           {% assign displayed_count = displayed_count | plus: 1 %}
-          {% assign seen = seen | push: item_path %}
         {% endunless %}
       {% endif %}
     {% endfor %}
@@ -36,7 +45,7 @@
         {% assign displayed_count = displayed_count | plus: 1 %}
       {% endif %}
     {% endfor %}
-  {% endif %}
+  {% endunless %}
 {% endcapture %}
 <section class="wrap home-section recent-activities" data-activities-root><div class="section-heading"><h2>Recent Activities</h2><a class="text-link" href="{% if page.lang == 'en' %}{{ '/en/activities/' | relative_url }}{% else %}{{ '/activities/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}View all activities{% else %}Lihat semua kegiatan{% endif %} →</a></div>
 {% if displayed_count > 0 %}<div class="activity-grid activity-home-grid" style="{% include activity-layout-vars.html %}">{{ activity_cards }}</div>{% else %}<p class="activities-empty">{% if page.lang == 'en' %}Activity documentation will appear here.{% else %}Dokumentasi kegiatan akan ditampilkan di sini.{% endif %}</p>{% endif %}
