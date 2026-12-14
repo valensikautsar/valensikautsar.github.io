@@ -1,5 +1,5 @@
-desktop_columns: "5"
-tablet_columns: "3"
+desktop_columns: "4"
+tablet_columns: "4"
 mobile_columns: "2"
-thumbnail_ratio: 4:3
+thumbnail_ratio: 3:2
 home_count: "4"
