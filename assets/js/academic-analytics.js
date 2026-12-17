@@ -1,7 +1,9 @@
-/* Academic Experience 4.22 — opt-in academic analytics, no scientific input data. */
+/* Academic Experience 4.27 — first-visit opt-in GA4; optional independent cookieless statistics. */
 (() => {
   'use strict';
-  const id = document.currentScript?.dataset.measurementId || '';
+  const scriptConfig = document.currentScript?.dataset || {};
+  const id = scriptConfig.measurementId || '';
+  const cloudflareEnabled = scriptConfig.cloudflareEnabled === 'true';
   if (!/^G-[A-Z0-9]+$/.test(id) || location.hostname !== 'www.valensikautsar.com' || window.vkAcademicAnalyticsLoaded) return;
   window.vkAcademicAnalyticsLoaded = true;
   const key = 'vk-analytics-consent-v1';
@@ -9,6 +11,7 @@
   const tr = (a,b) => en ? b : a;
   let consent = null, active = false;
   try { consent = localStorage.getItem(key); } catch (_) {}
+  if (!['granted','denied'].includes(consent)) consent = null;
   const cleanURL = (input) => { try { const u = new URL(input); return ['http:','https:'].includes(u.protocol) ? u.origin + u.pathname : ''; } catch (_) { return ''; } };
   const pageURL = cleanURL(location.href) + (new URLSearchParams(location.search).get('lang') === 'en' ? '?lang=en' : '');
   function start() {
@@ -42,31 +45,49 @@
   notice.className='vk-analytics-notice'; notice.id='vk-analytics-preferences'; notice.hidden=true;
   notice.setAttribute('role','region'); notice.setAttribute('aria-label',tr('Preferensi analitik','Analytics preferences'));
   const heading=document.createElement('strong'); heading.textContent=tr('Preferensi privasi','Privacy preferences');
-  const desc=document.createElement('p'); desc.textContent=tr('Dengan izin Anda, Google Analytics membantu memahami kunjungan dan pemanfaatan sumber akademik. Pelacakan bersifat opsional. Kami tidak mengirimkan nilai input kalkulator. Anda dapat mengubah pilihan kapan saja melalui pengaturan privasi.','With your permission, Google Analytics helps us understand visits and use of academic resources. Analytics is optional. We do not send calculator input values. You can change your choice anytime in privacy settings.');
+  const desc=document.createElement('p'); desc.textContent=tr('Izinkan Google Analytics untuk membantu memahami kunjungan ke website ini? Pilihan Anda tidak membatasi akses dan dapat diubah kapan saja. Nilai input kalkulator tidak dikirim.','Allow Google Analytics to help us understand website visits? Your choice does not restrict access and can be changed anytime. Calculator input values are not sent.');
   const policy=document.createElement('a'); policy.href='https://policies.google.com/privacy'; policy.target='_blank'; policy.rel='noopener noreferrer'; policy.textContent=tr('Kebijakan privasi Google','Google privacy policy');
   const actions=document.createElement('div'); actions.className='vk-analytics-actions';
   const yes=document.createElement('button'); yes.type='button'; yes.textContent=tr('Izinkan','Allow');
   const no=document.createElement('button'); no.type='button'; no.className='vk-analytics-decline'; no.textContent=tr('Tolak','Decline');
   actions.append(yes,no); const policyLine=document.createElement('p'); policyLine.append(policy);
-  notice.append(heading,desc,policyLine,actions);
+  notice.append(heading,desc);
+  if (cloudflareEnabled) {
+    const cf=document.createElement('p'); cf.className='vk-analytics-cloudflare-note';
+    cf.textContent=tr('Statistik agregat Cloudflare tanpa cookie berjalan terpisah dari pilihan Google Analytics. ','Cookieless Cloudflare aggregate statistics operate separately from your Google Analytics choice. ');
+    const link=document.createElement('a'); link.href='https://www.cloudflare.com/privacypolicy/'; link.target='_blank'; link.rel='noopener noreferrer'; link.textContent=tr('Privasi Cloudflare','Cloudflare privacy');
+    cf.append(link); notice.append(cf);
+  }
+  notice.append(actions,policyLine);
   const settings=document.createElement('button'); settings.type='button'; settings.className='vk-analytics-settings'; settings.textContent=tr('Pengaturan privasi','Privacy settings');
   const footer=document.querySelector('.site-footer .copyright') || document.querySelector('.site-footer');
   settings.setAttribute('aria-controls',notice.id);
   settings.setAttribute('aria-expanded','false');
   const holder=document.createElement('div'); holder.className='vk-analytics-footer';
-  holder.append(settings,notice);
-  if(footer) footer.append(holder);
-  function showPreferences(open) {
-    notice.hidden=!open;
-    settings.setAttribute('aria-expanded',String(open));
-    if(open) yes.focus(); else settings.focus();
+  holder.append(settings);
+  (footer || document.body).append(holder);
+  document.body.append(notice);
+  let openedFromSettings=false;
+  function showPreferences(open, fromSettings=false) {
+    if(open) {
+      openedFromSettings=fromSettings;
+      notice.hidden=false;
+      settings.setAttribute('aria-expanded','true');
+      if(fromSettings) yes.focus({preventScroll:true});
+    } else {
+      notice.hidden=true;
+      settings.setAttribute('aria-expanded','false');
+      if(openedFromSettings) settings.focus({preventScroll:true});
+      openedFromSettings=false;
+    }
   }
-  settings.onclick=()=>showPreferences(notice.hidden);
+  settings.onclick=()=>showPreferences(notice.hidden,true);
   notice.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();showPreferences(false);}});
   yes.onclick=()=>{save('granted');showPreferences(false);start();};
   no.onclick=()=>{save('denied');showPreferences(false);if(active){window['ga-disable-'+id]=true;active=false;eraseCookies();location.reload();}else{eraseCookies();}};
-  // No automatic notice: first-time visitors opt in only via the footer.
+  // Show an unobtrusive first-visit banner, never load GA before explicit opt-in.
   if (consent==='granted') start();
+  else if (consent===null) showPreferences(true);
   const appNames={coffeecalc:'coffee_carbon',fertimix:'fertimix',palmnutri:'palmnutri',palmbio:'palmbio',soiltexture:'soil_texture'};
   document.addEventListener('click',e=>{
     if (!active || consent!=='granted' || !(e.target instanceof Element)) return;

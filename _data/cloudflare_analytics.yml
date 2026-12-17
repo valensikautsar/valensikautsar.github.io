@@ -1,0 +1,4 @@
+# Set enabled to true only after filling the public Web Analytics site token
+# from Cloudflare > Web Analytics > Manage site (not an account API token).
+enabled: false
+token: ""
