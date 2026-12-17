@@ -7,5 +7,7 @@
 <script defer src="{{ '/assets/js/academic-analytics.js' | relative_url }}?v=4.27" data-measurement-id="{{ site.data.academic_analytics.measurement_id | escape }}" data-cloudflare-enabled="{{ cf_enabled }}"></script>
 {% endif %}
 {% if cf_enabled %}
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":{{ site.data.cloudflare_analytics.token | jsonify | escape }}}'></script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":{{ site.data.cloudflare_analytics.token | jsonify | escape }}}'></script>
+<!-- End Cloudflare Web Analytics -->
 {% endif %}
