@@ -1,29 +1,38 @@
 (() => {
-  const root = document.querySelector('.v48-software');
+  const root = document.querySelector('.software-library-v428');
   if (!root) return;
   const buttons = [...root.querySelectorAll('[data-software-platform]')];
-  const items = [...root.querySelectorAll('[data-platform]')];
+  const items = [...root.querySelectorAll('.sl-card[data-platform]')];
   const count = root.querySelector('#software-count');
+  const title = root.querySelector('#software-list-title');
   const empty = root.querySelector('#software-empty');
-  let selected = 'all';
+  const list = root.querySelector('#software-list');
+  const access = root.querySelector('#software-open');
+  const match = (item, platform) => {
+    const value = (item.dataset.platform || '').toLowerCase();
+    return value.includes(platform) || (platform === 'macos' && /mac os|os x|macintosh/.test(value));
+  };
+  const label = platform => platform === 'macos' ? 'macOS' : 'Windows';
+  buttons.forEach(button => {
+    const platform = button.dataset.softwarePlatform;
+    const total = items.filter(item => match(item, platform)).length;
+    button.querySelector('.sl-platform-count').textContent = `${total} ${count.dataset.label}`;
+  });
   function apply(platform) {
-    selected = platform;
-    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.softwarePlatform === selected)));
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.softwarePlatform === platform)));
     let visible = 0;
     items.forEach(item => {
-      const value = item.dataset.platform.toLowerCase();
-      const match = selected === 'all' || value.includes(selected) || (selected === 'macos' && /mac os|os x|macintosh/.test(value));
-      item.hidden = !match;
-      if (match) visible++;
+      const show = match(item, platform);
+      item.hidden = !show;
+      if (show) visible++;
     });
+    title.textContent = label(platform);
     count.textContent = `${visible} ${count.dataset.label}`;
     empty.hidden = visible !== 0;
   }
-  buttons.forEach(b => b.addEventListener('click', () => {
-    const value = b.dataset.softwarePlatform;
-    apply(value === selected ? 'all' : value);
-    const list = root.querySelector('#software-list');
-    if (list.hidden) root.querySelector('#software-open').click();
+  buttons.forEach(button => button.addEventListener('click', () => {
+    apply(button.dataset.softwarePlatform);
+    if (list.hidden && access) access.click();
   }));
-  apply('all');
+  apply('windows');
 })();

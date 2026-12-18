@@ -5,21 +5,30 @@ layout: default
 {% assign ci = site.data.contact_v4 %}
 {% assign wa = site.data.site_info.academic_links | where: 'label','WhatsApp' | first %}
 {% assign wa_url = ci.whatsapp | default: wa.url %}
-<main id="main" class="wrap page-main v48-software v49-software-page">
-  <header class="v4-software-banner v48-software-banner v49-software-banner">
+<link rel="stylesheet" href="{{ '/assets/css/software-library-v428.css' | relative_url }}">
+<main id="main" class="wrap page-main v48-software software-library-v428">
+  <header class="v4-software-banner v48-software-banner v49-software-banner sl-hero">
     {% include software-circuit-pattern.html %}
     <div class="v48-software-heading">
       <h1>Software Library</h1>
-      <p>{% if en %}Academic software and computational resources for research, teaching, and scientific analysis.{% else %}Perangkat lunak akademik dan sumber daya komputasi untuk penelitian, pengajaran, dan analisis ilmiah.{% endif %}</p>
+      <p>{% if en %}Software and computing resources for research, teaching, and scientific analysis.{% else %}Perangkat lunak dan sumber daya komputasi untuk penelitian, pengajaran, dan analisis ilmiah.{% endif %}</p>
     </div>
-    <div class="v48-platforms" role="group" aria-label="{% if en %}Filter by operating system{% else %}Filter berdasarkan sistem operasi{% endif %}">
-      <button type="button" class="v48-platform" data-software-platform="windows" aria-pressed="false" aria-controls="software-list"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M7 20h10"/></svg><strong>Windows</strong><span>{% if en %}Scientific &amp; academic software{% else %}Perangkat lunak ilmiah &amp; akademik{% endif %}</span></button>
-      <button type="button" class="v48-platform" data-software-platform="macos" aria-pressed="false" aria-controls="software-list"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="4" width="14" height="12" rx="2"/><path d="M5 16l-3 4h20l-3-4"/></svg><strong>macOS</strong><span>{% if en %}Scientific &amp; academic software{% else %}Perangkat lunak ilmiah &amp; akademik{% endif %}</span></button>
+    <div class="v48-platforms sl-platforms" role="group" aria-label="{% if en %}Select operating system{% else %}Pilih sistem operasi{% endif %}">
+      <button type="button" class="sl-platform" data-software-platform="windows" aria-pressed="true" aria-controls="software-list">
+        <span class="sl-logo"><img src="{{ '/assets/images/software/windows.webp' | relative_url }}" alt="" width="48" height="48" decoding="async"></span>
+        <span class="sl-platform-copy"><strong>Windows</strong><span class="sl-platform-count" data-platform-count="windows"></span></span>
+        <span class="sl-platform-arrow" aria-hidden="true">›</span>
+      </button>
+      <button type="button" class="sl-platform" data-software-platform="macos" aria-pressed="false" aria-controls="software-list">
+        <span class="sl-logo sl-logo-mac"><img src="{{ '/assets/images/software/macos.webp' | relative_url }}" alt="" width="48" height="48" decoding="async"></span>
+        <span class="sl-platform-copy"><strong>macOS</strong><span class="sl-platform-count" data-platform-count="macos"></span></span>
+        <span class="sl-platform-arrow" aria-hidden="true">›</span>
+      </button>
     </div>
   </header>
 
-  <section class="v48-software-access" aria-label="{% if en %}Access information{% else %}Informasi akses{% endif %}">
-    <p>{% if en %}Access to restricted files is controlled by their storage provider. Use software only in accordance with its license.{% else %}Akses file terbatas diatur oleh penyedia penyimpanan. Gunakan perangkat lunak sesuai ketentuan lisensinya.{% endif %}</p>
+  <section class="v48-software-access sl-access" aria-label="{% if en %}Access information{% else %}Informasi akses{% endif %}">
+    <p>{% if en %}External files are provided via third-party storage and have not been independently verified. Use software only in accordance with its license.{% else %}File eksternal tersedia melalui penyimpanan pihak ketiga dan belum diverifikasi secara independen. Gunakan perangkat lunak sesuai ketentuan lisensinya.{% endif %}</p>
     <button class="btn" id="software-open" type="button">{% if en %}Access library{% else %}Buka pustaka{% endif %}</button>
   </section>
 
@@ -39,20 +48,27 @@ layout: default
   </dialog>
 
   <section id="software-list" hidden aria-labelledby="software-list-title">
-    <div class="v48-software-list-heading"><h2 id="software-list-title">{% if en %}Available resources{% else %}Perangkat lunak tersedia{% endif %}</h2><button type="button" class="v48-all-platforms" data-software-platform="all" aria-pressed="true">{% if en %}All platforms{% else %}Semua platform{% endif %}</button></div>
-    <p class="v48-software-count" id="software-count" role="status" data-label="{% if en %}resources{% else %}perangkat lunak{% endif %}"></p>
-    <div class="v48-software-grid">
+    <div class="sl-list-heading">
+      <div><h2 id="software-list-title">Windows</h2><p id="software-count" role="status" data-label="{% if en %}titles{% else %}perangkat lunak{% endif %}"></p></div>
+    </div>
+    <div class="sl-grid">
     {% for item in site.data.software_library.items %}
-      <article class="v48-software-item" data-platform="{{ item.platform | downcase | escape }}">
-        <div class="v48-software-meta"><span>{{ item.platform | escape }}</span>{% if item.version and item.version != empty %}<span>{{ item.version | escape }}</span>{% endif %}</div>
-        <h3>{{ item.name | escape }}</h3>
-        <p>{{ item.license | escape }}</p><p>{% if en %}{{ item.description | default: item.description_id | escape }}{% else %}{{ item.description_id | default: item.description | escape }}{% endif %}</p>
-        {% assign url_scheme = item.url | slice: 0, 8 %}{% if url_scheme == 'https://' %}<a class="v48-software-link" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{% if en %}Official or authorized download ↗{% else %}Unduh resmi atau berizin ↗{% endif %}</a>{% else %}<span class="v48-software-unavailable">{% if en %}Link not yet available{% else %}Tautan belum tersedia{% endif %}</span>{% endif %}
+      <article class="sl-card" data-platform="{{ item.platform | downcase | escape }}">
+        <div class="sl-card-body">
+          <h3>{{ item.name | escape }}{% if item.version and item.version != empty %} <span class="sl-version">{{ item.version | escape }}</span>{% endif %}</h3>
+          <p>{% if en %}{{ item.description | default: item.description_id | escape }}{% else %}{{ item.description_id | default: item.description | escape }}{% endif %}</p>
+        </div>
+        <div class="sl-card-bottom">
+          {% assign url_scheme = item.url | slice: 0, 8 %}
+          {% if url_scheme == 'https://' %}<a class="sl-file-link" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{% if en %}Open file{% else %}Buka file{% endif %} <span aria-hidden="true">↗</span><span class="sl-sr-only"> — {{ item.name | escape }} {{ item.version | escape }}</span></a>{% else %}<span class="sl-unavailable">{% if en %}Link not available{% else %}Tautan belum tersedia{% endif %}</span>{% endif %}
+          {% if item.license and item.license != empty %}<span class="sl-license">{% if en %}{{ item.license | escape }}{% elsif item.license == 'Commercial' %}Komersial{% elsif item.license == 'Check license' %}Cek lisensi{% else %}{{ item.license | escape }}{% endif %}</span>{% endif %}
+        </div>
       </article>
     {% endfor %}
     </div>
-    <p id="software-empty" hidden>{% if en %}No resources for this platform yet.{% else %}Belum ada perangkat lunak untuk platform ini.{% endif %}</p>
+    <p id="software-empty" hidden>{% if en %}No software for this platform yet.{% else %}Belum ada perangkat lunak untuk platform ini.{% endif %}</p>
   </section>
+  <noscript><p>{% if en %}Enable JavaScript to use the library.{% else %}Aktifkan JavaScript untuk menggunakan pustaka.{% endif %}</p></noscript>
 </main>
 <script defer src="{{ '/assets/js/software-gate.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/software-platforms.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/software-platforms.js' | relative_url }}?v=4.28"></script>

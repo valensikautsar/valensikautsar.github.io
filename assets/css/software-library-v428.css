@@ -1,0 +1,94 @@
+/* Software Library v4.28 — scoped to the library page. */
+.software-library-v428 .sl-hero {
+  padding: clamp(22px, 4vw, 42px);
+  margin-bottom: 0;
+}
+.software-library-v428 .v48-software-heading { margin-bottom: 26px; }
+.software-library-v428 .sl-platforms { gap: 14px; }
+.software-library-v428 .sl-platform {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 16px;
+  padding: 16px 18px;
+  min-width: 0;
+  min-height: 94px;
+  background: rgba(255,255,255,.09);
+  color: white;
+  border: 1px solid rgba(255,255,255,.27);
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, box-shadow .18s;
+}
+.software-library-v428 .sl-platform:hover { background: rgba(255,255,255,.17); border-color: #c0ddff; }
+.software-library-v428 .sl-platform[aria-pressed="true"] {
+  background: #f7fbff;
+  color: #154581;
+  border-color: #d7e8ff;
+  box-shadow: 0 3px 14px #081f4830;
+}
+.software-library-v428 .sl-platform:focus-visible { outline: 3px solid #a8d9ff; outline-offset: 3px; }
+.software-library-v428 .sl-logo {
+  display: grid;
+  place-items: center;
+  flex: 0 0 58px;
+  height: 58px;
+  padding: 9px;
+  box-sizing: border-box;
+  border-radius: 11px;
+  background: #fff;
+}
+.software-library-v428 .sl-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.software-library-v428 .sl-logo-mac { background: white; padding: 4px; }
+.software-library-v428 .sl-platform-copy { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.software-library-v428 .sl-platform-copy strong { font-size: 1.18rem; color: inherit; line-height: 1.28; }
+.software-library-v428 .sl-platform-count { font-size: .82rem; opacity: .83; line-height: 1.3; color: inherit; }
+.software-library-v428 .sl-platform-arrow { margin-left: auto; color: inherit; opacity: .75; font-size: 2rem; line-height: 1; font-weight: 400; }
+.software-library-v428 .sl-access { padding: 16px 0 20px; }
+.software-library-v428 .sl-list-heading { margin: 28px 0 17px; }
+.software-library-v428 .sl-list-heading h2 { font-size: 1.5rem; margin: 0 0 4px; color: #174581; }
+.software-library-v428 #software-count { color: #52647a; font-size: .87rem; margin: 0; }
+.software-library-v428 .sl-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; align-items: stretch; }
+.software-library-v428 .sl-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 20px 16px;
+  background: #fff;
+  border: 1px solid #d6e1ef;
+  border-radius: 10px;
+  min-width: 0;
+  box-shadow: 0 2px 8px #173c6910;
+}
+.software-library-v428 .sl-card h3 { color: #173f72; font-size: 1.13rem; line-height: 1.4; margin: 0 0 9px; overflow-wrap: anywhere; }
+.software-library-v428 .sl-version { font-size: .86rem; font-weight: 500; white-space: nowrap; color: #546a86; }
+.software-library-v428 .sl-card-body p { color: #4d5d70; font-size: .88rem; line-height: 1.5; margin: 0; overflow-wrap: anywhere; }
+.software-library-v428 .sl-card-bottom { border-top: 1px solid #e6edf4; padding-top: 11px; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.software-library-v428 .sl-file-link { display: inline-flex; align-items:center; gap: 7px; color: #164c8d; font-size: .9rem; line-height: 1.4; font-weight: 650; text-decoration: none; padding: 4px 0; }
+.software-library-v428 .sl-file-link:hover { color: #103564; text-decoration: underline; }
+.software-library-v428 .sl-file-link:focus-visible { outline: 2px solid #164c8d; outline-offset: 4px; border-radius: 2px; }
+.software-library-v428 .sl-license { color: #64748b; font-size: .76rem; }
+.software-library-v428 .sl-unavailable { font-size: .85rem; color: #617183; }
+.software-library-v428 .sl-sr-only { position: absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+.software-library-v428 [hidden] { display: none !important; }
+@media (max-width: 900px) {
+  .software-library-v428 .sl-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 600px) {
+  .software-library-v428 .sl-hero { padding: 20px 16px; }
+  .software-library-v428 .v48-software-heading { margin-bottom: 18px; }
+  .software-library-v428 .sl-platforms { gap: 8px; }
+  .software-library-v428 .sl-platform { flex-direction: column; align-items:flex-start; gap:8px; padding:12px; min-height:0; }
+  .software-library-v428 .sl-logo { flex: 0 0 42px; width:42px; height:42px; padding:7px; }
+  .software-library-v428 .sl-logo-mac { padding: 2px; }
+  .software-library-v428 .sl-platform-copy strong { font-size: 1rem; }
+  .software-library-v428 .sl-platform-count { font-size: .72rem; }
+  .software-library-v428 .sl-platform-arrow { display:none; }
+  .software-library-v428 .sl-grid { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .software-library-v428 .sl-card { padding: 16px; gap: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .software-library-v428 .sl-platform { transition: none; }
+}
