@@ -3794,23 +3794,27 @@ content:
     list: true
     fields:
     - name: name
-      label: Name
+      label: Software name
+      type: string
+      required: true
+    - name: version
+      label: Version (optional)
       type: string
     - name: platform
-      label: Platform
-      type: string
-    - name: version
-      label: Version
-      type: string
-    - name: license
-      label: License
-      type: string
+      label: Operating system
+      type: select
+      options:
+        values:
+        - Windows
+        - macOS
+      required: true
     - name: description
-      label: Description
-      type: text
-    - name: description_id
-      label: Description Id
-      type: text
-    - name: url
-      label: Url
+      label: File size
+      description: Enter the size as shown in the download source, e.g. 710.4 MB or 1.9 GB.
       type: string
+      required: true
+    - name: url
+      label: Download URL
+      type: string
+      required: true
+      pattern: ^https://.+$
