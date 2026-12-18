@@ -1,99 +1,80 @@
 items:
-- name: Adobe Acrobat Pro
-  platform: Windows
-  version: '2025'
-  description: 1.9 GB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/i6nyqn21qfcnd4q/Adobe_Acrobat_Pro_2025.iso/file
-- name: IBM SPSS Statistics
-  platform: Windows
-  version: '27'
-  description: 710.4 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/ngqpnhxy4cmpdz1/IBM_SPSS_Statistics_27.iso/file
-- name: Microsoft Office LTSC
-  platform: Windows
-  version: '2024'
-  description: 2.7 GB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/dl6otdwt21d2ri2/Office_LTSC_2024.iso/file
-- name: OriginPro
-  platform: Windows
-  version: '2022'
-  description: 1.8 GB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/wo0ns91kag6fnpx/Origin_Pro_2022.iso/file
-- name: PDF Decrypter
-  platform: Windows
-  version: ''
-  description: 12.8 MB
-  description_id: ''
-  license: Check license
-  url: https://www.mediafire.com/file/8jsmchne8xbjca2/PDF_Decrypter.iso/file
-- name: PowerISO
-  platform: Windows
-  version: '9.5'
-  description: 33.9 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/478az911mp8bubb/Power_ISO_9.5.iso/file
-- name: SigmaPlot
-  platform: Windows
-  version: '14'
-  description: 166.9 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/dpgutfhf9ehg2yd/Sigmaplot_14.iso/file
-- name: TechSmith Camtasia
-  platform: Windows
-  version: '25'
-  description: 283.4 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/kypjpcf2pgwvct7/TechSmith_Camtasia_25.iso/file
-- name: WinRAR
-  platform: Windows
-  version: '5.91'
-  description: 5.4 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/uxkiydvdwutmpzu/WinRAR_5.91.iso/file
-- name: WinRAR
-  platform: Windows
-  version: '6.24'
-  description: 18.9 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/wopgf82poz78bas/WinRAR_6.24.iso/file
-- name: TechSmith Camtasia
-  platform: macOS
-  version: '2024'
-  description: 479.2 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/n97038az56hby6c/Camtasia_2024_1.3.dmg/file
-- name: CorelDRAW Graphics Suite
-  platform: macOS
-  version: '2026'
-  description: 1.8 GB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/84151y1spg03p9c/CorelDRAW_Graphics_Suite_2026_v27.0.0.121.Mac.rar/file
-- name: IBM SPSS Statistics
-  platform: macOS
-  version: '25.0'
-  description: 712.9 MB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/kejjraddyxkoym5/IBM_SPSS_Statistics_25.0_macOS.rar/file
-- name: Microsoft Office LTSC
-  platform: macOS
-  version: '2021'
-  description: 1.8 GB
-  description_id: ''
-  license: Commercial
-  url: https://www.mediafire.com/file/y2fdrrkzo3j4njv/Office_2021_v16.59_LTSC_fo_MacOS.rar/file
+  - name: Adobe Acrobat Pro
+    version: "2025"
+    platform: Windows
+    description: 1.9 GB
+    url: https://www.mediafire.com/file/i6nyqn21qfcnd4q/Adobe_Acrobat_Pro_2025.iso/file
+  - name: IBM SPSS Statistics
+    version: "27"
+    platform: Windows
+    description: 710.4 MB
+    url: https://www.mediafire.com/file/ngqpnhxy4cmpdz1/IBM_SPSS_Statistics_27.iso/file
+  - name: Microsoft Office LTSC
+    version: "2024"
+    platform: Windows
+    description: 2.7 GB
+    url: https://www.mediafire.com/file/dl6otdwt21d2ri2/Office_LTSC_2024.iso/file
+  - name: OriginPro
+    version: "2022"
+    platform: Windows
+    description: 1.8 GB
+    url: https://www.mediafire.com/file/wo0ns91kag6fnpx/Origin_Pro_2022.iso/file
+  - name: PDF Decrypter
+    version: ""
+    platform: Windows
+    description: 12.8 MB
+    url: https://www.mediafire.com/file/8jsmchne8xbjca2/PDF_Decrypter.iso/file
+  - name: PowerISO
+    version: "9.5"
+    platform: Windows
+    description: 33.9 MB
+    url: https://www.mediafire.com/file/478az911mp8bubb/Power_ISO_9.5.iso/file
+  - name: SigmaPlot
+    version: "14"
+    platform: Windows
+    description: 166.9 MB
+    url: https://www.mediafire.com/file/dpgutfhf9ehg2yd/Sigmaplot_14.iso/file
+  - name: TechSmith Camtasia
+    version: "25"
+    platform: Windows
+    description: 283.4 MB
+    url: https://www.mediafire.com/file/kypjpcf2pgwvct7/TechSmith_Camtasia_25.iso/file
+  - name: WinRAR
+    version: "5.91"
+    platform: Windows
+    description: 5.4 MB
+    url: https://www.mediafire.com/file/uxkiydvdwutmpzu/WinRAR_5.91.iso/file
+  - name: WinRAR
+    version: "6.24"
+    platform: Windows
+    description: 18.9 MB
+    url: https://www.mediafire.com/file/wopgf82poz78bas/WinRAR_6.24.iso/file
+  - name: TechSmith Camtasia
+    version: "2024"
+    platform: macOS
+    description: 479.2 MB
+    url: https://www.mediafire.com/file/n97038az56hby6c/Camtasia_2024_1.3.dmg/file
+  - name: CorelDRAW Graphics Suite
+    version: "2026"
+    platform: macOS
+    description: 1.8 GB
+    url: https://www.mediafire.com/file/84151y1spg03p9c/CorelDRAW_Graphics_Suite_2026_v27.0.0.121.Mac.rar/file
+  - name: IBM SPSS Statistics
+    version: "25.0"
+    platform: macOS
+    description: 712.9 MB
+    url: https://www.mediafire.com/file/kejjraddyxkoym5/IBM_SPSS_Statistics_25.0_macOS.rar/file
+  - name: Microsoft Office LTSC
+    version: "2021"
+    platform: macOS
+    description: 1.8 GB
+    url: https://www.mediafire.com/file/y2fdrrkzo3j4njv/Office_2021_v16.59_LTSC_fo_MacOS.rar/file
+  - name: HEU KMS Activator v65.0.1
+    version: ""
+    platform: Windows
+    description: 4.57 MB
+    url: https://www.mediafire.com/file/9pg6k4bqz18rw1p/HEU_KMS_Activator_v65.0.1.iso/file
+  - name: Ratiborus and HEU KMS Activator
+    platform: Windows
+    description: 25.1 MB
+    url: https://www.mediafire.com/file/mybmbxkk04fk3ly/Ratiborus_and_HEU_KMS_Activator.iso/file
