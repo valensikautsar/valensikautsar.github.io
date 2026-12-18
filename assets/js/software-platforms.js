@@ -1,34 +1,30 @@
 (() => {
-  const root = document.querySelector('.software-library-v428');
+  const root = document.querySelector('.software-library-v429');
   if (!root) return;
   const buttons = [...root.querySelectorAll('[data-software-platform]')];
-  const items = [...root.querySelectorAll('.sl-card[data-platform]')];
-  const count = root.querySelector('#software-count');
+  const items = [...root.querySelectorAll('.sl-file-row[data-platform]')];
   const title = root.querySelector('#software-list-title');
   const empty = root.querySelector('#software-empty');
   const list = root.querySelector('#software-list');
+  const catalogue = root.querySelector('#software-catalogue');
   const access = root.querySelector('#software-open');
   const match = (item, platform) => {
     const value = (item.dataset.platform || '').toLowerCase();
     return value.includes(platform) || (platform === 'macos' && /mac os|os x|macintosh/.test(value));
   };
-  const label = platform => platform === 'macos' ? 'macOS' : 'Windows';
-  buttons.forEach(button => {
-    const platform = button.dataset.softwarePlatform;
-    const total = items.filter(item => match(item, platform)).length;
-    button.querySelector('.sl-platform-count').textContent = `${total} ${count.dataset.label}`;
-  });
   function apply(platform) {
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.softwarePlatform === platform)));
-    let visible = 0;
+    let last = null;
     items.forEach(item => {
       const show = match(item, platform);
       item.hidden = !show;
-      if (show) visible++;
+      item.classList.remove('sl-last-visible');
+      if (show) last = item;
     });
-    title.textContent = label(platform);
-    count.textContent = `${visible} ${count.dataset.label}`;
-    empty.hidden = visible !== 0;
+    if (last) last.classList.add('sl-last-visible');
+    title.textContent = platform === 'macos' ? 'macOS' : 'Windows';
+    empty.hidden = Boolean(last);
+    catalogue.hidden = !last;
   }
   buttons.forEach(button => button.addEventListener('click', () => {
     apply(button.dataset.softwarePlatform);
