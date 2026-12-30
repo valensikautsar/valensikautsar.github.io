@@ -1,0 +1,19 @@
+{% assign appointment_url = site.data.student_appointments.url %}
+{% capture appointment_icon %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2M8 18h2"/></svg>{% endcapture %}
+{% if page.lang == 'en' %}{% assign appointment_label = 'Student Appointments' %}{% else %}{% assign appointment_label = 'Jadwal Konsultasi Mahasiswa' %}{% endif %}
+{% if appointment_url and appointment_url != empty %}
+{% if include.variant == 'header' %}
+<a class="vk-header-calendar" href="{{ appointment_url | escape }}" target="_blank" rel="noopener noreferrer" title="{{ appointment_label }}" aria-label="{{ appointment_label }}" data-vk-label-id="Jadwal Konsultasi Mahasiswa" data-vk-label-en="Student Appointments">{{ appointment_icon }}</a>
+{% elsif include.variant == 'teaching' %}
+<section class="vk-appointment-card" aria-labelledby="vk-appointment-title">
+  <div class="vk-appointment-icon">{{ appointment_icon }}</div>
+  <div class="vk-appointment-copy">
+    <h2 id="vk-appointment-title">{% if page.lang == 'en' %}Availability &amp; Appointments{% else %}Jadwal &amp; Konsultasi{% endif %}</h2>
+    <p>{% if page.lang == 'en' %}Check available times and request a student supervision or consultation appointment.{% else %}Lihat ketersediaan waktu dan ajukan jadwal bimbingan atau konsultasi.{% endif %}</p>
+  </div>
+  <a class="vk-appointment-action" href="{{ appointment_url | escape }}" target="_blank" rel="noopener noreferrer">{% if page.lang == 'en' %}View Availability &amp; Book{% else %}Lihat Jadwal &amp; Ajukan Pertemuan{% endif %}<span aria-hidden="true">↗</span></a>
+</section>
+{% elsif include.variant == 'contact' %}
+<a class="v4-contact-link vk-appointment-contact" href="{{ appointment_url | escape }}" target="_blank" rel="noopener noreferrer"><strong>{{ appointment_icon }} {% if page.lang == 'en' %}Student Appointments{% else %}Jadwalkan Pertemuan{% endif %}</strong><span>{% if page.lang == 'en' %}Student supervision and consultation{% else %}Bimbingan dan konsultasi mahasiswa{% endif %}</span><b aria-hidden="true">↗</b></a>
+{% endif %}
+{% endif %}

@@ -8,6 +8,7 @@ layout: default
 <link rel="stylesheet" href="{{ '/assets/css/teaching-library.css' | relative_url }}">
 <main id="main" class="wrap page-main teaching-library">
 <header class="teach-hero"><div><h1>Teaching</h1><p>{% include localized-value.html original=bp.description indonesian=bp.description_id %}</p></div><div class="teach-hero-count"><strong>{{ courses.size }}</strong><span>{% if page.lang == 'en' %}Courses{% else %}Mata kuliah{% endif %}</span></div></header>
+{% include student-appointments.html variant='teaching' %}
 {% if bp.body_id or content != empty %}<div class="prose">{% include bilingual-body.html %}</div>{% endif %}
 <section class="teach-section"><div class="teach-section-heading"><h2>Courses</h2><span>{% if page.lang == 'en' %}Explore course materials{% else %}Materi per mata kuliah{% endif %}</span></div><div class="teach-grid">{% for course in courses %}{% include teaching-resource-card.html item=course %}{% endfor %}</div></section>
 <section class="teach-section"><div class="teach-section-heading"><h2>Books &amp; Book Chapters</h2></div><div class="entry-grid teach-books">{% for item in site.resources %}{% assign kind = item.category | default: '' | strip | downcase %}{% if kind == 'book' or kind == 'book chapter' %}{% include entry-card.html item=item %}{% endif %}{% endfor %}</div></section>
