@@ -229,6 +229,16 @@ content:
     label: GA4 Measurement ID
     type: string
     required: true
+- name: student_appointments
+  label: Student Appointments
+  type: file
+  path: _data/student_appointments.yml
+  fields:
+  - name: url
+    label: Student Calendar URL
+    description: Public student booking link used in Header, Teaching, and Contact. Do not enter the private calendar login URL.
+    type: string
+    required: true
 - name: home
   label: Home
   type: file
